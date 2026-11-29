@@ -66,6 +66,32 @@
         "timeline": [],
         "checklists": {},
         "fotosCount": 0
+      },
+      {
+        "id": "1795921701245",
+        "nombre": "Yamili Santos Chavez",
+        "historiaClinica": null,
+        "edad": 37,
+        "sexo": "F",
+        "cama": "9",
+        "diagnostico": "Colecistitis Aguda ",
+        "sala": "1B",
+        "estado": "ingresado",
+        "reporte": "de cuidado",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": true,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [],
+        "comentarios": [],
+        "dosis": [],
+        "timeline": [],
+        "checklists": {},
+        "fotosCount": 0
       }
     ],
     "pendientes": [
@@ -84,10 +110,18 @@
         "cama": "29",
         "completado": false,
         "pacienteId": "1795921496696"
+      },
+      {
+        "id": "1baa3112-1505-442b-a82d-2059b263cc58",
+        "texto": "Yamili Santos Chavez - 1B (Cama 9): Colecistitis Aguda ",
+        "sala": "1B",
+        "cama": "9",
+        "completado": false,
+        "pacienteId": "1795921701245"
       }
     ],
     "recados": [],
     "guardiaInicio": 1795885178878
   },
-  "actualizadoEn": 1795921497400
+  "actualizadoEn": 1795921701949
 }
