@@ -198,25 +198,42 @@
         "historiaClinica": null,
         "edad": null,
         "sexo": "F",
-        "cama": "19",
+        "cama": "16",
         "diagnostico": "Apendicitis Aguda ",
-        "sala": "Polivalente",
+        "sala": "1B",
         "estado": "ingreso_anterior",
         "reporte": "de cuidado",
         "tipo": "Urgencia",
         "egresado": false,
-        "operado": false,
+        "operado": true,
         "fallecido": false,
-        "pendienteOperar": true,
-        "cirugiaRealizada": null,
-        "diagnosticoOperatorio": null,
+        "pendienteOperar": false,
+        "cirugiaRealizada": "Apendicectomía",
+        "diagnosticoOperatorio": "Apendicitis Aguda Flegmonosa",
         "comentariosOperacion": null,
         "tareas": [],
         "comentarios": [],
         "dosis": [],
-        "timeline": [],
+        "timeline": [
+          {
+            "id": "ec857670-05a7-412a-a6be-7f2ac5080671",
+            "tipo": "cambio",
+            "fecha": 1795922078343,
+            "texto": "Ubicación post-op: Polivalente C19 → 1B C16",
+            "autor": "LuisDamar Martínez Hevia"
+          },
+          {
+            "id": "f9429242-d110-4495-9d30-ff68efc10e54",
+            "tipo": "operacion",
+            "fecha": 1795922078343,
+            "texto": "Operado: Apendicectomía — Dx Op: Apendicitis Aguda Flegmonosa",
+            "autor": "LuisDamar Martínez Hevia"
+          }
+        ],
         "checklists": {},
-        "fotosCount": 0
+        "fotosCount": 0,
+        "comentariosOperatorio": null,
+        "operadoFecha": 1795922078342
       }
     ],
     "pendientes": [
@@ -277,8 +294,11 @@
         "texto": "Anónimo - Polivalente (Cama 19): Apendicitis Aguda ",
         "sala": "Polivalente",
         "cama": "19",
-        "completado": false,
-        "pacienteId": "1795921819178"
+        "completado": true,
+        "pacienteId": "1795921819178",
+        "cirugiaRealizada": "Apendicectomía",
+        "diagnosticoOperatorio": "Apendicitis Aguda Flegmonosa",
+        "comentariosOperatorio": null
       }
     ],
     "recados": [
@@ -310,5 +330,5 @@
     ],
     "guardiaInicio": 1795885178878
   },
-  "actualizadoEn": 1795922051609
+  "actualizadoEn": 1795922079046
 }
