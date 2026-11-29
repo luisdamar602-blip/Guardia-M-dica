@@ -222,8 +222,14 @@
         "pacienteId": "1795921819178"
       }
     ],
-    "recados": [],
+    "recados": [
+      {
+        "id": "de9b7a5f-6f3d-4a29-b353-9f0d68c915ba",
+        "texto": "Escara sacra septica UCIB cama 1",
+        "completado": false
+      }
+    ],
     "guardiaInicio": 1795885178878
   },
-  "actualizadoEn": 1795921825012
+  "actualizadoEn": 1795921854408
 }
