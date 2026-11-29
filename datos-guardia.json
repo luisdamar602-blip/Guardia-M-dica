@@ -14,10 +14,80 @@
   ],
   "data": {
     "_v": 8,
-    "pacientes": [],
-    "pendientes": [],
+    "pacientes": [
+      {
+        "id": "1795921452344",
+        "nombre": "Lennis Aguilar Labaut",
+        "historiaClinica": null,
+        "edad": 28,
+        "sexo": "F",
+        "cama": "5",
+        "diagnostico": "Hernia Crural Derecha Atascada ",
+        "sala": "1B",
+        "estado": "ingresado",
+        "reporte": "de cuidado",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": true,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [],
+        "comentarios": [],
+        "dosis": [],
+        "timeline": [],
+        "checklists": {},
+        "fotosCount": 0
+      },
+      {
+        "id": "1795921496696",
+        "nombre": "Arnaldo Aguilar Pérez",
+        "historiaClinica": null,
+        "edad": 54,
+        "sexo": "M",
+        "cama": "29",
+        "diagnostico": "Hernia Inguinoescrotal derecha Atascada ",
+        "sala": "1A",
+        "estado": "ingresado",
+        "reporte": "de cuidado",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": true,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [],
+        "comentarios": [],
+        "dosis": [],
+        "timeline": [],
+        "checklists": {},
+        "fotosCount": 0
+      }
+    ],
+    "pendientes": [
+      {
+        "id": "7fa9893e-2a0e-47fa-8a13-85ae79d0e749",
+        "texto": "Lennis Aguilar Labaut - 1B (Cama 5): Hernia Crural Derecha Atascada ",
+        "sala": "1B",
+        "cama": "5",
+        "completado": false,
+        "pacienteId": "1795921452344"
+      },
+      {
+        "id": "83356805-40ff-41f0-b927-339120e193e0",
+        "texto": "Arnaldo Aguilar Pérez - 1A (Cama 29): Hernia Inguinoescrotal derecha Atascada ",
+        "sala": "1A",
+        "cama": "29",
+        "completado": false,
+        "pacienteId": "1795921496696"
+      }
+    ],
     "recados": [],
     "guardiaInicio": 1795885178878
   },
-  "actualizadoEn": 1795885179655
+  "actualizadoEn": 1795921497400
 }
