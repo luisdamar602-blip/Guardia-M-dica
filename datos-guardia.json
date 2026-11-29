@@ -237,9 +237,14 @@
         "id": "82dc7955-ff8c-44bf-a8d8-88e7f1ad49a9",
         "texto": "HDA 4N cama 8",
         "completado": false
+      },
+      {
+        "id": "ef389ba4-7012-4a81-8324-430189109ca0",
+        "texto": "Celulitis 3F cama 15",
+        "completado": false
       }
     ],
     "guardiaInicio": 1795885178878
   },
-  "actualizadoEn": 1795921881029
+  "actualizadoEn": 1795921893358
 }
