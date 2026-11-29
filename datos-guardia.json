@@ -234,6 +234,32 @@
         "fotosCount": 0,
         "comentariosOperatorio": null,
         "operadoFecha": 1795922078342
+      },
+      {
+        "id": "811990f2-90e0-44a4-8c09-c7a45055efd8",
+        "nombre": "Paciente",
+        "historiaClinica": null,
+        "edad": null,
+        "sexo": null,
+        "cama": "1",
+        "diagnostico": "Escara sacra séptica",
+        "sala": "UCI-B",
+        "estado": "ingreso_anterior",
+        "reporte": "de cuidado",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": true,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [],
+        "comentarios": [],
+        "dosis": [],
+        "timeline": [],
+        "checklists": {},
+        "fotosCount": 0
       }
     ],
     "pendientes": [
@@ -299,6 +325,14 @@
         "cirugiaRealizada": "Apendicectomía",
         "diagnosticoOperatorio": "Apendicitis Aguda Flegmonosa",
         "comentariosOperatorio": null
+      },
+      {
+        "id": "a29b65f0-80a4-4680-8557-3306eb05df35",
+        "texto": "Paciente (UCI-B, C1): Escara sacra séptica",
+        "sala": "UCI-B",
+        "cama": "1",
+        "completado": false,
+        "pacienteId": "811990f2-90e0-44a4-8c09-c7a45055efd8"
       }
     ],
     "recados": [
@@ -330,5 +364,5 @@
     ],
     "guardiaInicio": 1795885178878
   },
-  "actualizadoEn": 1795922079046
+  "actualizadoEn": 1795922100282
 }
