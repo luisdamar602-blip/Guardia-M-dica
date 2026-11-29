@@ -262,7 +262,14 @@
         "diagnosticoOperatorio": null,
         "comentariosOperacion": null,
         "tareas": [],
-        "comentarios": [],
+        "comentarios": [
+          {
+            "id": "1d90840f-a5f5-4401-9631-61e226e7ea1a",
+            "texto": "Paciente que se niega a la operación",
+            "fecha": 1795922194709,
+            "autor": "LuisDamar Martínez Hevia"
+          }
+        ],
         "dosis": [],
         "timeline": [],
         "checklists": {},
@@ -371,5 +378,5 @@
     ],
     "guardiaInicio": 1795885178878
   },
-  "actualizadoEn": 1795922166678
+  "actualizadoEn": 1795922195411
 }
