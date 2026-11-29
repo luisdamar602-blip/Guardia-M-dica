@@ -28,18 +28,28 @@
         "reporte": "de cuidado",
         "tipo": "Urgencia",
         "egresado": false,
-        "operado": false,
+        "operado": true,
         "fallecido": false,
-        "pendienteOperar": true,
-        "cirugiaRealizada": null,
-        "diagnosticoOperatorio": null,
+        "pendienteOperar": false,
+        "cirugiaRealizada": "Quelotomia + Hernioplastia Inguinal",
+        "diagnosticoOperatorio": "Hernia inguinal reproducida atascada",
         "comentariosOperacion": null,
         "tareas": [],
         "comentarios": [],
         "dosis": [],
-        "timeline": [],
+        "timeline": [
+          {
+            "id": "25f1f15a-f51d-473d-8edf-5e32c75fa6be",
+            "tipo": "operacion",
+            "fecha": 1795921948324,
+            "texto": "Operado: Quelotomia + Hernioplastia Inguinal — Dx Op: Hernia inguinal reproducida atascada",
+            "autor": "LuisDamar Martínez Hevia"
+          }
+        ],
         "checklists": {},
-        "fotosCount": 0
+        "fotosCount": 0,
+        "comentariosOperatorio": null,
+        "operadoFecha": 1795921948324
       },
       {
         "id": "1795921496696",
@@ -178,8 +188,11 @@
         "texto": "Lennis Aguilar Labaut - 1B (Cama 5): Hernia Crural Derecha Atascada ",
         "sala": "1B",
         "cama": "5",
-        "completado": false,
-        "pacienteId": "1795921452344"
+        "completado": true,
+        "pacienteId": "1795921452344",
+        "cirugiaRealizada": "Quelotomia + Hernioplastia Inguinal",
+        "diagnosticoOperatorio": "Hernia inguinal reproducida atascada",
+        "comentariosOperatorio": null
       },
       {
         "id": "83356805-40ff-41f0-b927-339120e193e0",
@@ -251,5 +264,5 @@
     ],
     "guardiaInicio": 1795885178878
   },
-  "actualizadoEn": 1795921910811
+  "actualizadoEn": 1795921949026
 }
