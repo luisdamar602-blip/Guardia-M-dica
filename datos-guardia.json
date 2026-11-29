@@ -342,7 +342,7 @@
       },
       {
         "id": "a29b65f0-80a4-4680-8557-3306eb05df35",
-        "texto": "Paciente (UCI-B, C1): Escara sacra séptica",
+        "texto": "Paciente - UCI-B (Cama 1): Escara sacra séptica",
         "sala": "UCI-B",
         "cama": "1",
         "completado": false,
@@ -378,5 +378,5 @@
     ],
     "guardiaInicio": 1795885178878
   },
-  "actualizadoEn": 1795922195411
+  "actualizadoEn": 1795922198183
 }
