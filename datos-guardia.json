@@ -143,7 +143,14 @@
         "diagnosticoOperatorio": null,
         "comentariosOperacion": null,
         "tareas": [],
-        "comentarios": [],
+        "comentarios": [
+          {
+            "id": "a0b4f623-cf8b-4891-9416-bbf1b3496e45",
+            "texto": "Paciente con hto 0.24\nCaso Social\nNo hay Sangre",
+            "fecha": 1795922165974,
+            "autor": "LuisDamar Martínez Hevia"
+          }
+        ],
         "dosis": [],
         "timeline": [],
         "checklists": {},
@@ -359,10 +366,10 @@
       {
         "id": "ba81e533-65a0-4803-a2ee-87b4979f6600",
         "texto": "Dolor abdominal poli cama 5",
-        "completado": false
+        "completado": true
       }
     ],
     "guardiaInicio": 1795885178878
   },
-  "actualizadoEn": 1795922112339
+  "actualizadoEn": 1795922166678
 }
