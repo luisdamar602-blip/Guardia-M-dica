@@ -344,12 +344,12 @@
       {
         "id": "50d0af36-01ac-47bf-9c16-8e78ca9bb983",
         "texto": "HDA UCIA cama 4",
-        "completado": false
+        "completado": true
       },
       {
         "id": "82dc7955-ff8c-44bf-a8d8-88e7f1ad49a9",
         "texto": "HDA 4N cama 8",
-        "completado": false
+        "completado": true
       },
       {
         "id": "ef389ba4-7012-4a81-8324-430189109ca0",
@@ -364,5 +364,5 @@
     ],
     "guardiaInicio": 1795885178878
   },
-  "actualizadoEn": 1795922108957
+  "actualizadoEn": 1795922110989
 }
