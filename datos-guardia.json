@@ -128,7 +128,7 @@
         "cama": "2",
         "diagnostico": "Úlcera gastroduodenal perforada ",
         "sala": "UCI-E",
-        "estado": "ingresado",
+        "estado": "ingreso_anterior",
         "reporte": "grave",
         "tipo": "Urgencia",
         "egresado": false,
@@ -225,5 +225,5 @@
     "recados": [],
     "guardiaInicio": 1795885178878
   },
-  "actualizadoEn": 1795921819884
+  "actualizadoEn": 1795921825012
 }
