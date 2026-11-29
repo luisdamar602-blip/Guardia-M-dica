@@ -92,6 +92,32 @@
         "timeline": [],
         "checklists": {},
         "fotosCount": 0
+      },
+      {
+        "id": "1795921761175",
+        "nombre": "Ana Virgen Aguilar Millan",
+        "historiaClinica": null,
+        "edad": 32,
+        "sexo": "F",
+        "cama": "29",
+        "diagnostico": "Absceso gluteo izquierdo",
+        "sala": "1B",
+        "estado": "ingresado",
+        "reporte": "grave estable",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": true,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [],
+        "comentarios": [],
+        "dosis": [],
+        "timeline": [],
+        "checklists": {},
+        "fotosCount": 0
       }
     ],
     "pendientes": [
@@ -118,10 +144,18 @@
         "cama": "9",
         "completado": false,
         "pacienteId": "1795921701245"
+      },
+      {
+        "id": "06cd5322-a70f-4d3e-89ea-75f0f3285d7a",
+        "texto": "Ana Virgen Aguilar Millan - 1B (Cama 29): Absceso gluteo izquierdo",
+        "sala": "1B",
+        "cama": "29",
+        "completado": false,
+        "pacienteId": "1795921761175"
       }
     ],
     "recados": [],
     "guardiaInicio": 1795885178878
   },
-  "actualizadoEn": 1795921701949
+  "actualizadoEn": 1795921761878
 }
