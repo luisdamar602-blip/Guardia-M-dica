@@ -242,9 +242,14 @@
         "id": "ef389ba4-7012-4a81-8324-430189109ca0",
         "texto": "Celulitis 3F cama 15",
         "completado": false
+      },
+      {
+        "id": "ba81e533-65a0-4803-a2ee-87b4979f6600",
+        "texto": "Dolor abdominal poli cama 5",
+        "completado": false
       }
     ],
     "guardiaInicio": 1795885178878
   },
-  "actualizadoEn": 1795921893358
+  "actualizadoEn": 1795921910811
 }
