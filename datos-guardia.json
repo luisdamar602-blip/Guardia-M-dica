@@ -64,18 +64,28 @@
         "reporte": "de cuidado",
         "tipo": "Urgencia",
         "egresado": false,
-        "operado": false,
+        "operado": true,
         "fallecido": false,
-        "pendienteOperar": true,
-        "cirugiaRealizada": null,
-        "diagnosticoOperatorio": null,
+        "pendienteOperar": false,
+        "cirugiaRealizada": "Quelotomia + Hernioplastia Inguinal",
+        "diagnosticoOperatorio": "Hernia Inguinoescrotal derecha atascada",
         "comentariosOperacion": null,
         "tareas": [],
         "comentarios": [],
         "dosis": [],
-        "timeline": [],
+        "timeline": [
+          {
+            "id": "ea345031-4b60-457e-99c9-c90ec066b5aa",
+            "tipo": "operacion",
+            "fecha": 1795921958494,
+            "texto": "Operado: Quelotomia + Hernioplastia Inguinal — Dx Op: Hernia Inguinoescrotal derecha atascada",
+            "autor": "LuisDamar Martínez Hevia"
+          }
+        ],
         "checklists": {},
-        "fotosCount": 0
+        "fotosCount": 0,
+        "comentariosOperatorio": null,
+        "operadoFecha": 1795921958494
       },
       {
         "id": "1795921701245",
@@ -90,18 +100,28 @@
         "reporte": "de cuidado",
         "tipo": "Urgencia",
         "egresado": false,
-        "operado": false,
+        "operado": true,
         "fallecido": false,
-        "pendienteOperar": true,
-        "cirugiaRealizada": null,
-        "diagnosticoOperatorio": null,
+        "pendienteOperar": false,
+        "cirugiaRealizada": "Colecistectomía",
+        "diagnosticoOperatorio": "Colecistitis Aguda Edematosa Litiasica",
         "comentariosOperacion": null,
         "tareas": [],
         "comentarios": [],
         "dosis": [],
-        "timeline": [],
+        "timeline": [
+          {
+            "id": "17a42f5f-8954-4876-bfcf-ba1b716f26f9",
+            "tipo": "operacion",
+            "fecha": 1795921971427,
+            "texto": "Operado: Colecistectomía — Dx Op: Colecistitis Aguda Edematosa Litiasica",
+            "autor": "LuisDamar Martínez Hevia"
+          }
+        ],
         "checklists": {},
-        "fotosCount": 0
+        "fotosCount": 0,
+        "comentariosOperatorio": null,
+        "operadoFecha": 1795921971427
       },
       {
         "id": "1795921761175",
@@ -199,16 +219,22 @@
         "texto": "Arnaldo Aguilar Pérez - 1A (Cama 29): Hernia Inguinoescrotal derecha Atascada ",
         "sala": "1A",
         "cama": "29",
-        "completado": false,
-        "pacienteId": "1795921496696"
+        "completado": true,
+        "pacienteId": "1795921496696",
+        "cirugiaRealizada": "Quelotomia + Hernioplastia Inguinal",
+        "diagnosticoOperatorio": "Hernia Inguinoescrotal derecha atascada",
+        "comentariosOperatorio": null
       },
       {
         "id": "1baa3112-1505-442b-a82d-2059b263cc58",
         "texto": "Yamili Santos Chavez - 1B (Cama 9): Colecistitis Aguda ",
         "sala": "1B",
         "cama": "9",
-        "completado": false,
-        "pacienteId": "1795921701245"
+        "completado": true,
+        "pacienteId": "1795921701245",
+        "cirugiaRealizada": "Colecistectomía",
+        "diagnosticoOperatorio": "Colecistitis Aguda Edematosa Litiasica",
+        "comentariosOperatorio": null
       },
       {
         "id": "06cd5322-a70f-4d3e-89ea-75f0f3285d7a",
@@ -264,5 +290,5 @@
     ],
     "guardiaInicio": 1795885178878
   },
-  "actualizadoEn": 1795921949026
+  "actualizadoEn": 1795921972130
 }
