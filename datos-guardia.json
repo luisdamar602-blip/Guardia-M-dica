@@ -118,6 +118,32 @@
         "timeline": [],
         "checklists": {},
         "fotosCount": 0
+      },
+      {
+        "id": "1795921785944",
+        "nombre": "Anónimo",
+        "historiaClinica": null,
+        "edad": null,
+        "sexo": "M",
+        "cama": "2",
+        "diagnostico": "Úlcera gastroduodenal perforada ",
+        "sala": "UCI-E",
+        "estado": "ingresado",
+        "reporte": "grave",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": true,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [],
+        "comentarios": [],
+        "dosis": [],
+        "timeline": [],
+        "checklists": {},
+        "fotosCount": 0
       }
     ],
     "pendientes": [
@@ -152,10 +178,18 @@
         "cama": "29",
         "completado": false,
         "pacienteId": "1795921761175"
+      },
+      {
+        "id": "ca4cbf48-93d1-4f38-b3d6-20afbc03ad2f",
+        "texto": "Anónimo - UCI-E (Cama 2): Úlcera gastroduodenal perforada ",
+        "sala": "UCI-E",
+        "cama": "2",
+        "completado": false,
+        "pacienteId": "1795921785944"
       }
     ],
     "recados": [],
     "guardiaInicio": 1795885178878
   },
-  "actualizadoEn": 1795921761878
+  "actualizadoEn": 1795921786646
 }
