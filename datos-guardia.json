@@ -334,20 +334,20 @@
         "pacienteId": "1796066164338"
       },
       {
-        "id": "73488489-bb72-4a1a-a31e-d7951f3bc39d",
-        "texto": "Anónimo - Polivalente (Cama 6): Hernia Crural Izquierda Atascada ",
-        "sala": "Polivalente",
-        "cama": "6",
-        "completado": false,
-        "pacienteId": "1796066192319"
-      },
-      {
         "id": "9057f260-31ad-4422-a8c7-93de5d0d1c14",
         "texto": "Anónimo - 1A (Cama 29): Úlcera gastroduodenal perforada ",
         "sala": "1A",
         "cama": "29",
         "completado": false,
         "pacienteId": "1796066632969"
+      },
+      {
+        "id": "73488489-bb72-4a1a-a31e-d7951f3bc39d",
+        "texto": "Anónimo - Polivalente (Cama 6): Hernia Crural Izquierda Atascada ",
+        "sala": "Polivalente",
+        "cama": "6",
+        "completado": false,
+        "pacienteId": "1796066192319"
       },
       {
         "id": "d6bb0f40-cd5d-41ea-9f76-06e0cf438153",
@@ -378,5 +378,5 @@
     ],
     "guardiaInicio": 1796044396742
   },
-  "actualizadoEn": 1796066737619
+  "actualizadoEn": 1796066821907
 }
