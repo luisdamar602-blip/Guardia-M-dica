@@ -302,6 +302,32 @@
         "fotosCount": 0,
         "comentariosOperatorio": null,
         "operadoFecha": 1796075525097
+      },
+      {
+        "id": "1796079239857",
+        "nombre": "Anónimo",
+        "historiaClinica": null,
+        "edad": null,
+        "sexo": null,
+        "cama": null,
+        "diagnostico": "Apendicitis aguda Complicada",
+        "sala": "UCI-E",
+        "estado": "ingresado",
+        "reporte": "de cuidado",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": true,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [],
+        "comentarios": [],
+        "dosis": [],
+        "timeline": [],
+        "checklists": {},
+        "fotosCount": 0
       }
     ],
     "pendientes": [
@@ -382,6 +408,14 @@
         "cirugiaRealizada": "Colecistectomía",
         "diagnosticoOperatorio": "Colecistitis Aguda Edematosa Litiasica",
         "comentariosOperatorio": null
+      },
+      {
+        "id": "bf385689-c9d8-4dac-aeca-33aaf233dc16",
+        "texto": "Anónimo - UCI-E (Sin cama): Apendicitis aguda Complicada",
+        "sala": "UCI-E",
+        "cama": null,
+        "completado": false,
+        "pacienteId": "1796079239857"
       }
     ],
     "recados": [
@@ -404,5 +438,5 @@
     ],
     "guardiaInicio": 1796044396742
   },
-  "actualizadoEn": 1796075562547
+  "actualizadoEn": 1796079240568
 }
