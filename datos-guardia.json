@@ -269,9 +269,9 @@
       },
       {
         "id": "1796066736917",
-        "nombre": "Anónimo",
-        "historiaClinica": null,
-        "edad": null,
+        "nombre": "Lisandra Cabrera Martínez",
+        "historiaClinica": "1302300",
+        "edad": 39,
         "sexo": "F",
         "cama": "5",
         "diagnostico": "Colecistitis Aguda ",
@@ -404,5 +404,5 @@
     ],
     "guardiaInicio": 1796044396742
   },
-  "actualizadoEn": 1796075525805
+  "actualizadoEn": 1796075562547
 }
