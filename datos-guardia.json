@@ -43,10 +43,10 @@
       },
       {
         "id": "1796044596613",
-        "nombre": "Anónimo",
+        "nombre": "Rosanne Ramos Castillo",
         "historiaClinica": null,
-        "edad": null,
-        "sexo": null,
+        "edad": 21,
+        "sexo": "F",
         "cama": "17",
         "diagnostico": "Apendicitis Aguda ",
         "sala": "1B",
@@ -377,7 +377,7 @@
       },
       {
         "id": "3d6b4ce8-7132-43f2-9470-f122f1d0ad23",
-        "texto": "Anónimo - 1B (Cama 17): Apendicitis Aguda ",
+        "texto": "Rosanne Ramos Castillo - 1B (Cama 17): Apendicitis Aguda ",
         "sala": "1B",
         "cama": "17",
         "completado": false,
@@ -458,5 +458,5 @@
     ],
     "guardiaInicio": 1796044396742
   },
-  "actualizadoEn": 1796080175278
+  "actualizadoEn": 1796086289303
 }
