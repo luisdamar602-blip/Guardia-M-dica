@@ -178,6 +178,32 @@
         "timeline": [],
         "checklists": {},
         "fotosCount": 0
+      },
+      {
+        "id": "1796066192319",
+        "nombre": "Anónimo",
+        "historiaClinica": null,
+        "edad": null,
+        "sexo": "M",
+        "cama": "6",
+        "diagnostico": "Hernia Crural Izquierda Atascada ",
+        "sala": "Polivalente",
+        "estado": "ingresado",
+        "reporte": "de cuidado",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": true,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [],
+        "comentarios": [],
+        "dosis": [],
+        "timeline": [],
+        "checklists": {},
+        "fotosCount": 0
       }
     ],
     "pendientes": [
@@ -228,6 +254,14 @@
         "cama": "9",
         "completado": false,
         "pacienteId": "1796066164338"
+      },
+      {
+        "id": "73488489-bb72-4a1a-a31e-d7951f3bc39d",
+        "texto": "Anónimo - Polivalente (Cama 6): Hernia Crural Izquierda Atascada ",
+        "sala": "Polivalente",
+        "cama": "6",
+        "completado": false,
+        "pacienteId": "1796066192319"
       }
     ],
     "recados": [
@@ -250,5 +284,5 @@
     ],
     "guardiaInicio": 1796044396742
   },
-  "actualizadoEn": 1796066165040
+  "actualizadoEn": 1796066193023
 }
