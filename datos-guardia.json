@@ -192,7 +192,7 @@
       {
         "id": "c086bd4d-3c66-44bf-84df-8d2e2a9d9c5d",
         "texto": "Revisar complementarios 1A-5",
-        "conducta": "",
+        "conducta": "Posible Perforación",
         "completado": false,
         "fecha": 1796055539754,
         "autor": "LuisDamar Martínez Hevia"
@@ -200,5 +200,5 @@
     ],
     "guardiaInicio": 1796044396742
   },
-  "actualizadoEn": 1796055540456
+  "actualizadoEn": 1796055561571
 }
