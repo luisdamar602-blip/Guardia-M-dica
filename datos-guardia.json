@@ -294,6 +294,14 @@
         "pacienteId": "1796066632969"
       },
       {
+        "id": "946a43ee-268a-4854-a63d-3968ed145866",
+        "texto": "Anónimo - UCI-A (Cama 5): Evisceración + Fascitis Necrosante ",
+        "sala": "UCI-A",
+        "cama": "5",
+        "completado": false,
+        "pacienteId": "1796055516372"
+      },
+      {
         "id": "3d6b4ce8-7132-43f2-9470-f122f1d0ad23",
         "texto": "Anónimo - 1B (Cama 17): Apendicitis Aguda ",
         "sala": "1B",
@@ -316,14 +324,6 @@
         "cama": "10",
         "completado": false,
         "pacienteId": "1796044641081"
-      },
-      {
-        "id": "946a43ee-268a-4854-a63d-3968ed145866",
-        "texto": "Anónimo - UCI-A (Cama 5): Evisceración + Fascitis Necrosante ",
-        "sala": "UCI-A",
-        "cama": "5",
-        "completado": false,
-        "pacienteId": "1796055516372"
       },
       {
         "id": "741626b0-1d29-4f0c-8fc5-7d12849d90de",
@@ -378,5 +378,5 @@
     ],
     "guardiaInicio": 1796044396742
   },
-  "actualizadoEn": 1796066826453
+  "actualizadoEn": 1796066832639
 }
