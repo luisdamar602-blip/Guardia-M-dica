@@ -330,7 +330,7 @@
         "diagnostico": "Apendicitis aguda Complicada",
         "sala": "UCI-E",
         "estado": "ingresado",
-        "reporte": "de cuidado",
+        "reporte": "grave",
         "tipo": "Urgencia",
         "egresado": false,
         "operado": false,
@@ -458,5 +458,5 @@
     ],
     "guardiaInicio": 1796044396742
   },
-  "actualizadoEn": 1796079312083
+  "actualizadoEn": 1796079332301
 }
