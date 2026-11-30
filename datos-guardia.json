@@ -92,6 +92,32 @@
         "timeline": [],
         "checklists": {},
         "fotosCount": 0
+      },
+      {
+        "id": "1796044641081",
+        "nombre": "Anónimo",
+        "historiaClinica": null,
+        "edad": null,
+        "sexo": null,
+        "cama": "10",
+        "diagnostico": "Ántrax Dorsal ",
+        "sala": "1B",
+        "estado": "ingreso_anterior",
+        "reporte": "de cuidado",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": true,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [],
+        "comentarios": [],
+        "dosis": [],
+        "timeline": [],
+        "checklists": {},
+        "fotosCount": 0
       }
     ],
     "pendientes": [
@@ -110,10 +136,18 @@
         "cama": "6",
         "completado": false,
         "pacienteId": "1796044626163"
+      },
+      {
+        "id": "7cf7234a-72ea-4958-b799-271b06749ba4",
+        "texto": "Anónimo - 1B (Cama 10): Ántrax Dorsal ",
+        "sala": "1B",
+        "cama": "10",
+        "completado": false,
+        "pacienteId": "1796044641081"
       }
     ],
     "recados": [],
     "guardiaInicio": 1796044396742
   },
-  "actualizadoEn": 1796044626866
+  "actualizadoEn": 1796044641783
 }
