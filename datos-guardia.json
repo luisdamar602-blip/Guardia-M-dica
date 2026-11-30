@@ -14,10 +14,37 @@
   ],
   "data": {
     "_v": 8,
-    "pacientes": [],
+    "pacientes": [
+      {
+        "id": "1796044583019",
+        "nombre": "Anónimo",
+        "historiaClinica": null,
+        "edad": null,
+        "sexo": null,
+        "cama": "7",
+        "diagnostico": "Dolor abdominal ",
+        "sala": "Polivalente",
+        "estado": "observacion",
+        "reporte": "de cuidado",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": false,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [],
+        "comentarios": [],
+        "dosis": [],
+        "timeline": [],
+        "checklists": {},
+        "fotosCount": 0
+      }
+    ],
     "pendientes": [],
     "recados": [],
     "guardiaInicio": 1796044396742
   },
-  "actualizadoEn": 1796044397707
+  "actualizadoEn": 1796044583725
 }
