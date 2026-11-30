@@ -118,6 +118,32 @@
         "timeline": [],
         "checklists": {},
         "fotosCount": 0
+      },
+      {
+        "id": "1796055516372",
+        "nombre": "Anónimo",
+        "historiaClinica": null,
+        "edad": null,
+        "sexo": "M",
+        "cama": "5",
+        "diagnostico": "Evisceración + Fascitis Necrosante ",
+        "sala": "UCI-A",
+        "estado": "ingreso_anterior",
+        "reporte": "grave",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": true,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [],
+        "comentarios": [],
+        "dosis": [],
+        "timeline": [],
+        "checklists": {},
+        "fotosCount": 0
       }
     ],
     "pendientes": [
@@ -144,6 +170,14 @@
         "cama": "10",
         "completado": false,
         "pacienteId": "1796044641081"
+      },
+      {
+        "id": "946a43ee-268a-4854-a63d-3968ed145866",
+        "texto": "Anónimo - UCI-A (Cama 5): Evisceración + Fascitis Necrosante ",
+        "sala": "UCI-A",
+        "cama": "5",
+        "completado": false,
+        "pacienteId": "1796055516372"
       }
     ],
     "recados": [
@@ -158,5 +192,5 @@
     ],
     "guardiaInicio": 1796044396742
   },
-  "actualizadoEn": 1796046302550
+  "actualizadoEn": 1796055517097
 }
