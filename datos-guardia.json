@@ -54,11 +54,11 @@
         "reporte": "de cuidado",
         "tipo": "Urgencia",
         "egresado": false,
-        "operado": false,
+        "operado": true,
         "fallecido": false,
-        "pendienteOperar": true,
-        "cirugiaRealizada": null,
-        "diagnosticoOperatorio": null,
+        "pendienteOperar": false,
+        "cirugiaRealizada": "Apendicectomía Incidental",
+        "diagnosticoOperatorio": "Sapingitis Aguda Derecha",
         "comentariosOperacion": null,
         "tareas": [],
         "comentarios": [],
@@ -70,10 +70,19 @@
             "fecha": 1796066122638,
             "texto": "Localización: Polivalente C6 → 1B C17",
             "autor": "LuisDamar Martínez Hevia"
+          },
+          {
+            "id": "c57587a2-ad38-49a3-bcde-66a9b0cdb7f4",
+            "tipo": "operacion",
+            "fecha": 1796086323806,
+            "texto": "Operado: Apendicectomía Incidental — Dx Op: Sapingitis Aguda Derecha",
+            "autor": "LuisDamar Martínez Hevia"
           }
         ],
         "checklists": {},
-        "fotosCount": 0
+        "fotosCount": 0,
+        "comentariosOperatorio": null,
+        "operadoFecha": 1796086323804
       },
       {
         "id": "1796044626163",
@@ -380,8 +389,11 @@
         "texto": "Rosanne Ramos Castillo - 1B (Cama 17): Apendicitis Aguda ",
         "sala": "1B",
         "cama": "17",
-        "completado": false,
-        "pacienteId": "1796044596613"
+        "completado": true,
+        "pacienteId": "1796044596613",
+        "cirugiaRealizada": "Apendicectomía Incidental",
+        "diagnosticoOperatorio": "Sapingitis Aguda Derecha",
+        "comentariosOperatorio": null
       },
       {
         "id": "c94e2e01-deb6-4c69-909d-315f43a932a2",
@@ -458,5 +470,5 @@
     ],
     "guardiaInicio": 1796044396742
   },
-  "actualizadoEn": 1796086289303
+  "actualizadoEn": 1796086324509
 }
