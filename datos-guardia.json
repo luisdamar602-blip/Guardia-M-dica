@@ -204,6 +204,32 @@
         "timeline": [],
         "checklists": {},
         "fotosCount": 0
+      },
+      {
+        "id": "1796066214720",
+        "nombre": "Anónimo",
+        "historiaClinica": null,
+        "edad": null,
+        "sexo": "M",
+        "cama": "5",
+        "diagnostico": "Cólico biliar",
+        "sala": "Polivalente",
+        "estado": "observacion",
+        "reporte": "de cuidado",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": false,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [],
+        "comentarios": [],
+        "dosis": [],
+        "timeline": [],
+        "checklists": {},
+        "fotosCount": 0
       }
     ],
     "pendientes": [
@@ -284,5 +310,5 @@
     ],
     "guardiaInicio": 1796044396742
   },
-  "actualizadoEn": 1796066193023
+  "actualizadoEn": 1796066215423
 }
