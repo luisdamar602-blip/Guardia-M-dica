@@ -310,6 +310,14 @@
         "pacienteId": "1796044641081"
       },
       {
+        "id": "9057f260-31ad-4422-a8c7-93de5d0d1c14",
+        "texto": "Anónimo - 1A (Cama 29): Úlcera gastroduodenal perforada ",
+        "sala": "1A",
+        "cama": "29",
+        "completado": false,
+        "pacienteId": "1796066632969"
+      },
+      {
         "id": "946a43ee-268a-4854-a63d-3968ed145866",
         "texto": "Anónimo - UCI-A (Cama 5): Evisceración + Fascitis Necrosante ",
         "sala": "UCI-A",
@@ -332,14 +340,6 @@
         "cama": "9",
         "completado": false,
         "pacienteId": "1796066164338"
-      },
-      {
-        "id": "9057f260-31ad-4422-a8c7-93de5d0d1c14",
-        "texto": "Anónimo - 1A (Cama 29): Úlcera gastroduodenal perforada ",
-        "sala": "1A",
-        "cama": "29",
-        "completado": false,
-        "pacienteId": "1796066632969"
       },
       {
         "id": "73488489-bb72-4a1a-a31e-d7951f3bc39d",
@@ -378,5 +378,5 @@
     ],
     "guardiaInicio": 1796044396742
   },
-  "actualizadoEn": 1796066821907
+  "actualizadoEn": 1796066823819
 }
