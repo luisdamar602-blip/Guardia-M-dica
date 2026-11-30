@@ -243,9 +243,9 @@
       },
       {
         "id": "1796066632969",
-        "nombre": "Anónimo",
+        "nombre": "Rogelio Sanchez Hernandez",
         "historiaClinica": null,
-        "edad": null,
+        "edad": 34,
         "sexo": "M",
         "cama": null,
         "diagnostico": "Úlcera gastroduodenal perforada ",
@@ -458,5 +458,5 @@
     ],
     "guardiaInicio": 1796044396742
   },
-  "actualizadoEn": 1796079332301
+  "actualizadoEn": 1796080175278
 }
