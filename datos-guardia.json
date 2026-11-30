@@ -40,11 +40,46 @@
         "timeline": [],
         "checklists": {},
         "fotosCount": 0
+      },
+      {
+        "id": "1796044596613",
+        "nombre": "Anónimo",
+        "historiaClinica": null,
+        "edad": null,
+        "sexo": null,
+        "cama": "6",
+        "diagnostico": "Apendicitis Aguda ",
+        "sala": "Polivalente",
+        "estado": "ingreso_anterior",
+        "reporte": "de cuidado",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": true,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [],
+        "comentarios": [],
+        "dosis": [],
+        "timeline": [],
+        "checklists": {},
+        "fotosCount": 0
       }
     ],
-    "pendientes": [],
+    "pendientes": [
+      {
+        "id": "3d6b4ce8-7132-43f2-9470-f122f1d0ad23",
+        "texto": "Anónimo - Polivalente (Cama 6): Apendicitis Aguda ",
+        "sala": "Polivalente",
+        "cama": "6",
+        "completado": false,
+        "pacienteId": "1796044596613"
+      }
+    ],
     "recados": [],
     "guardiaInicio": 1796044396742
   },
-  "actualizadoEn": 1796044583725
+  "actualizadoEn": 1796044597317
 }
