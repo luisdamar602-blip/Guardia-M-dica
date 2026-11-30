@@ -247,25 +247,42 @@
         "historiaClinica": null,
         "edad": null,
         "sexo": "M",
-        "cama": "29",
+        "cama": null,
         "diagnostico": "Úlcera gastroduodenal perforada ",
-        "sala": "1A",
+        "sala": "SOP",
         "estado": "ingresado",
         "reporte": "grave",
         "tipo": "Urgencia",
         "egresado": false,
-        "operado": false,
+        "operado": true,
         "fallecido": false,
-        "pendienteOperar": true,
-        "cirugiaRealizada": null,
-        "diagnosticoOperatorio": null,
+        "pendienteOperar": false,
+        "cirugiaRealizada": "Vagotomía troncular + piloroplastia de Weimberg",
+        "diagnosticoOperatorio": "Peritonitis fibrinopurulenta difusa por Úlcera prepilórica perforada",
         "comentariosOperacion": null,
         "tareas": [],
         "comentarios": [],
         "dosis": [],
-        "timeline": [],
+        "timeline": [
+          {
+            "id": "f4b173c2-d4ee-468e-8f49-4beb3fa6d981",
+            "tipo": "cambio",
+            "fecha": 1796079311380,
+            "texto": "Ubicación post-op: 1A C29 → SOP",
+            "autor": "LuisDamar Martínez Hevia"
+          },
+          {
+            "id": "a77d9ff5-a4fb-4955-9584-c834d43463db",
+            "tipo": "operacion",
+            "fecha": 1796079311380,
+            "texto": "Operado: Vagotomía troncular + piloroplastia de Weimberg — Dx Op: Peritonitis fibrinopurulenta difusa por Úlcera prepilórica perforada",
+            "autor": "LuisDamar Martínez Hevia"
+          }
+        ],
         "checklists": {},
-        "fotosCount": 0
+        "fotosCount": 0,
+        "comentariosOperatorio": null,
+        "operadoFecha": 1796079311380
       },
       {
         "id": "1796066736917",
@@ -336,8 +353,11 @@
         "texto": "Anónimo - 1A (Cama 29): Úlcera gastroduodenal perforada ",
         "sala": "1A",
         "cama": "29",
-        "completado": false,
-        "pacienteId": "1796066632969"
+        "completado": true,
+        "pacienteId": "1796066632969",
+        "cirugiaRealizada": "Vagotomía troncular + piloroplastia de Weimberg",
+        "diagnosticoOperatorio": "Peritonitis fibrinopurulenta difusa por Úlcera prepilórica perforada",
+        "comentariosOperatorio": null
       },
       {
         "id": "946a43ee-268a-4854-a63d-3968ed145866",
@@ -438,5 +458,5 @@
     ],
     "guardiaInicio": 1796044396742
   },
-  "actualizadoEn": 1796079240568
+  "actualizadoEn": 1796079312083
 }
