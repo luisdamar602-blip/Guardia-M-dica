@@ -286,20 +286,20 @@
     ],
     "pendientes": [
       {
-        "id": "3d6b4ce8-7132-43f2-9470-f122f1d0ad23",
-        "texto": "Anónimo - 1B (Cama 17): Apendicitis Aguda ",
-        "sala": "1B",
-        "cama": "17",
-        "completado": false,
-        "pacienteId": "1796044596613"
-      },
-      {
         "id": "9057f260-31ad-4422-a8c7-93de5d0d1c14",
         "texto": "Anónimo - 1A (Cama 29): Úlcera gastroduodenal perforada ",
         "sala": "1A",
         "cama": "29",
         "completado": false,
         "pacienteId": "1796066632969"
+      },
+      {
+        "id": "3d6b4ce8-7132-43f2-9470-f122f1d0ad23",
+        "texto": "Anónimo - 1B (Cama 17): Apendicitis Aguda ",
+        "sala": "1B",
+        "cama": "17",
+        "completado": false,
+        "pacienteId": "1796044596613"
       },
       {
         "id": "c94e2e01-deb6-4c69-909d-315f43a932a2",
@@ -378,5 +378,5 @@
     ],
     "guardiaInicio": 1796044396742
   },
-  "actualizadoEn": 1796066825270
+  "actualizadoEn": 1796066826453
 }
