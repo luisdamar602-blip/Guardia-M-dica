@@ -685,9 +685,17 @@ textarea{resize:vertical;min-height:50px;font-family:inherit}
 <div class="modal-overlay" id="modalEditarRecado" onclick="cerrarModalAfuera(event,'modalEditarRecado')">
   <div class="modal-content">
     <span class="modal-close" onclick="cerrarModal('modalEditarRecado')">&times;</span>
-    <h2>✏️ Editar Recado</h2>
+    <h2>✏️ Editar Recado / Conducta</h2>
     <input type="hidden" id="editRecadoId">
-    <input type="text" id="editRecadoTexto" required>
+    <label style="font-size:12px;color:var(--text-light);display:block;margin-bottom:4px;">Recado / Motivo</label>
+    <input type="text" id="editRecadoTexto" placeholder="Descripción del recado" required>
+    <label style="font-size:12px;color:var(--text-light);display:block;margin-bottom:4px;">Conducta tomada / Resolución</label>
+    <textarea id="editRecadoConducta" placeholder="Escribe la conducta tomada o resolución..." rows="3"></textarea>
+    <div class="checkbox-group" onclick="const cb=document.getElementById('editRecadoCompletado');if(event.target!==cb)cb.checked=!cb.checked;">
+      <input type="checkbox" id="editRecadoCompletado">
+      <span class="checkmark"></span>
+      <label for="editRecadoCompletado">✅ Marcar como resuelto / completado</label>
+    </div>
     <button class="btn-main" onclick="guardarEdicionRecado()">Actualizar</button>
   </div>
 </div>
@@ -748,6 +756,7 @@ textarea{resize:vertical;min-height:50px;font-family:inherit}
     <h2>📝 Nuevo Recado</h2>
     <form onsubmit="agregarRecado(event)">
       <input type="text" id="inputRecado" placeholder="Ej: Revisar drenaje o pedir analítica" required>
+      <textarea id="inputRecadoConducta" placeholder="Conducta tomada / resolución (opcional)" rows="2"></textarea>
       <button type="submit" class="btn-main">Añadir</button>
     </form>
   </div>
@@ -3442,34 +3451,52 @@ function registrarOperacion(){
 }
 
 /* ============================================================
-   RECADOS (SIN SALA + EDICIÓN Y REORDENAMIENTO)
+   RECADOS (CONDUCTA TOMADA + EDICIÓN Y REORDENAMIENTO)
 ============================================================ */
 function agregarRecado(e){
   e.preventDefault();
   const input = document.getElementById('inputRecado');
+  const inputCond = document.getElementById('inputRecadoConducta');
   const txt = input.value.trim();
+  const conducta = inputCond ? inputCond.value.trim() : '';
   if(!txt)return;
-  data.recados.push({id:uid(),texto:txt,completado:false});
+  data.recados.push({
+    id: uid(),
+    texto: txt,
+    conducta: conducta || '',
+    completado: false,
+    fecha: Date.now(),
+    autor: perfil.nombre || ''
+  });
   input.value = '';
+  if(inputCond)inputCond.value = '';
   guardarEnLocalStorage();
   renderizarLista('recados','listaRecados');
   cerrarModal('modalRecado');
 }
-function editarRecado(id){
+function editarRecado(id, forzarCompletado = false){
   const item = data.recados.find(i=>i.id===id);
   if(item){
     document.getElementById('editRecadoId').value = id;
     document.getElementById('editRecadoTexto').value = item.texto;
+    document.getElementById('editRecadoConducta').value = item.conducta || '';
+    document.getElementById('editRecadoCompletado').checked = forzarCompletado ? true : Boolean(item.completado);
     abrirModal('modalEditarRecado');
+    if(forzarCompletado)setTimeout(()=>document.getElementById('editRecadoConducta').focus(),200);
   }
 }
 function guardarEdicionRecado(){
   const id = document.getElementById('editRecadoId').value;
   const txt = document.getElementById('editRecadoTexto').value.trim();
+  const conducta = document.getElementById('editRecadoConducta').value.trim();
+  const completado = document.getElementById('editRecadoCompletado').checked;
   if(!txt){alert('Ingresa un texto.');return;}
   const item = data.recados.find(i=>i.id===id);
   if(item){
     item.texto = txt;
+    item.conducta = conducta;
+    item.completado = completado;
+    if(completado && !item.fechaResolucion)item.fechaResolucion = Date.now();
     guardarEnLocalStorage();
     renderizarLista('recados','listaRecados');
     cerrarModal('modalEditarRecado');
@@ -3506,13 +3533,17 @@ function renderizarLista(key, elId){
     } else {
       acciones = `<div class="task-actions">
         ${btnUp}${btnDown}
-        <button class="btn-task" onclick="editarRecado('${item.id}')" title="Editar">✏️</button>
-        <button class="btn-task" onclick="alternarItem('${key}','${item.id}')" title="Marcar">${item.completado?'↩️':'✅'}</button>
+        <button class="btn-task" onclick="editarRecado('${item.id}', false)" title="Editar recado / conducta">✏️</button>
+        <button class="btn-task" onclick="alternarItem('${key}','${item.id}')" title="${item.completado?'Reabrir':'Resolver / Marcar'}">${item.completado?'↩️':'✅'}</button>
         <button class="btn-task" onclick="eliminarItem('${key}','${item.id}')" title="Borrar">🗑️</button>
       </div>`;
     }
     let infoExtra = '';
-    if(key==='pendientes' && item.completado && item.cirugiaRealizada)infoExtra = `<div style="font-size:10px;color:var(--operado);">🩸 ${esc(item.cirugiaRealizada)}</div>`;
+    if(key==='pendientes' && item.completado && item.cirugiaRealizada){
+      infoExtra = `<div style="font-size:10px;color:var(--operado);">🩸 ${esc(item.cirugiaRealizada)}</div>`;
+    } else if(key==='recados' && item.conducta){
+      infoExtra = `<div style="font-size:11px;color:var(--primary-dark);margin-top:3px;padding:3px 6px;background:var(--primary-light);border-left:2px solid var(--primary);border-radius:4px;">🩺 <strong>Conducta:</strong> ${esc(item.conducta)}</div>`;
+    }
     li.innerHTML = `<div style="flex:1;"><span class="task-text">${esc(item.texto)}</span>${infoExtra}</div>${acciones}`;
     ul.appendChild(li);
   });
@@ -3521,7 +3552,14 @@ function renderizarLista(key, elId){
 }
 function alternarItem(key,id){
   const item = data[key].find(i=>i.id===id);
-  if(item){item.completado=!item.completado;guardarEnLocalStorage();renderizarLista(key,key==='pendientes'?'listaPendientes':'listaRecados');}
+  if(!item)return;
+  if(key==='recados' && !item.completado){
+    editarRecado(id, true);
+    return;
+  }
+  item.completado=!item.completado;
+  guardarEnLocalStorage();
+  renderizarLista(key,key==='pendientes'?'listaPendientes':'listaRecados');
 }
 function eliminarItem(key,id){
   if(key==='pendientes'){
@@ -3644,10 +3682,13 @@ function enviarInformeEntrante(){
   const pend = data.pendientes.filter(i=>!i.completado);
   if(pend.length===0)t += `• Sin pendientes.\n`;
   else pend.forEach((i,n)=>{t += `${n+1}. ${i.texto}\n`;});
-  t += `\n📝 *RECADOS PENDIENTES:*\n`;
-  const rec = data.recados.filter(i=>!i.completado);
-  if(rec.length===0)t += `• Sin recados.\n`;
-  else rec.forEach((i,n)=>t += `${n+1}. ${i.texto}\n`);
+  t += `\n📝 *RECADOS:*\n`;
+  if(data.recados.length===0)t += `• Sin recados.\n`;
+  else data.recados.forEach((i,n)=>{
+    const est = i.completado ? '✅' : '⏳';
+    const cond = i.conducta ? ` — Conducta: ${i.conducta}` : '';
+    t += `${n+1}. ${est} ${i.texto}${cond}\n`;
+  });
   t += `\n--- FIN DEL INFORME ---`;
   abrirWhatsApp(t);
 }
@@ -3679,9 +3720,12 @@ function enviarInformeGuardia(){
   if(pend.length===0)t += `• Sin pendientes.\n`;
   else pend.forEach((i,n)=>t += `${n+1}. ${i.texto}\n`);
   t += `\n📝 *RECADOS:*\n`;
-  const rec = data.recados.filter(i=>!i.completado);
-  if(rec.length===0)t += `• Sin recados.\n`;
-  else rec.forEach((i,n)=>t += `${n+1}. ${i.texto}\n`);
+  if(data.recados.length===0)t += `• Sin recados.\n`;
+  else data.recados.forEach((i,n)=>{
+    const est = i.completado ? '✅' : '⏳';
+    const cond = i.conducta ? ` — Conducta: ${i.conducta}` : '';
+    t += `${n+1}. ${est} ${i.texto}${cond}\n`;
+  });
   t += `\n💔 *FALLECIDOS:*\n`;
   const fal = data.pacientes.filter(p=>p.fallecido===true);
   if(fal.length===0)t += `• Sin fallecidos.\n`;
@@ -3693,7 +3737,7 @@ function enviarInformeGuardia(){
 }
 
 /* ============================================================
-   PDF GENERAL
+   PDF GENERAL (CON RECADOS/RESOLUCIÓN Y EPICRISIS POR LOCALIZACIÓN)
 ============================================================ */
 function generarPDFInforme(){
   const fecha = new Date().toLocaleDateString('es-ES',{weekday:'long',year:'numeric',month:'long',day:'numeric'});
@@ -3702,26 +3746,30 @@ function generarPDFInforme(){
     const doc = new jsPDF({unit:'mm',format:'a4'});
     const margin=15;let y=margin;const maxW=180;
     function line(text,opts={}){
-      const{size=10,bold=false,indent=0}=opts;
-      doc.setFontSize(size);doc.setFont('helvetica',bold?'bold':'normal');doc.setTextColor(0,0,0);
+      const{size=10,bold=false,indent=0,color=[0,0,0],lineHeight=5}=opts;
+      doc.setFontSize(size);doc.setFont('helvetica',bold?'bold':'normal');doc.setTextColor(...color);
       const lines = doc.splitTextToSize(String(text),maxW-indent);
-      lines.forEach(l=>{if(y>280){doc.addPage();y=margin;}doc.text(l,margin+indent,y);y+=5;});
+      lines.forEach(l=>{if(y>280){doc.addPage();y=margin;}doc.text(l,margin+indent,y);y+=lineHeight;});
     }
-    doc.setFontSize(18);doc.setFont('helvetica','bold');doc.text('INFORME DE GUARDIA - CIRUGÍA GENERAL',margin,y);y+=8;
-    doc.setFontSize(12);doc.setFont('helvetica','normal');doc.text(fecha,margin,y);y+=10;
+    doc.setFontSize(18);doc.setFont('helvetica','bold');doc.setTextColor(0,119,182);
+    doc.text('INFORME DE GUARDIA - CIRUGÍA GENERAL',margin,y);y+=7;
+    doc.setFontSize(11);doc.setFont('helvetica','normal');doc.setTextColor(80,80,80);
+    doc.text(fecha,margin,y);y+=9;
+
     const secciones = [
       {titulo:'INGRESOS',filtro:p=>!p.egresado&&p.estado==='ingresado'},
       {titulo:'POLIVALENTE',filtro:p=>!p.egresado&&p.sala==='Polivalente'},
       {titulo:'SOP',filtro:p=>!p.egresado&&p.sala==='SOP'},
     ];
     secciones.forEach(({titulo,filtro})=>{
-      line(titulo+':',{size:12,bold:true});
+      line(titulo+':',{size:12,bold:true,color:[0,95,138]});
       const lista = data.pacientes.filter(filtro);
       if(lista.length===0)line('• Sin pacientes.',{indent:3});
       else lista.forEach((p,i)=>line(formatearPacienteInline(p,i+1),{indent:3}));
       y += 3;
     });
-    line('OPERADOS:',{size:12,bold:true});
+
+    line('OPERADOS:',{size:12,bold:true,color:[0,95,138]});
     const ops = data.pacientes.filter(p=>p.operado&&!p.egresado);
     if(ops.length===0)line('• Sin pacientes operados.',{indent:3});
     else ops.forEach((p,i)=>{
@@ -3730,23 +3778,112 @@ function generarPDFInforme(){
       line(`Dx Op: ${p.diagnosticoOperatorio||'N/A'}`,{indent:8,size:9});
     });
     y += 3;
-    line('PENDIENTES A OPERAR:',{size:12,bold:true});
+
+    line('PENDIENTES A OPERAR:',{size:12,bold:true,color:[0,95,138]});
     const pend = data.pendientes.filter(i=>!i.completado);
     if(pend.length===0)line('• Sin pendientes.',{indent:3});
     else pend.forEach((i,n)=>{line(`${n+1}. ${i.texto}`,{indent:3});});
     y += 3;
-    line('RECADOS:',{size:12,bold:true});
-    const rec = data.recados.filter(i=>!i.completado);
-    if(rec.length===0)line('• Sin recados.',{indent:3});
-    else rec.forEach((i,n)=>{line(`${n+1}. ${i.texto}`,{indent:3});});
+
+    line('RECADOS Y RESOLUCIÓN:',{size:12,bold:true,color:[0,95,138]});
+    if(data.recados.length===0){
+      line('• Sin recados.',{indent:3});
+    } else {
+      data.recados.forEach((r,n)=>{
+        const estadoTxt = r.completado ? '[RESUELTO]' : '[PENDIENTE]';
+        line(`${n+1}. ${estadoTxt} ${r.texto}`,{indent:3,bold:true});
+        if(r.conducta && r.conducta.trim()){
+          line(`Conducta / Resolución: ${r.conducta.trim()}`,{indent:8,size:9,color:[30,64,175]});
+        } else {
+          line('Conducta / Resolución: Sin conducta registrada',{indent:8,size:9,color:[110,110,110]});
+        }
+      });
+    }
     y += 3;
-    line('FALLECIDOS:',{size:12,bold:true});
+
+    line('FALLECIDOS:',{size:12,bold:true,color:[0,95,138]});
     const fal = data.pacientes.filter(p=>p.fallecido===true);
     if(fal.length===0)line('• Sin fallecidos.',{indent:3});
     else fal.forEach((p,i)=>{
       const ub = p.cama?`${p.sala}, C${p.cama}`:p.sala;
       line(`${i+1}. ${p.nombre||'Anónimo'} (${ub}) - ${getDiagnosticoMostrar(p)}`,{indent:3});
     });
+
+    // EPICRISIS DE CADA PACIENTE POR LOCALIZACIÓN
+    const pacientesActivos = data.pacientes.filter(p=>!p.egresado);
+    if(pacientesActivos.length > 0){
+      doc.addPage();
+      y = margin;
+      doc.setFontSize(16);doc.setFont('helvetica','bold');doc.setTextColor(0,119,182);
+      doc.text('EPICRISIS DE PACIENTES POR LOCALIZACIÓN',margin,y);y+=8;
+
+      const salasOrdenadas = [...listadoSalas];
+      pacientesActivos.forEach(p=>{
+        if(p.sala && !salasOrdenadas.includes(p.sala))salasOrdenadas.push(p.sala);
+      });
+
+      salasOrdenadas.forEach(sala=>{
+        const pacsSala = pacientesActivos
+          .filter(p=>p.sala===sala)
+          .sort((a,b)=>(parseInt(a.cama)||9999)-(parseInt(b.cama)||9999));
+        if(pacsSala.length === 0)return;
+
+        if(y > 260){doc.addPage();y=margin;}
+        doc.setFillColor(232,244,248);
+        doc.rect(margin,y-4,maxW,7,'F');
+        line(`LOCALIZACIÓN: ${sala.toUpperCase()} (${pacsSala.length})`,{size:11,bold:true,indent:2,color:[0,95,138],lineHeight:6});
+        y += 1;
+
+        pacsSala.forEach((p,idx)=>{
+          if(y > 255){doc.addPage();y=margin;}
+          const camaTxt = p.cama ? `Cama ${p.cama}` : 'Sin cama';
+          const demog = [
+            p.historiaClinica ? `HC: ${p.historiaClinica}` : '',
+            p.edad ? `${p.edad} años` : '',
+            p.sexo ? `Sexo: ${p.sexo}` : ''
+          ].filter(Boolean).join(' · ');
+
+          line(`${idx+1}. ${p.nombre||'Anónimo'} (${camaTxt})`,{size:10.5,bold:true,indent:2});
+          if(demog)line(demog,{size:9,indent:5,color:[80,80,80]});
+
+          const estadoDesc = p.fallecido ? 'Fallecido' : (p.operado ? 'Operado' : (p.pendienteOperar ? 'Pendiente a operar' : (p.estado||'Ingresado')));
+          line(`Estado: ${estadoDesc} · Gravedad: ${(p.reporte||'de cuidado').toUpperCase()} · Tipo: ${p.tipo||'-'}`,{size:9,indent:5});
+          line(`Diagnóstico: ${p.diagnostico||'Sin diagnóstico'}`,{size:9.5,indent:5});
+
+          if(p.operado){
+            line(`Cirugía realizada: ${p.cirugiaRealizada||'N/A'}`,{size:9.5,indent:5,color:[91,33,182]});
+            line(`Diagnóstico operatorio: ${p.diagnosticoOperatorio||'N/A'}`,{size:9.5,indent:5,color:[91,33,182]});
+            if(p.comentariosOperacion)line(`Comentarios operatorios: ${p.comentariosOperacion}`,{size:9,indent:5});
+          }
+
+          // Evolución cronológica del paciente
+          const eventos = [];
+          eventos.push({fecha:Number(p.id)||Date.now(),texto:`Ingreso en ${p.sala}${p.cama?' C'+p.cama:''} — ${p.diagnostico||''}`});
+          (p.timeline||[]).forEach(ev=>eventos.push({fecha:Number(ev.fecha)||0,texto:ev.texto}));
+          (p.comentarios||[]).forEach(c=>eventos.push({fecha:Number(c.fecha)||0,texto:`Nota${c.autor?' ('+c.autor+')':''}: ${c.texto}`}));
+          (p.tareas||[]).forEach(t=>eventos.push({fecha:Number(t.completadoFecha||p.id)||0,texto:`Tarea [${t.completado?'Realizada':'Pendiente'}]: ${t.texto}`}));
+          eventos.sort((a,b)=>a.fecha-b.fecha);
+
+          if(eventos.length > 0){
+            line('Evolución:',{size:9,bold:true,indent:5});
+            eventos.forEach(ev=>{
+              line(`• ${formatHora(ev.fecha)} — ${ev.texto}`,{size:8.5,indent:8,color:[50,50,50],lineHeight:4.5});
+            });
+          }
+
+          if(Array.isArray(p.dosis) && p.dosis.length > 0){
+            const meds = p.dosis.map(d=>`${d.medicamento} (c/${d.frecuenciaHoras}h)`).join(', ');
+            line(`Medicación: ${meds}`,{size:8.5,indent:5,color:[50,50,50],lineHeight:4.5});
+          }
+
+          y += 2;
+          doc.setDrawColor(220,225,230);
+          if(y <= 280){doc.line(margin+2,y,margin+maxW-2,y);y+=4;}
+        });
+        y += 2;
+      });
+    }
+
     doc.save(`Informe_Guardia_Cirugia_${new Date().toISOString().slice(0,10)}.pdf`);
     const menu = document.getElementById('fabMenu');
     if(menu && menu.style.display==='flex')toggleFabMenu();
