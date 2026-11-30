@@ -146,8 +146,17 @@
         "pacienteId": "1796044641081"
       }
     ],
-    "recados": [],
+    "recados": [
+      {
+        "id": "f3fbaebf-b8cb-48cf-b12f-35aee2ad7059",
+        "texto": "Absceso gluteo 1B-23",
+        "conducta": "Transfundir hto 0.24, grupo O-",
+        "completado": false,
+        "fecha": 1796046301841,
+        "autor": "LuisDamar Martínez Hevia"
+      }
+    ],
     "guardiaInicio": 1796044396742
   },
-  "actualizadoEn": 1796044641783
+  "actualizadoEn": 1796046302550
 }
