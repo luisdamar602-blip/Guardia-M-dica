@@ -22,15 +22,15 @@
         "edad": null,
         "sexo": null,
         "cama": "7",
-        "diagnostico": "Dolor abdominal ",
+        "diagnostico": "Colecistitis aguda",
         "sala": "Polivalente",
-        "estado": "observacion",
+        "estado": "ingresado",
         "reporte": "de cuidado",
         "tipo": "Urgencia",
         "egresado": false,
         "operado": false,
         "fallecido": false,
-        "pendienteOperar": false,
+        "pendienteOperar": true,
         "cirugiaRealizada": null,
         "diagnosticoOperatorio": null,
         "comentariosOperacion": null,
@@ -186,6 +186,14 @@
         "cama": "5",
         "completado": false,
         "pacienteId": "1796055516372"
+      },
+      {
+        "id": "741626b0-1d29-4f0c-8fc5-7d12849d90de",
+        "texto": "Anónimo - Polivalente (Cama 7): Colecistitis aguda",
+        "sala": "Polivalente",
+        "cama": "7",
+        "completado": false,
+        "pacienteId": "1796044583019"
       }
     ],
     "recados": [
@@ -208,5 +216,5 @@
     ],
     "guardiaInicio": 1796044396742
   },
-  "actualizadoEn": 1796066123348
+  "actualizadoEn": 1796066136714
 }
