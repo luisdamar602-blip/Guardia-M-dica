@@ -280,18 +280,28 @@
         "reporte": "de cuidado",
         "tipo": "Urgencia",
         "egresado": false,
-        "operado": false,
+        "operado": true,
         "fallecido": false,
-        "pendienteOperar": true,
-        "cirugiaRealizada": null,
-        "diagnosticoOperatorio": null,
+        "pendienteOperar": false,
+        "cirugiaRealizada": "Colecistectomía",
+        "diagnosticoOperatorio": "Colecistitis Aguda Edematosa Litiasica",
         "comentariosOperacion": null,
         "tareas": [],
         "comentarios": [],
         "dosis": [],
-        "timeline": [],
+        "timeline": [
+          {
+            "id": "49c54837-6924-4942-a55b-84e7939b26fd",
+            "tipo": "operacion",
+            "fecha": 1796075525098,
+            "texto": "Operado: Colecistectomía — Dx Op: Colecistitis Aguda Edematosa Litiasica",
+            "autor": "LuisDamar Martínez Hevia"
+          }
+        ],
         "checklists": {},
-        "fotosCount": 0
+        "fotosCount": 0,
+        "comentariosOperatorio": null,
+        "operadoFecha": 1796075525097
       }
     ],
     "pendientes": [
@@ -367,8 +377,11 @@
         "texto": "Anónimo - 1B (Cama 5): Colecistitis Aguda ",
         "sala": "1B",
         "cama": "5",
-        "completado": false,
-        "pacienteId": "1796066736917"
+        "completado": true,
+        "pacienteId": "1796066736917",
+        "cirugiaRealizada": "Colecistectomía",
+        "diagnosticoOperatorio": "Colecistitis Aguda Edematosa Litiasica",
+        "comentariosOperatorio": null
       }
     ],
     "recados": [
@@ -391,5 +404,5 @@
     ],
     "guardiaInicio": 1796044396742
   },
-  "actualizadoEn": 1796066885361
+  "actualizadoEn": 1796075525805
 }
