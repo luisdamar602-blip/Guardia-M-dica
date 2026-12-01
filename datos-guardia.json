@@ -251,9 +251,9 @@
       },
       {
         "id": "1796066214720",
-        "nombre": "Anónimo",
+        "nombre": "Idalberto Estrada Paneque",
         "historiaClinica": null,
-        "edad": null,
+        "edad": 29,
         "sexo": "M",
         "cama": "5",
         "diagnostico": "Cólico biliar",
@@ -502,5 +502,5 @@
     ],
     "guardiaInicio": 1796044396742
   },
-  "actualizadoEn": 1796107385241
+  "actualizadoEn": 1796107412965
 }
