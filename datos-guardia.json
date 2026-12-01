@@ -435,7 +435,7 @@
         "estado": "observacion",
         "reporte": "de cuidado",
         "tipo": "Urgencia",
-        "egresado": false,
+        "egresado": true,
         "operado": false,
         "fallecido": false,
         "pendienteOperar": false,
@@ -445,7 +445,15 @@
         "tareas": [],
         "comentarios": [],
         "dosis": [],
-        "timeline": [],
+        "timeline": [
+          {
+            "id": "4cc34044-05fd-4d85-a5ed-8660e1237ef9",
+            "tipo": "cambio",
+            "fecha": 1796107689515,
+            "texto": "Paciente egresado",
+            "autor": "LuisDamar Martínez Hevia"
+          }
+        ],
         "checklists": {},
         "fotosCount": 0
       },
@@ -588,5 +596,5 @@
     ],
     "guardiaInicio": 1796044396742
   },
-  "actualizadoEn": 1796107643519
+  "actualizadoEn": 1796107690218
 }
