@@ -21,9 +21,9 @@
         "historiaClinica": null,
         "edad": 55,
         "sexo": "M",
-        "cama": null,
+        "cama": "1",
         "diagnostico": "Colecistitis aguda",
-        "sala": "SOP",
+        "sala": "1A",
         "estado": "ingresado",
         "reporte": "de cuidado",
         "tipo": "Urgencia",
@@ -50,6 +50,13 @@
             "tipo": "operacion",
             "fecha": 1796102632722,
             "texto": "Operado: Colecistectomía — Dx Op: Colecistitis Aguda Gangrenada Semiemplastronada",
+            "autor": "LuisDamar Martínez Hevia"
+          },
+          {
+            "id": "9117b1e3-cf0d-4210-91a6-7b0a40eeb1cd",
+            "tipo": "cambio",
+            "fecha": 1796124993628,
+            "texto": "Localización: SOP → 1A C1",
             "autor": "LuisDamar Martínez Hevia"
           }
         ],
@@ -655,5 +662,5 @@
     ],
     "guardiaInicio": 1796044396742
   },
-  "actualizadoEn": 1796124948650
+  "actualizadoEn": 1796124994332
 }
