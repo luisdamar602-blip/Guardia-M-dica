@@ -576,9 +576,17 @@
         "completado": false,
         "fecha": 1796055539754,
         "autor": "LuisDamar Martínez Hevia"
+      },
+      {
+        "id": "39097bf4-4325-48e0-8880-6605273d76f8",
+        "texto": "Shock Mixto + insuficiencia hepática 1A-11",
+        "conducta": "Pendiente UCIB",
+        "completado": false,
+        "fecha": 1796107642816,
+        "autor": "LuisDamar Martínez Hevia"
       }
     ],
     "guardiaInicio": 1796044396742
   },
-  "actualizadoEn": 1796107587886
+  "actualizadoEn": 1796107643519
 }
