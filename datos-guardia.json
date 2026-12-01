@@ -631,9 +631,10 @@
         "id": "f3fbaebf-b8cb-48cf-b12f-35aee2ad7059",
         "texto": "Absceso gluteo 1B-23",
         "conducta": "Transfundir hto 0.24, grupo O-, Anunciarlo",
-        "completado": false,
+        "completado": true,
         "fecha": 1796046301841,
-        "autor": "LuisDamar Martínez Hevia"
+        "autor": "LuisDamar Martínez Hevia",
+        "fechaResolucion": 1796125466698
       },
       {
         "id": "c086bd4d-3c66-44bf-84df-8d2e2a9d9c5d",
@@ -664,5 +665,5 @@
     ],
     "guardiaInicio": 1796044396742
   },
-  "actualizadoEn": 1796125305354
+  "actualizadoEn": 1796125467400
 }
