@@ -199,9 +199,9 @@
       },
       {
         "id": "1796066164338",
-        "nombre": "Anónimo",
+        "nombre": "Alfredo Hechevarría Guerrero",
         "historiaClinica": null,
-        "edad": null,
+        "edad": 82,
         "sexo": "M",
         "cama": "9",
         "diagnostico": "Colecistitis aguda",
@@ -453,7 +453,7 @@
       },
       {
         "id": "b8785c49-2827-422a-92a2-a961d9ebaac1",
-        "texto": "Anónimo - Polivalente (Cama 9): Colecistitis aguda",
+        "texto": "Alfredo Hechevarría Guerrero - Polivalente (Cama 9): Colecistitis aguda",
         "sala": "Polivalente",
         "cama": "9",
         "completado": false,
@@ -502,5 +502,5 @@
     ],
     "guardiaInicio": 1796044396742
   },
-  "actualizadoEn": 1796102772909
+  "actualizadoEn": 1796107245362
 }
