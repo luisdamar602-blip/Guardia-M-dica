@@ -356,7 +356,7 @@
       },
       {
         "id": "1796079239857",
-        "nombre": "Wendy Tamayo",
+        "nombre": "Wendy Tamayo Valdés",
         "historiaClinica": null,
         "edad": 23,
         "sexo": "F",
@@ -502,5 +502,5 @@
     ],
     "guardiaInicio": 1796044396742
   },
-  "actualizadoEn": 1796107245362
+  "actualizadoEn": 1796107336352
 }
