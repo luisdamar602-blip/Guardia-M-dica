@@ -150,18 +150,28 @@
         "reporte": "de cuidado",
         "tipo": "Urgencia",
         "egresado": false,
-        "operado": false,
+        "operado": true,
         "fallecido": false,
-        "pendienteOperar": true,
-        "cirugiaRealizada": null,
-        "diagnosticoOperatorio": null,
+        "pendienteOperar": false,
+        "cirugiaRealizada": "Resección en bloque",
+        "diagnosticoOperatorio": "Ántrax Dorsal",
         "comentariosOperacion": null,
         "tareas": [],
         "comentarios": [],
         "dosis": [],
-        "timeline": [],
+        "timeline": [
+          {
+            "id": "57c7bb09-558b-4c9d-b4de-a44a9024b4d0",
+            "tipo": "operacion",
+            "fecha": 1796108747725,
+            "texto": "Operado: Resección en bloque — Dx Op: Ántrax Dorsal",
+            "autor": "LuisDamar Martínez Hevia"
+          }
+        ],
         "checklists": {},
-        "fotosCount": 0
+        "fotosCount": 0,
+        "comentariosOperatorio": null,
+        "operadoFecha": 1796108747724
       },
       {
         "id": "1796055516372",
@@ -523,8 +533,11 @@
         "texto": "Anónimo - 1B (Cama 10): Ántrax Dorsal ",
         "sala": "1B",
         "cama": "10",
-        "completado": false,
-        "pacienteId": "1796044641081"
+        "completado": true,
+        "pacienteId": "1796044641081",
+        "cirugiaRealizada": "Resección en bloque",
+        "diagnosticoOperatorio": "Ántrax Dorsal",
+        "comentariosOperatorio": null
       },
       {
         "id": "741626b0-1d29-4f0c-8fc5-7d12849d90de",
@@ -604,5 +617,5 @@
     ],
     "guardiaInicio": 1796044396742
   },
-  "actualizadoEn": 1796107758268
+  "actualizadoEn": 1796108748430
 }
