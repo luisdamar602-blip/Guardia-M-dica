@@ -17,10 +17,10 @@
     "pacientes": [
       {
         "id": "1796044583019",
-        "nombre": "Anónimo",
+        "nombre": "Yenier Rodriguez Pérez",
         "historiaClinica": null,
-        "edad": null,
-        "sexo": null,
+        "edad": 55,
+        "sexo": "M",
         "cama": null,
         "diagnostico": "Colecistitis aguda",
         "sala": "SOP",
@@ -502,5 +502,5 @@
     ],
     "guardiaInicio": 1796044396742
   },
-  "actualizadoEn": 1796102686657
+  "actualizadoEn": 1796102736985
 }
