@@ -656,8 +656,8 @@
       {
         "id": "c7a86ffd-866b-4a0e-a2c4-16190408fcc5",
         "texto": "OIM 3G-18",
-        "conducta": "",
-        "completado": false,
+        "conducta": "Ileo paralítico",
+        "completado": true,
         "fecha": 1796107757565,
         "autor": "LuisDamar Martínez Hevia",
         "fechaResolucion": 1796125301384
@@ -665,5 +665,5 @@
     ],
     "guardiaInicio": 1796044396742
   },
-  "actualizadoEn": 1796125467400
+  "actualizadoEn": 1796126339879
 }
