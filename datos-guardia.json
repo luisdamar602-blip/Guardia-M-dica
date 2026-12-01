@@ -537,6 +537,32 @@
         "timeline": [],
         "checklists": {},
         "fotosCount": 0
+      },
+      {
+        "id": "1796126510839",
+        "nombre": "Anónimo",
+        "historiaClinica": null,
+        "edad": null,
+        "sexo": "F",
+        "cama": "23",
+        "diagnostico": "Absceso Gluteo Derecho",
+        "sala": "1B",
+        "estado": "ingresado",
+        "reporte": "de cuidado",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": true,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [],
+        "comentarios": [],
+        "dosis": [],
+        "timeline": [],
+        "checklists": {},
+        "fotosCount": 0
       }
     ],
     "pendientes": [
@@ -624,6 +650,14 @@
         "cirugiaRealizada": "Apendicectomía + Lavado",
         "diagnosticoOperatorio": "Apendicitis Aguda Gangrenada perforada en el tercio medio con peritonitis localizada",
         "comentariosOperatorio": null
+      },
+      {
+        "id": "b75de985-6a72-46d5-97c6-5d1db169b412",
+        "texto": "Anónimo - 1B (Cama 23): Absceso Gluteo Derecho",
+        "sala": "1B",
+        "cama": "23",
+        "completado": false,
+        "pacienteId": "1796126510839"
       }
     ],
     "recados": [
@@ -665,5 +699,5 @@
     ],
     "guardiaInicio": 1796044396742
   },
-  "actualizadoEn": 1796126339879
+  "actualizadoEn": 1796126511546
 }
