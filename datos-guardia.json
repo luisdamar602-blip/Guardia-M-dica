@@ -322,7 +322,7 @@
         "historiaClinica": null,
         "edad": 34,
         "sexo": "M",
-        "cama": "9",
+        "cama": "12",
         "diagnostico": "Úlcera gastroduodenal perforada ",
         "sala": "UCI-A",
         "estado": "ingresado",
@@ -358,6 +358,13 @@
             "tipo": "cambio",
             "fecha": 1796124931039,
             "texto": "Localización: SOP → UCI-A C9",
+            "autor": "LuisDamar Martínez Hevia"
+          },
+          {
+            "id": "bfd11417-3cef-4e7a-912b-a408585b192a",
+            "tipo": "cambio",
+            "fecha": 1796126537063,
+            "texto": "Localización: UCI-A C9 → UCI-A C12",
             "autor": "LuisDamar Martínez Hevia"
           }
         ],
@@ -699,5 +706,5 @@
     ],
     "guardiaInicio": 1796044396742
   },
-  "actualizadoEn": 1796126511546
+  "actualizadoEn": 1796126537766
 }
