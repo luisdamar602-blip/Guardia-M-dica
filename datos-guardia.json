@@ -362,23 +362,40 @@
         "sexo": null,
         "cama": null,
         "diagnostico": "Apendicitis aguda Complicada",
-        "sala": "UCI-E",
+        "sala": "SOP",
         "estado": "ingresado",
         "reporte": "grave",
         "tipo": "Urgencia",
         "egresado": false,
-        "operado": false,
+        "operado": true,
         "fallecido": false,
-        "pendienteOperar": true,
-        "cirugiaRealizada": null,
-        "diagnosticoOperatorio": null,
+        "pendienteOperar": false,
+        "cirugiaRealizada": "Apendicectomía + Lavado",
+        "diagnosticoOperatorio": "Apendicitis Aguda Gangrenada perforada en el tercio medio con peritonitis localizada",
         "comentariosOperacion": null,
         "tareas": [],
         "comentarios": [],
         "dosis": [],
-        "timeline": [],
+        "timeline": [
+          {
+            "id": "8e73cca0-55c9-4c90-9d79-4d10e00ae7ce",
+            "tipo": "cambio",
+            "fecha": 1796102685955,
+            "texto": "Ubicación post-op: UCI-E → SOP",
+            "autor": "LuisDamar Martínez Hevia"
+          },
+          {
+            "id": "65fce06d-9a77-4bb1-b4f2-ba5a29c05752",
+            "tipo": "operacion",
+            "fecha": 1796102685955,
+            "texto": "Operado: Apendicectomía + Lavado — Dx Op: Apendicitis Aguda Gangrenada perforada en el tercio medio con peritonitis localizada",
+            "autor": "LuisDamar Martínez Hevia"
+          }
+        ],
         "checklists": {},
-        "fotosCount": 0
+        "fotosCount": 0,
+        "comentariosOperatorio": null,
+        "operadoFecha": 1796102685955
       }
     ],
     "pendientes": [
@@ -458,8 +475,11 @@
         "texto": "Anónimo - UCI-E (Sin cama): Apendicitis aguda Complicada",
         "sala": "UCI-E",
         "cama": null,
-        "completado": false,
-        "pacienteId": "1796079239857"
+        "completado": true,
+        "pacienteId": "1796079239857",
+        "cirugiaRealizada": "Apendicectomía + Lavado",
+        "diagnosticoOperatorio": "Apendicitis Aguda Gangrenada perforada en el tercio medio con peritonitis localizada",
+        "comentariosOperatorio": null
       }
     ],
     "recados": [
@@ -482,5 +502,5 @@
     ],
     "guardiaInicio": 1796044396742
   },
-  "actualizadoEn": 1796102633425
+  "actualizadoEn": 1796102686657
 }
