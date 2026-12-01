@@ -364,7 +364,7 @@
         "diagnostico": "Apendicitis aguda Complicada",
         "sala": "SOP",
         "estado": "ingresado",
-        "reporte": "grave",
+        "reporte": "de cuidado",
         "tipo": "Urgencia",
         "egresado": false,
         "operado": true,
@@ -502,5 +502,5 @@
     ],
     "guardiaInicio": 1796044396742
   },
-  "actualizadoEn": 1796102765388
+  "actualizadoEn": 1796102772909
 }
