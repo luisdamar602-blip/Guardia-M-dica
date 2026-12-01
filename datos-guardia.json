@@ -656,7 +656,7 @@
         "id": "c7a86ffd-866b-4a0e-a2c4-16190408fcc5",
         "texto": "OIM 3G-18",
         "conducta": "",
-        "completado": true,
+        "completado": false,
         "fecha": 1796107757565,
         "autor": "LuisDamar Martínez Hevia",
         "fechaResolucion": 1796125301384
@@ -664,5 +664,5 @@
     ],
     "guardiaInicio": 1796044396742
   },
-  "actualizadoEn": 1796125302086
+  "actualizadoEn": 1796125305354
 }
