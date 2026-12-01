@@ -315,9 +315,9 @@
         "historiaClinica": null,
         "edad": 34,
         "sexo": "M",
-        "cama": null,
+        "cama": "9",
         "diagnostico": "Úlcera gastroduodenal perforada ",
-        "sala": "SOP",
+        "sala": "UCI-A",
         "estado": "ingresado",
         "reporte": "grave",
         "tipo": "Urgencia",
@@ -344,6 +344,13 @@
             "tipo": "operacion",
             "fecha": 1796079311380,
             "texto": "Operado: Vagotomía troncular + piloroplastia de Weimberg — Dx Op: Peritonitis fibrinopurulenta difusa por Úlcera prepilórica perforada",
+            "autor": "LuisDamar Martínez Hevia"
+          },
+          {
+            "id": "a23e58b0-0079-499d-9082-389205fb719c",
+            "tipo": "cambio",
+            "fecha": 1796124931039,
+            "texto": "Localización: SOP → UCI-A C9",
             "autor": "LuisDamar Martínez Hevia"
           }
         ],
@@ -641,5 +648,5 @@
     ],
     "guardiaInicio": 1796044396742
   },
-  "actualizadoEn": 1796124916817
+  "actualizadoEn": 1796124931743
 }
