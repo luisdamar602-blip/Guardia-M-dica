@@ -221,7 +221,7 @@
         "egresado": false,
         "operado": false,
         "fallecido": false,
-        "pendienteOperar": true,
+        "pendienteOperar": false,
         "cirugiaRealizada": null,
         "diagnosticoOperatorio": null,
         "comentariosOperacion": null,
@@ -377,14 +377,6 @@
         "comentariosOperatorio": null
       },
       {
-        "id": "73488489-bb72-4a1a-a31e-d7951f3bc39d",
-        "texto": "Anónimo - Polivalente (Cama 6): Hernia Crural Izquierda Atascada ",
-        "sala": "Polivalente",
-        "cama": "6",
-        "completado": false,
-        "pacienteId": "1796066192319"
-      },
-      {
         "id": "3d6b4ce8-7132-43f2-9470-f122f1d0ad23",
         "texto": "Rosanne Ramos Castillo - 1B (Cama 17): Apendicitis Aguda ",
         "sala": "1B",
@@ -470,5 +462,5 @@
     ],
     "guardiaInicio": 1796044396742
   },
-  "actualizadoEn": 1796102579011
+  "actualizadoEn": 1796102588136
 }
