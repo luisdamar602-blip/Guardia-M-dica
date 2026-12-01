@@ -396,6 +396,32 @@
         "fotosCount": 0,
         "comentariosOperatorio": null,
         "operadoFecha": 1796102685955
+      },
+      {
+        "id": "1796107476703",
+        "nombre": "Lorenzo Galvez Pérez",
+        "historiaClinica": null,
+        "edad": 88,
+        "sexo": "M",
+        "cama": "10",
+        "diagnostico": "Tumor Inguinal Sangrante",
+        "sala": "1A",
+        "estado": "ingresado",
+        "reporte": "de cuidado",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": false,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [],
+        "comentarios": [],
+        "dosis": [],
+        "timeline": [],
+        "checklists": {},
+        "fotosCount": 0
       }
     ],
     "pendientes": [
@@ -502,5 +528,5 @@
     ],
     "guardiaInicio": 1796044396742
   },
-  "actualizadoEn": 1796107412965
+  "actualizadoEn": 1796107477408
 }
