@@ -160,7 +160,7 @@
         "tipo": "Urgencia",
         "egresado": false,
         "operado": false,
-        "fallecido": false,
+        "fallecido": true,
         "pendienteOperar": true,
         "cirugiaRealizada": null,
         "diagnosticoOperatorio": null,
@@ -168,7 +168,15 @@
         "tareas": [],
         "comentarios": [],
         "dosis": [],
-        "timeline": [],
+        "timeline": [
+          {
+            "id": "f0ed4c2f-ea62-4b57-aa6f-e426852021b9",
+            "tipo": "cambio",
+            "fecha": 1796102578304,
+            "texto": "Marcado como fallecido",
+            "autor": "LuisDamar Martínez Hevia"
+          }
+        ],
         "checklists": {},
         "fotosCount": 0
       },
@@ -369,14 +377,6 @@
         "comentariosOperatorio": null
       },
       {
-        "id": "946a43ee-268a-4854-a63d-3968ed145866",
-        "texto": "Anónimo - UCI-A (Cama 5): Evisceración + Fascitis Necrosante ",
-        "sala": "UCI-A",
-        "cama": "5",
-        "completado": false,
-        "pacienteId": "1796055516372"
-      },
-      {
         "id": "73488489-bb72-4a1a-a31e-d7951f3bc39d",
         "texto": "Anónimo - Polivalente (Cama 6): Hernia Crural Izquierda Atascada ",
         "sala": "Polivalente",
@@ -470,5 +470,5 @@
     ],
     "guardiaInicio": 1796044396742
   },
-  "actualizadoEn": 1796086324509
+  "actualizadoEn": 1796102579011
 }
