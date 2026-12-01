@@ -225,9 +225,9 @@
       },
       {
         "id": "1796066192319",
-        "nombre": "Anónimo",
+        "nombre": "Alcides Soto Lopez",
         "historiaClinica": null,
-        "edad": null,
+        "edad": 57,
         "sexo": "M",
         "cama": "6",
         "diagnostico": "Hernia Crural Izquierda Atascada ",
@@ -502,5 +502,5 @@
     ],
     "guardiaInicio": 1796044396742
   },
-  "actualizadoEn": 1796107336352
+  "actualizadoEn": 1796107385241
 }
