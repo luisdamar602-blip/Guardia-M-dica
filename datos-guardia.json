@@ -213,9 +213,9 @@
         "historiaClinica": null,
         "edad": 82,
         "sexo": "M",
-        "cama": "9",
+        "cama": "12",
         "diagnostico": "Colecistitis aguda",
-        "sala": "Polivalente",
+        "sala": "1A",
         "estado": "ingresado",
         "reporte": "de cuidado",
         "tipo": "Urgencia",
@@ -229,7 +229,15 @@
         "tareas": [],
         "comentarios": [],
         "dosis": [],
-        "timeline": [],
+        "timeline": [
+          {
+            "id": "cb402411-c9be-41fd-a2c6-04ef2123adf6",
+            "tipo": "cambio",
+            "fecha": 1796124916113,
+            "texto": "Localización: Polivalente C9 → 1A C12",
+            "autor": "LuisDamar Martínez Hevia"
+          }
+        ],
         "checklists": {},
         "fotosCount": 0
       },
@@ -568,9 +576,9 @@
       },
       {
         "id": "b8785c49-2827-422a-92a2-a961d9ebaac1",
-        "texto": "Alfredo Hechevarría Guerrero - Polivalente (Cama 9): Colecistitis aguda",
-        "sala": "Polivalente",
-        "cama": "9",
+        "texto": "Alfredo Hechevarría Guerrero - 1A (Cama 12): Colecistitis aguda",
+        "sala": "1A",
+        "cama": "12",
         "completado": false,
         "pacienteId": "1796066164338"
       },
@@ -633,5 +641,5 @@
     ],
     "guardiaInicio": 1796044396742
   },
-  "actualizadoEn": 1796124906050
+  "actualizadoEn": 1796124916817
 }
