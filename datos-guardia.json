@@ -401,9 +401,9 @@
         "historiaClinica": null,
         "edad": 23,
         "sexo": "F",
-        "cama": null,
+        "cama": "19",
         "diagnostico": "Apendicitis aguda Complicada",
-        "sala": "SOP",
+        "sala": "1B",
         "estado": "ingresado",
         "reporte": "de cuidado",
         "tipo": "Urgencia",
@@ -430,6 +430,13 @@
             "tipo": "operacion",
             "fecha": 1796102685955,
             "texto": "Operado: Apendicectomía + Lavado — Dx Op: Apendicitis Aguda Gangrenada perforada en el tercio medio con peritonitis localizada",
+            "autor": "LuisDamar Martínez Hevia"
+          },
+          {
+            "id": "d1881d6e-b80d-460b-8c2e-a1c2ee0938e2",
+            "tipo": "cambio",
+            "fecha": 1796124947947,
+            "texto": "Localización: SOP → 1B C19",
             "autor": "LuisDamar Martínez Hevia"
           }
         ],
@@ -648,5 +655,5 @@
     ],
     "guardiaInicio": 1796044396742
   },
-  "actualizadoEn": 1796124931743
+  "actualizadoEn": 1796124948650
 }
