@@ -14,10 +14,46 @@
   ],
   "data": {
     "_v": 8,
-    "pacientes": [],
-    "pendientes": [],
+    "pacientes": [
+      {
+        "id": "1796259826580",
+        "nombre": "1",
+        "historiaClinica": null,
+        "edad": null,
+        "sexo": null,
+        "cama": "3",
+        "diagnostico": "Apendicitis aguda",
+        "sala": "1A",
+        "estado": "ingresado",
+        "reporte": "de cuidado",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": true,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [],
+        "comentarios": [],
+        "dosis": [],
+        "timeline": [],
+        "checklists": {},
+        "fotosCount": 0
+      }
+    ],
+    "pendientes": [
+      {
+        "id": "622cb6ad-70be-4daf-8e5c-a95f32b8ff5d",
+        "texto": "1 - 1A (Cama 3): Apendicitis aguda",
+        "sala": "1A",
+        "cama": "3",
+        "completado": false,
+        "pacienteId": "1796259826580"
+      }
+    ],
     "recados": [],
     "guardiaInicio": 1796259680207
   },
-  "actualizadoEn": 1796259682669
+  "actualizadoEn": 1796259827304
 }
