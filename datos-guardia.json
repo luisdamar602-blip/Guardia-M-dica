@@ -82,14 +82,22 @@
         "egresado": false,
         "operado": false,
         "fallecido": false,
-        "pendienteOperar": false,
+        "pendienteOperar": true,
         "cirugiaRealizada": null,
         "diagnosticoOperatorio": null,
         "comentariosOperacion": null,
         "tareas": [],
         "comentarios": [],
         "dosis": [],
-        "timeline": [],
+        "timeline": [
+          {
+            "id": "66e9db68-37b4-4a82-9bae-a166ee3e6771",
+            "tipo": "cambio",
+            "fecha": 1796260011879,
+            "texto": "Marcado para operar",
+            "autor": "Mandiel"
+          }
+        ],
         "checklists": {},
         "fotosCount": 0
       }
@@ -102,10 +110,18 @@
         "cama": "3",
         "completado": false,
         "pacienteId": "1796259826580"
+      },
+      {
+        "id": "b976311e-5139-44a2-a406-a6a83c9d4838",
+        "texto": "W - Polivalente (Cama 3): Dolor abdominal ",
+        "sala": "Polivalente",
+        "cama": "3",
+        "completado": false,
+        "pacienteId": "1796259973520"
       }
     ],
     "recados": [],
     "guardiaInicio": 1796259680207
   },
-  "actualizadoEn": 1796259974223
+  "actualizadoEn": 1796260012583
 }
