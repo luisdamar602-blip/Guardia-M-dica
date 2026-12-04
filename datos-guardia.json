@@ -159,6 +159,32 @@
         "timeline": [],
         "checklists": {},
         "fotosCount": 0
+      },
+      {
+        "id": "1796412833448",
+        "nombre": "Anónimo",
+        "historiaClinica": null,
+        "edad": null,
+        "sexo": null,
+        "cama": null,
+        "diagnostico": "Hernia incisional",
+        "sala": "Polivalente",
+        "estado": "ingresado",
+        "reporte": "de cuidado",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": true,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [],
+        "comentarios": [],
+        "dosis": [],
+        "timeline": [],
+        "checklists": {},
+        "fotosCount": 0
       }
     ],
     "pendientes": [
@@ -185,10 +211,18 @@
         "cama": null,
         "completado": false,
         "pacienteId": "1796412778354"
+      },
+      {
+        "id": "a5bd6923-f6b6-4407-9701-c83a32a1d656",
+        "texto": "Anónimo - Polivalente (Sin cama): Hernia incisional",
+        "sala": "Polivalente",
+        "cama": null,
+        "completado": false,
+        "pacienteId": "1796412833448"
       }
     ],
     "recados": [],
     "guardiaInicio": 1796260084921
   },
-  "actualizadoEn": 1796412805953
+  "actualizadoEn": 1796412834155
 }
