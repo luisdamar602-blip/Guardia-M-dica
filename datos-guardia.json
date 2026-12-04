@@ -47,7 +47,7 @@
         "historiaClinica": null,
         "edad": null,
         "sexo": "F",
-        "cama": null,
+        "cama": "6",
         "diagnostico": "Apendicitis aguda",
         "sala": "1B",
         "estado": "ingresado",
@@ -224,9 +224,9 @@
       },
       {
         "id": "676ba9ac-0d4f-4972-b673-99bd95a1d5b7",
-        "texto": "Anónimo - 1B (Sin cama): Apendicitis aguda",
+        "texto": "Anónimo - 1B (Cama 6): Apendicitis aguda",
         "sala": "1B",
-        "cama": null,
+        "cama": "6",
         "completado": false,
         "pacienteId": "1796412660296"
       },
@@ -250,5 +250,5 @@
     "recados": [],
     "guardiaInicio": 1796260084921
   },
-  "actualizadoEn": 1796416691738
+  "actualizadoEn": 1796417150305
 }
