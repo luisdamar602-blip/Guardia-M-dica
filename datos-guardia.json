@@ -14,10 +14,80 @@
   ],
   "data": {
     "_v": 8,
-    "pacientes": [],
-    "pendientes": [],
+    "pacientes": [
+      {
+        "id": "1796412613690",
+        "nombre": "Geiser",
+        "historiaClinica": null,
+        "edad": 31,
+        "sexo": "M",
+        "cama": null,
+        "diagnostico": "Apendicitis aguda",
+        "sala": "SOP",
+        "estado": "ingresado",
+        "reporte": "de cuidado",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": true,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [],
+        "comentarios": [],
+        "dosis": [],
+        "timeline": [],
+        "checklists": {},
+        "fotosCount": 0
+      },
+      {
+        "id": "1796412660296",
+        "nombre": "Anónimo",
+        "historiaClinica": null,
+        "edad": null,
+        "sexo": "F",
+        "cama": null,
+        "diagnostico": "Apendicitis aguda",
+        "sala": "1B",
+        "estado": "ingresado",
+        "reporte": "de cuidado",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": true,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [],
+        "comentarios": [],
+        "dosis": [],
+        "timeline": [],
+        "checklists": {},
+        "fotosCount": 0
+      }
+    ],
+    "pendientes": [
+      {
+        "id": "42ae1108-8440-4bfd-93fa-1254c1896e53",
+        "texto": "Geiser - SOP (Sin cama): Apendicitis aguda",
+        "sala": "SOP",
+        "cama": null,
+        "completado": false,
+        "pacienteId": "1796412613690"
+      },
+      {
+        "id": "676ba9ac-0d4f-4972-b673-99bd95a1d5b7",
+        "texto": "Anónimo - 1B (Sin cama): Apendicitis aguda",
+        "sala": "1B",
+        "cama": null,
+        "completado": false,
+        "pacienteId": "1796412660296"
+      }
+    ],
     "recados": [],
     "guardiaInicio": 1796260084921
   },
-  "actualizadoEn": 1796260087362
+  "actualizadoEn": 1796412661003
 }
