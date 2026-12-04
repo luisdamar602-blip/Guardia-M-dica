@@ -35,7 +35,14 @@
         "diagnosticoOperatorio": null,
         "comentariosOperacion": null,
         "tareas": [],
-        "comentarios": [],
+        "comentarios": [
+          {
+            "id": "fa774a49-dea1-4531-9fe2-42c9397ec7e5",
+            "texto": "En estado flegmonosa",
+            "fecha": 1796416611183,
+            "autor": "Anónimo"
+          }
+        ],
         "dosis": [],
         "timeline": [],
         "checklists": {},
@@ -250,5 +257,5 @@
     "recados": [],
     "guardiaInicio": 1796260084921
   },
-  "actualizadoEn": 1796412861070
+  "actualizadoEn": 1796416611964
 }
