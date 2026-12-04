@@ -66,6 +66,73 @@
         "timeline": [],
         "checklists": {},
         "fotosCount": 0
+      },
+      {
+        "id": "1796412735412",
+        "nombre": "Anónimo",
+        "historiaClinica": null,
+        "edad": null,
+        "sexo": "M",
+        "cama": null,
+        "diagnostico": "Obstrucción intestinal x brida",
+        "sala": "SOP",
+        "estado": "ingresado",
+        "reporte": "de cuidado",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": false,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [],
+        "comentarios": [
+          {
+            "id": "4fbc67f8-2144-4a01-8670-26d2c8eb0d1f",
+            "texto": "Lisis de brida",
+            "fecha": 1796412735413,
+            "autor": "Anónimo"
+          }
+        ],
+        "dosis": [],
+        "timeline": [
+          {
+            "id": "d9bb6535-5298-4720-a639-08ff511f77c7",
+            "tipo": "cambio",
+            "fecha": 1796412750072,
+            "texto": "Movido de 1B a SOP",
+            "autor": "Anónimo"
+          }
+        ],
+        "checklists": {},
+        "fotosCount": 0
+      },
+      {
+        "id": "1796412778354",
+        "nombre": "Anónimo",
+        "historiaClinica": null,
+        "edad": null,
+        "sexo": null,
+        "cama": null,
+        "diagnostico": "Apendicitis aguda",
+        "sala": "Polivalente",
+        "estado": "ingresado",
+        "reporte": "de cuidado",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": true,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [],
+        "comentarios": [],
+        "dosis": [],
+        "timeline": [],
+        "checklists": {},
+        "fotosCount": 0
       }
     ],
     "pendientes": [
@@ -84,10 +151,18 @@
         "cama": null,
         "completado": false,
         "pacienteId": "1796412660296"
+      },
+      {
+        "id": "7ab4cb43-0d0e-4311-bc7a-533233be8841",
+        "texto": "Anónimo - Polivalente (Sin cama): Apendicitis aguda",
+        "sala": "Polivalente",
+        "cama": null,
+        "completado": false,
+        "pacienteId": "1796412778354"
       }
     ],
     "recados": [],
     "guardiaInicio": 1796260084921
   },
-  "actualizadoEn": 1796412661003
+  "actualizadoEn": 1796412779058
 }
