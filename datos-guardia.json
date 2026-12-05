@@ -60,10 +60,10 @@
       },
       {
         "id": "1796478602431",
-        "nombre": "Anónimo",
+        "nombre": "Bertha Villa Sánchez",
         "historiaClinica": null,
-        "edad": null,
-        "sexo": null,
+        "edad": 68,
+        "sexo": "F",
         "cama": null,
         "diagnostico": "Úlcera gastroduodenal perforada ",
         "sala": "SOP",
@@ -340,7 +340,7 @@
     "guardiaInicio": 1796478411499
   },
   "widget": {
-    "actualizadoEn": "2026-12-06T00:01:31.044Z",
+    "actualizadoEn": "2026-12-06T00:02:02.417Z",
     "ingresos": 1,
     "cirugias": 4,
     "graves": 1,
@@ -351,5 +351,5 @@
       "Anónimo - Cuerpo de Guardia (Sin cama): Apendicitis aguda"
     ]
   },
-  "actualizadoEn": 1796515291045
+  "actualizadoEn": 1796515322418
 }
