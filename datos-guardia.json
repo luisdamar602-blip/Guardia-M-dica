@@ -92,6 +92,32 @@
         "timeline": [],
         "checklists": {},
         "fotosCount": 0
+      },
+      {
+        "id": "1796478642204",
+        "nombre": "Anónimo",
+        "historiaClinica": null,
+        "edad": null,
+        "sexo": null,
+        "cama": "23",
+        "diagnostico": "Apendicitis Aguda ",
+        "sala": "1A",
+        "estado": "ingreso_anterior",
+        "reporte": "de cuidado",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": true,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [],
+        "comentarios": [],
+        "dosis": [],
+        "timeline": [],
+        "checklists": {},
+        "fotosCount": 0
       }
     ],
     "pendientes": [
@@ -110,23 +136,32 @@
         "cama": "9",
         "completado": false,
         "pacienteId": "1796478602431"
+      },
+      {
+        "id": "37a56d21-08e0-4922-ab09-6f19d21987f6",
+        "texto": "Anónimo - 1A (Cama 23): Apendicitis Aguda ",
+        "sala": "1A",
+        "cama": "23",
+        "completado": false,
+        "pacienteId": "1796478642204"
       }
     ],
     "recados": [],
     "guardiaInicio": 1796478411499
   },
   "widget": {
-    "actualizadoEn": "2026-12-05T13:50:22.955Z",
+    "actualizadoEn": "2026-12-05T13:50:42.906Z",
     "ingresos": 0,
     "cirugias": 0,
     "graves": 0,
-    "pendientesOperar": 2,
+    "pendientesOperar": 3,
     "tareasPendientes": 0,
     "recadosPendientes": 0,
     "topPendientes": [
       "Anónimo - Polivalente (Cama 8): Apendicitis aguda",
-      "Anónimo - Polivalente (Cama 9): Úlcera gastroduodenal perforada "
+      "Anónimo - Polivalente (Cama 9): Úlcera gastroduodenal perforada ",
+      "Anónimo - 1A (Cama 23): Apendicitis Aguda "
     ]
   },
-  "actualizadoEn": 1796478622955
+  "actualizadoEn": 1796478642906
 }
