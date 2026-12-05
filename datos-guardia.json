@@ -295,7 +295,7 @@
         "edad": null,
         "sexo": null,
         "cama": "1",
-        "diagnostico": "Hidroneumotorax",
+        "diagnostico": "Hidroneumotorax izquierdo",
         "sala": "1A",
         "estado": "ingresado",
         "reporte": "de cuidado",
@@ -370,7 +370,7 @@
       },
       {
         "id": "5dade051-3fc4-4056-8711-70e805b7e4ad",
-        "texto": "Anónimo - 1A (Cama 1): Hidroneumotorax",
+        "texto": "Anónimo - 1A (Cama 1): Hidroneumotorax izquierdo",
         "sala": "1A",
         "cama": "1",
         "completado": false,
@@ -402,7 +402,7 @@
     "guardiaInicio": 1796478411499
   },
   "widget": {
-    "actualizadoEn": "2026-12-06T00:13:27.543Z",
+    "actualizadoEn": "2026-12-06T00:13:46.228Z",
     "ingresos": 3,
     "cirugias": 4,
     "graves": 1,
@@ -411,8 +411,8 @@
     "recadosPendientes": 2,
     "topPendientes": [
       "Anónimo - 1B (Cama 7): Apendicitis aguda",
-      "Anónimo - 1A (Cama 1): Hidroneumotorax"
+      "Anónimo - 1A (Cama 1): Hidroneumotorax izquierdo"
     ]
   },
-  "actualizadoEn": 1796516007543
+  "actualizadoEn": 1796516026228
 }
