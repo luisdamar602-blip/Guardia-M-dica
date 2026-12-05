@@ -17,10 +17,10 @@
     "pacientes": [
       {
         "id": "1796478586426",
-        "nombre": "Anónimo",
+        "nombre": "Miguel Ramos Castillo",
         "historiaClinica": null,
-        "edad": null,
-        "sexo": null,
+        "edad": 34,
+        "sexo": "M",
         "cama": null,
         "diagnostico": "Apendicitis aguda",
         "sala": "SOP",
@@ -340,7 +340,7 @@
     "guardiaInicio": 1796478411499
   },
   "widget": {
-    "actualizadoEn": "2026-12-06T00:00:41.626Z",
+    "actualizadoEn": "2026-12-06T00:01:31.044Z",
     "ingresos": 1,
     "cirugias": 4,
     "graves": 1,
@@ -351,5 +351,5 @@
       "Anónimo - Cuerpo de Guardia (Sin cama): Apendicitis aguda"
     ]
   },
-  "actualizadoEn": 1796515241631
+  "actualizadoEn": 1796515291045
 }
