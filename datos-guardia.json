@@ -151,23 +151,28 @@
         "id": "f62efc52-f4c2-4aa0-879b-b01c0f39f6a0",
         "texto": "3G-7 gastrostomia",
         "completado": false
+      },
+      {
+        "id": "12942f5d-f1f0-4329-a4a6-2205ab54ba53",
+        "texto": "UCIA- 3 cura de HQ",
+        "completado": false
       }
     ],
     "guardiaInicio": 1796478411499
   },
   "widget": {
-    "actualizadoEn": "2026-12-05T13:51:13.835Z",
+    "actualizadoEn": "2026-12-05T14:06:11.851Z",
     "ingresos": 0,
     "cirugias": 0,
     "graves": 0,
     "pendientesOperar": 3,
     "tareasPendientes": 0,
-    "recadosPendientes": 1,
+    "recadosPendientes": 2,
     "topPendientes": [
       "Anónimo - Polivalente (Cama 8): Apendicitis aguda",
       "Anónimo - Polivalente (Cama 9): Úlcera gastroduodenal perforada ",
       "Anónimo - 1A (Cama 23): Apendicitis Aguda "
     ]
   },
-  "actualizadoEn": 1796478673835
+  "actualizadoEn": 1796479571857
 }
