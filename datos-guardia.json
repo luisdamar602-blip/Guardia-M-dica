@@ -144,6 +144,32 @@
         "timeline": [],
         "checklists": {},
         "fotosCount": 0
+      },
+      {
+        "id": "1796487655106",
+        "nombre": "Anónimo",
+        "historiaClinica": null,
+        "edad": null,
+        "sexo": null,
+        "cama": "5",
+        "diagnostico": "OIM x Bridas ",
+        "sala": "Polivalente",
+        "estado": "ingreso_anterior",
+        "reporte": "de cuidado",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": false,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [],
+        "comentarios": [],
+        "dosis": [],
+        "timeline": [],
+        "checklists": {},
+        "fotosCount": 0
       }
     ],
     "pendientes": [
@@ -195,7 +221,7 @@
     "guardiaInicio": 1796478411499
   },
   "widget": {
-    "actualizadoEn": "2026-12-05T15:05:43.820Z",
+    "actualizadoEn": "2026-12-05T16:20:55.810Z",
     "ingresos": 0,
     "cirugias": 0,
     "graves": 0,
@@ -209,5 +235,5 @@
       "Idalberto Estrada Paneque - Cuerpo de Guardia (Sin cama): Colecistitis Aguda "
     ]
   },
-  "actualizadoEn": 1796483143826
+  "actualizadoEn": 1796487655812
 }
