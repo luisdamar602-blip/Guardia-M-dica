@@ -245,9 +245,9 @@
         "historiaClinica": null,
         "edad": null,
         "sexo": "F",
-        "cama": null,
+        "cama": "7",
         "diagnostico": "Apendicitis aguda",
-        "sala": "Cuerpo de Guardia",
+        "sala": "1B",
         "estado": "ingresado",
         "reporte": "de cuidado",
         "tipo": "Urgencia",
@@ -261,7 +261,15 @@
         "tareas": [],
         "comentarios": [],
         "dosis": [],
-        "timeline": [],
+        "timeline": [
+          {
+            "id": "7739f772-199c-4fd9-9a95-d21174cb3fb8",
+            "tipo": "cambio",
+            "fecha": 1796515812822,
+            "texto": "Localización: Cuerpo de Guardia → 1B C7",
+            "autor": "LuisDamar Martínez Hevia"
+          }
+        ],
         "checklists": {},
         "fotosCount": 0
       }
@@ -313,9 +321,9 @@
       },
       {
         "id": "11bc68ce-ed19-4375-804b-0c0fa322084a",
-        "texto": "Anónimo - Cuerpo de Guardia (Sin cama): Apendicitis aguda",
-        "sala": "Cuerpo de Guardia",
-        "cama": null,
+        "texto": "Anónimo - 1B (Cama 7): Apendicitis aguda",
+        "sala": "1B",
+        "cama": "7",
         "completado": false,
         "pacienteId": "1796497987559"
       }
@@ -340,7 +348,7 @@
     "guardiaInicio": 1796478411499
   },
   "widget": {
-    "actualizadoEn": "2026-12-06T00:02:02.417Z",
+    "actualizadoEn": "2026-12-06T00:10:13.526Z",
     "ingresos": 1,
     "cirugias": 4,
     "graves": 1,
@@ -348,8 +356,8 @@
     "tareasPendientes": 0,
     "recadosPendientes": 3,
     "topPendientes": [
-      "Anónimo - Cuerpo de Guardia (Sin cama): Apendicitis aguda"
+      "Anónimo - 1B (Cama 7): Apendicitis aguda"
     ]
   },
-  "actualizadoEn": 1796515322418
+  "actualizadoEn": 1796515813526
 }
