@@ -14,20 +14,58 @@
   ],
   "data": {
     "_v": 8,
-    "pacientes": [],
-    "pendientes": [],
+    "pacientes": [
+      {
+        "id": "1796478586426",
+        "nombre": "Anónimo",
+        "historiaClinica": null,
+        "edad": null,
+        "sexo": null,
+        "cama": "8",
+        "diagnostico": "Apendicitis aguda",
+        "sala": "Polivalente",
+        "estado": "ingreso_anterior",
+        "reporte": "de cuidado",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": true,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [],
+        "comentarios": [],
+        "dosis": [],
+        "timeline": [],
+        "checklists": {},
+        "fotosCount": 0
+      }
+    ],
+    "pendientes": [
+      {
+        "id": "3f66a3c2-cc84-4109-8e0d-7f215abc5920",
+        "texto": "Anónimo - Polivalente (Cama 8): Apendicitis aguda",
+        "sala": "Polivalente",
+        "cama": "8",
+        "completado": false,
+        "pacienteId": "1796478586426"
+      }
+    ],
     "recados": [],
     "guardiaInicio": 1796478411499
   },
   "widget": {
-    "actualizadoEn": "2026-12-05T13:46:53.071Z",
+    "actualizadoEn": "2026-12-05T13:49:47.134Z",
     "ingresos": 0,
     "cirugias": 0,
     "graves": 0,
-    "pendientesOperar": 0,
+    "pendientesOperar": 1,
     "tareasPendientes": 0,
     "recadosPendientes": 0,
-    "topPendientes": []
+    "topPendientes": [
+      "Anónimo - Polivalente (Cama 8): Apendicitis aguda"
+    ]
   },
-  "actualizadoEn": 1796478413078
+  "actualizadoEn": 1796478587136
 }
