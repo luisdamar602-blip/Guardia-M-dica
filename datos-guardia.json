@@ -51,14 +51,14 @@
         "diagnostico": "Úlcera gastroduodenal perforada ",
         "sala": "SOP",
         "estado": "ingreso_anterior",
-        "reporte": "de cuidado",
+        "reporte": "grave",
         "tipo": "Urgencia",
         "egresado": false,
-        "operado": false,
+        "operado": true,
         "fallecido": false,
-        "pendienteOperar": true,
-        "cirugiaRealizada": null,
-        "diagnosticoOperatorio": null,
+        "pendienteOperar": false,
+        "cirugiaRealizada": "Desbridamiento + lavado + drenaje",
+        "diagnosticoOperatorio": "Peritonitis fibrinopurulenta difusa por residiva tumoral perforada",
         "comentariosOperacion": null,
         "tareas": [],
         "comentarios": [],
@@ -70,10 +70,26 @@
             "fecha": 1796488375999,
             "texto": "Localización: Polivalente C9 → SOP",
             "autor": "LuisDamar Martínez Hevia"
+          },
+          {
+            "id": "ce5f96c6-c460-4ebf-bf1c-58a65c8be856",
+            "tipo": "cambio",
+            "fecha": 1796497052332,
+            "texto": "Reporte cambiado: de cuidado → grave",
+            "autor": "LuisDamar Martínez Hevia"
+          },
+          {
+            "id": "294de966-9fa1-431a-9b6c-0c30f8e868bd",
+            "tipo": "operacion",
+            "fecha": 1796497052332,
+            "texto": "Operado: Desbridamiento + lavado + drenaje — Dx Op: Peritonitis fibrinopurulenta difusa por residiva tumoral perforada",
+            "autor": "LuisDamar Martínez Hevia"
           }
         ],
         "checklists": {},
-        "fotosCount": 0
+        "fotosCount": 0,
+        "comentariosOperatorio": null,
+        "operadoFecha": 1796497052331
       },
       {
         "id": "1796478614832",
@@ -194,8 +210,11 @@
         "texto": "Anónimo - SOP (Sin cama): Úlcera gastroduodenal perforada ",
         "sala": "SOP",
         "cama": null,
-        "completado": false,
-        "pacienteId": "1796478602431"
+        "completado": true,
+        "pacienteId": "1796478602431",
+        "cirugiaRealizada": "Desbridamiento + lavado + drenaje",
+        "diagnosticoOperatorio": "Peritonitis fibrinopurulenta difusa por residiva tumoral perforada",
+        "comentariosOperatorio": null
       },
       {
         "id": "37a56d21-08e0-4922-ab09-6f19d21987f6",
@@ -234,19 +253,18 @@
     "guardiaInicio": 1796478411499
   },
   "widget": {
-    "actualizadoEn": "2026-12-05T16:32:56.703Z",
+    "actualizadoEn": "2026-12-05T18:57:33.039Z",
     "ingresos": 0,
-    "cirugias": 0,
-    "graves": 0,
-    "pendientesOperar": 4,
+    "cirugias": 1,
+    "graves": 1,
+    "pendientesOperar": 3,
     "tareasPendientes": 0,
     "recadosPendientes": 3,
     "topPendientes": [
       "Anónimo - Polivalente (Cama 8): Apendicitis aguda",
-      "Anónimo - SOP (Sin cama): Úlcera gastroduodenal perforada ",
       "Anónimo - 1A (Cama 23): Apendicitis Aguda ",
       "Idalberto Estrada Paneque - Cuerpo de Guardia (Sin cama): Colecistitis Aguda "
     ]
   },
-  "actualizadoEn": 1796488376703
+  "actualizadoEn": 1796497053045
 }
