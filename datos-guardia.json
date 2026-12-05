@@ -146,22 +146,28 @@
         "pacienteId": "1796478642204"
       }
     ],
-    "recados": [],
+    "recados": [
+      {
+        "id": "f62efc52-f4c2-4aa0-879b-b01c0f39f6a0",
+        "texto": "3G-7 gastrostomia",
+        "completado": false
+      }
+    ],
     "guardiaInicio": 1796478411499
   },
   "widget": {
-    "actualizadoEn": "2026-12-05T13:50:42.906Z",
+    "actualizadoEn": "2026-12-05T13:51:13.835Z",
     "ingresos": 0,
     "cirugias": 0,
     "graves": 0,
     "pendientesOperar": 3,
     "tareasPendientes": 0,
-    "recadosPendientes": 0,
+    "recadosPendientes": 1,
     "topPendientes": [
       "Anónimo - Polivalente (Cama 8): Apendicitis aguda",
       "Anónimo - Polivalente (Cama 9): Úlcera gastroduodenal perforada ",
       "Anónimo - 1A (Cama 23): Apendicitis Aguda "
     ]
   },
-  "actualizadoEn": 1796478642906
+  "actualizadoEn": 1796478673835
 }
