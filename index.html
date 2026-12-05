@@ -291,7 +291,7 @@ textarea{resize:vertical;min-height:50px;font-family:inherit}
 /* PRINT */
 @media print{
   body{padding:20px!important;background:#fff!important}
-  .floating-container,.tabs,.search-container,.btn-icon,.btn-main,.btn-action,.actions-right,.header-actions,.modal-overlay,.perfil-badge,.filtro-toggle,.dash-top-bar,.more-menu-wrap,.ronda-btn{display:none!important}
+  .floating-container,.tabs,.search-container,.btn-icon,.btn-main,.btn-action,.actions-right,.header-actions,.modal-overlay,.perfil-badge,.filtro-toggle,.dash-top-bar,.more-menu-wrap,.ronda-btn,#btn-instalar-pwa{display:none!important}
   .salas-container{display:block!important}
   .sala-card{break-inside:avoid;page-break-inside:avoid;margin-bottom:20px!important}
   .dashboard-grid{display:grid!important;grid-template-columns:repeat(3,1fr)!important}
@@ -331,14 +331,14 @@ textarea{resize:vertical;min-height:50px;font-family:inherit}
   </div>
 </header>
 
-<!-- Modal de Sincronización GitHub -->
+<!-- Modal de Sincronización GitHub + Datos para Widget Android -->
 <div class="modal-overlay" id="modalSyncGitHub" onclick="cerrarModalAfuera(event,'modalSyncGitHub')">
   <div class="modal-content">
     <span class="modal-close" onclick="cerrarModal('modalSyncGitHub')">&times;</span>
-    <h2>☁️ Sincronización GitHub</h2>
+    <h2>☁️ Sincronización GitHub & Widget</h2>
     <p id="ghModoBanner" style="font-size:12px;font-weight:600;padding:8px 10px;border-radius:8px;margin-bottom:10px;background:#e0f2fe;color:#0369a1;"></p>
     <p style="font-size:12px;color:var(--text-light);margin-bottom:10px;">
-      Sin token: solo lectura (descarga desde el repo). Con token: lectura y escritura (sube cambios).
+      Sin token: solo lectura (descarga desde el repo). Con token: lectura y escritura (sube cambios y el bloque <code>widget</code> del JSON para tu widget en Android).
     </p>
     <input type="text" id="ghOwner" placeholder="Usuario u organización de GitHub">
     <input type="text" id="ghRepo" placeholder="Nombre del repositorio (ej: guardia-cirugia)">
@@ -350,6 +350,18 @@ textarea{resize:vertical;min-height:50px;font-family:inherit}
       <button type="button" id="btnGhRefrescar" class="btn-main" onclick="descargarDesdeGitHub(true)">🔄 Refrescar</button>
     </div>
     <p id="ghEstadoTexto" style="font-size:11px;color:var(--text-light);margin-top:10px;"></p>
+
+    <div style="margin-top:12px;padding:10px;background:#f8fafc;border:1px solid var(--border);border-radius:8px;">
+      <div style="font-size:12px;font-weight:600;color:var(--text);margin-bottom:4px;">📱 URL JSON para widget en Android</div>
+      <p style="font-size:11px;color:var(--text-light);margin-bottom:6px;">
+        Usa esta URL en tu app de widgets Android (lectura periódica JSON) para leer <code>widget</code> (contadores y pendientes):
+      </p>
+      <div style="display:flex;gap:6px;">
+        <input type="text" id="ghWidgetRawUrl" readonly placeholder="Completa usuario, repo y ruta..." style="margin-bottom:0;font-size:11px;background:#fff;">
+        <button type="button" class="btn-main btn-sm" onclick="copiarUrlWidgetAndroid()">📋 Copiar</button>
+      </div>
+    </div>
+
     <div style="margin-top:14px;padding-top:12px;border-top:1px dashed var(--border);">
       <p style="font-size:12px;font-weight:600;color:var(--text);margin-bottom:6px;">
         🔗 Vincular otro dispositivo con enlace
@@ -685,17 +697,9 @@ textarea{resize:vertical;min-height:50px;font-family:inherit}
 <div class="modal-overlay" id="modalEditarRecado" onclick="cerrarModalAfuera(event,'modalEditarRecado')">
   <div class="modal-content">
     <span class="modal-close" onclick="cerrarModal('modalEditarRecado')">&times;</span>
-    <h2>✏️ Editar Recado / Conducta</h2>
+    <h2>✏️ Editar Recado</h2>
     <input type="hidden" id="editRecadoId">
-    <label style="font-size:12px;color:var(--text-light);display:block;margin-bottom:4px;">Recado / Motivo</label>
-    <input type="text" id="editRecadoTexto" placeholder="Descripción del recado" required>
-    <label style="font-size:12px;color:var(--text-light);display:block;margin-bottom:4px;">Conducta tomada / Resolución</label>
-    <textarea id="editRecadoConducta" placeholder="Escribe la conducta tomada o resolución..." rows="3"></textarea>
-    <div class="checkbox-group" onclick="const cb=document.getElementById('editRecadoCompletado');if(event.target!==cb)cb.checked=!cb.checked;">
-      <input type="checkbox" id="editRecadoCompletado">
-      <span class="checkmark"></span>
-      <label for="editRecadoCompletado">✅ Marcar como resuelto / completado</label>
-    </div>
+    <input type="text" id="editRecadoTexto" required>
     <button class="btn-main" onclick="guardarEdicionRecado()">Actualizar</button>
   </div>
 </div>
@@ -749,14 +753,13 @@ textarea{resize:vertical;min-height:50px;font-family:inherit}
   </div>
 </div>
 
-<!-- MODAL: RECADO (SIN SELECTOR DE SALA) -->
+<!-- MODAL: RECADO -->
 <div class="modal-overlay" id="modalRecado" onclick="cerrarModalAfuera(event,'modalRecado')">
   <div class="modal-content">
     <span class="modal-close" onclick="cerrarModal('modalRecado')">&times;</span>
     <h2>📝 Nuevo Recado</h2>
     <form onsubmit="agregarRecado(event)">
       <input type="text" id="inputRecado" placeholder="Ej: Revisar drenaje o pedir analítica" required>
-      <textarea id="inputRecadoConducta" placeholder="Conducta tomada / resolución (opcional)" rows="2"></textarea>
       <button type="submit" class="btn-main">Añadir</button>
     </form>
   </div>
@@ -1367,6 +1370,7 @@ function enviarDatosPorWhatsApp() {
     _v: SCHEMA_VERSION,
     salas: listadoSalas,
     data: data,
+    widget: construirResumenWidget(),
     t: Date.now()
   };
 
@@ -1506,12 +1510,64 @@ function toggleCampoCama(){
 }
 
 /* ============================================================
-   GITHUB SYNC
+   GITHUB SYNC + ESTRUCTURA PARA WIDGET ANDROID (OPCIÓN 1)
 ============================================================ */
 const GH_CONFIG_KEY = 'guardiaGitHubSyncConfig';
 let ghConfig = { owner: '', repo: '', path: 'datos-guardia.json', token: '', sha: null };
 let ghSubiendo = false;
 let ghSyncTimer = null;
+
+function construirResumenWidget() {
+  const activos = (data.pacientes || []).filter(p => !p.egresado);
+  const pendientesActivos = (data.pendientes || []).filter(i => !i.completado);
+  const recadosActivos = (data.recados || []).filter(i => !i.completado);
+
+  let tareasPendientes = 0;
+  activos.forEach(p => {
+    tareasPendientes += (p.tareas || []).filter(t => !t.completado).length;
+  });
+
+  return {
+    actualizadoEn: new Date().toISOString(),
+    ingresos: activos.filter(p => p.estado === 'ingresado').length,
+    cirugias: activos.filter(p => p.operado).length,
+    graves: activos.filter(p => p.reporte === 'grave' || p.reporte === 'critico').length,
+    pendientesOperar: pendientesActivos.length,
+    tareasPendientes,
+    recadosPendientes: recadosActivos.length,
+    topPendientes: pendientesActivos.slice(0, 5).map(i => i.texto)
+  };
+}
+
+function obtenerUrlRawWidgetGitHub(owner, repo, path) {
+  if (!owner || !repo || !path) return '';
+  const cleanPath = String(path).replace(/^\/+/, '');
+  return `https://raw.githubusercontent.com/${encodeURIComponent(owner)}/refs/heads/main/${cleanPath}`;
+}
+
+function refrescarCampoUrlWidget() {
+  const inp = document.getElementById('ghWidgetRawUrl');
+  if (!inp) return;
+  const owner = (document.getElementById('ghOwner')?.value ?? ghConfig.owner ?? '').trim();
+  const repo = (document.getElementById('ghRepo')?.value ?? ghConfig.repo ?? '').trim();
+  const path = ((document.getElementById('ghPath')?.value ?? ghConfig.path ?? 'datos-guardia.json').trim() || 'datos-guardia.json');
+  inp.value = obtenerUrlRawWidgetGitHub(owner, repo, path);
+}
+
+function copiarUrlWidgetAndroid() {
+  const inp = document.getElementById('ghWidgetRawUrl');
+  if (!inp || !inp.value) {
+    alert('Completa primero Usuario, Repositorio y Ruta del archivo.');
+    return;
+  }
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(inp.value)
+      .then(() => alert('✅ URL JSON del widget copiada al portapapeles.'))
+      .catch(() => prompt('Copia esta URL:', inp.value));
+  } else {
+    prompt('Copia esta URL:', inp.value);
+  }
+}
 
 function esModoSoloLecturaGitHub() {
   return Boolean(ghConfig.owner && ghConfig.repo && ghConfig.path && !ghConfig.token);
@@ -1680,6 +1736,8 @@ function actualizarEstadoModalGitHub() {
     btnRefrescar.style.opacity = tieneConfigBase ? '1' : '0.45';
     btnRefrescar.style.cursor = tieneConfigBase ? 'pointer' : 'not-allowed';
   }
+
+  refrescarCampoUrlWidget();
 }
 
 function abrirModalSyncGitHub() {
@@ -1793,7 +1851,13 @@ async function subirDatosAGitHub(mostrarAlerta = false) {
   actualizarBadgeGitHub();
 
   const url = `https://api.github.com/repos/${encodeURIComponent(ghConfig.owner)}/${encodeURIComponent(ghConfig.repo)}/contents/${encodeURIComponent(ghConfig.path)}`;
-  const payloadObj = { _v: SCHEMA_VERSION, salas: listadoSalas, data: data, actualizadoEn: Date.now() };
+  const payloadObj = {
+    _v: SCHEMA_VERSION,
+    salas: listadoSalas,
+    data: data,
+    widget: construirResumenWidget(),
+    actualizadoEn: Date.now()
+  };
   const contentBase64 = btoa(unescape(encodeURIComponent(JSON.stringify(payloadObj, null, 2))));
 
   try {
@@ -1824,7 +1888,7 @@ async function subirDatosAGitHub(mostrarAlerta = false) {
     const resJson = await resp.json();
     ghConfig.sha = resJson.content?.sha || ghConfig.sha;
     localStorage.setItem(GH_CONFIG_KEY, JSON.stringify(ghConfig));
-    if (mostrarAlerta) alert('✅ Sincronizado con GitHub.');
+    if (mostrarAlerta) alert('✅ Sincronizado con GitHub (datos + resumen widget).');
   } catch (err) {
     console.error(err);
     if (mostrarAlerta) alert('❌ Error al subir a GitHub: ' + err.message);
@@ -2340,8 +2404,21 @@ function renderizarStats(){
 }
 
 /* ============================================================
-   INIT
+   INIT + HASH DE ACCESO RÁPIDO DESDE WIDGET / ATAJOS
 ============================================================ */
+function procesarHashAccesoRapido() {
+  const h = (window.location.hash || '').replace(/^#/, '');
+  if (!h || h.startsWith('config=') || h.startsWith('sync=')) return;
+  if (h === 'modalPaciente') {
+    abrirModal('modalPaciente');
+  } else if (h === 'modalPendiente') {
+    cambiarTab('pendientes');
+    abrirModal('modalPendiente');
+  } else if (['salas', 'lista', 'pendientes', 'recados', 'estadisticas'].includes(h)) {
+    cambiarTab(h);
+  }
+}
+
 window.addEventListener('DOMContentLoaded', async () => {
   cargarSalas();
   cargarPerfil();
@@ -2364,7 +2441,10 @@ window.addEventListener('DOMContentLoaded', async () => {
   mostrarGestionSalas();
   toggleCampoCama();
   aplicarModoSoloLecturaUI();
+  procesarHashAccesoRapido();
 });
+
+window.addEventListener('hashchange', procesarHashAccesoRapido);
 
 document.addEventListener('visibilitychange', () => {
   if (document.visibilityState === 'visible' && tieneConfigLecturaGitHub() && !ghSubiendo) {
@@ -3451,52 +3531,34 @@ function registrarOperacion(){
 }
 
 /* ============================================================
-   RECADOS (CONDUCTA TOMADA + EDICIÓN Y REORDENAMIENTO)
+   RECADOS
 ============================================================ */
 function agregarRecado(e){
   e.preventDefault();
   const input = document.getElementById('inputRecado');
-  const inputCond = document.getElementById('inputRecadoConducta');
   const txt = input.value.trim();
-  const conducta = inputCond ? inputCond.value.trim() : '';
   if(!txt)return;
-  data.recados.push({
-    id: uid(),
-    texto: txt,
-    conducta: conducta || '',
-    completado: false,
-    fecha: Date.now(),
-    autor: perfil.nombre || ''
-  });
+  data.recados.push({id:uid(),texto:txt,completado:false});
   input.value = '';
-  if(inputCond)inputCond.value = '';
   guardarEnLocalStorage();
   renderizarLista('recados','listaRecados');
   cerrarModal('modalRecado');
 }
-function editarRecado(id, forzarCompletado = false){
+function editarRecado(id){
   const item = data.recados.find(i=>i.id===id);
   if(item){
     document.getElementById('editRecadoId').value = id;
     document.getElementById('editRecadoTexto').value = item.texto;
-    document.getElementById('editRecadoConducta').value = item.conducta || '';
-    document.getElementById('editRecadoCompletado').checked = forzarCompletado ? true : Boolean(item.completado);
     abrirModal('modalEditarRecado');
-    if(forzarCompletado)setTimeout(()=>document.getElementById('editRecadoConducta').focus(),200);
   }
 }
 function guardarEdicionRecado(){
   const id = document.getElementById('editRecadoId').value;
   const txt = document.getElementById('editRecadoTexto').value.trim();
-  const conducta = document.getElementById('editRecadoConducta').value.trim();
-  const completado = document.getElementById('editRecadoCompletado').checked;
   if(!txt){alert('Ingresa un texto.');return;}
   const item = data.recados.find(i=>i.id===id);
   if(item){
     item.texto = txt;
-    item.conducta = conducta;
-    item.completado = completado;
-    if(completado && !item.fechaResolucion)item.fechaResolucion = Date.now();
     guardarEnLocalStorage();
     renderizarLista('recados','listaRecados');
     cerrarModal('modalEditarRecado');
@@ -3533,17 +3595,13 @@ function renderizarLista(key, elId){
     } else {
       acciones = `<div class="task-actions">
         ${btnUp}${btnDown}
-        <button class="btn-task" onclick="editarRecado('${item.id}', false)" title="Editar recado / conducta">✏️</button>
-        <button class="btn-task" onclick="alternarItem('${key}','${item.id}')" title="${item.completado?'Reabrir':'Resolver / Marcar'}">${item.completado?'↩️':'✅'}</button>
+        <button class="btn-task" onclick="editarRecado('${item.id}')" title="Editar">✏️</button>
+        <button class="btn-task" onclick="alternarItem('${key}','${item.id}')" title="Marcar">${item.completado?'↩️':'✅'}</button>
         <button class="btn-task" onclick="eliminarItem('${key}','${item.id}')" title="Borrar">🗑️</button>
       </div>`;
     }
     let infoExtra = '';
-    if(key==='pendientes' && item.completado && item.cirugiaRealizada){
-      infoExtra = `<div style="font-size:10px;color:var(--operado);">🩸 ${esc(item.cirugiaRealizada)}</div>`;
-    } else if(key==='recados' && item.conducta){
-      infoExtra = `<div style="font-size:11px;color:var(--primary-dark);margin-top:3px;padding:3px 6px;background:var(--primary-light);border-left:2px solid var(--primary);border-radius:4px;">🩺 <strong>Conducta:</strong> ${esc(item.conducta)}</div>`;
-    }
+    if(key==='pendientes' && item.completado && item.cirugiaRealizada)infoExtra = `<div style="font-size:10px;color:var(--operado);">🩸 ${esc(item.cirugiaRealizada)}</div>`;
     li.innerHTML = `<div style="flex:1;"><span class="task-text">${esc(item.texto)}</span>${infoExtra}</div>${acciones}`;
     ul.appendChild(li);
   });
@@ -3552,14 +3610,7 @@ function renderizarLista(key, elId){
 }
 function alternarItem(key,id){
   const item = data[key].find(i=>i.id===id);
-  if(!item)return;
-  if(key==='recados' && !item.completado){
-    editarRecado(id, true);
-    return;
-  }
-  item.completado=!item.completado;
-  guardarEnLocalStorage();
-  renderizarLista(key,key==='pendientes'?'listaPendientes':'listaRecados');
+  if(item){item.completado=!item.completado;guardarEnLocalStorage();renderizarLista(key,key==='pendientes'?'listaPendientes':'listaRecados');}
 }
 function eliminarItem(key,id){
   if(key==='pendientes'){
@@ -3682,13 +3733,10 @@ function enviarInformeEntrante(){
   const pend = data.pendientes.filter(i=>!i.completado);
   if(pend.length===0)t += `• Sin pendientes.\n`;
   else pend.forEach((i,n)=>{t += `${n+1}. ${i.texto}\n`;});
-  t += `\n📝 *RECADOS:*\n`;
-  if(data.recados.length===0)t += `• Sin recados.\n`;
-  else data.recados.forEach((i,n)=>{
-    const est = i.completado ? '✅' : '⏳';
-    const cond = i.conducta ? ` — Conducta: ${i.conducta}` : '';
-    t += `${n+1}. ${est} ${i.texto}${cond}\n`;
-  });
+  t += `\n📝 *RECADOS PENDIENTES:*\n`;
+  const rec = data.recados.filter(i=>!i.completado);
+  if(rec.length===0)t += `• Sin recados.\n`;
+  else rec.forEach((i,n)=>{t += `${n+1}. ${i.texto}\n`;});
   t += `\n--- FIN DEL INFORME ---`;
   abrirWhatsApp(t);
 }
@@ -3718,14 +3766,11 @@ function enviarInformeGuardia(){
   t += `⚡ *PENDIENTES A OPERAR:*\n`;
   const pend = data.pendientes.filter(i=>!i.completado);
   if(pend.length===0)t += `• Sin pendientes.\n`;
-  else pend.forEach((i,n)=>t += `${n+1}. ${i.texto}\n`);
+  else pend.forEach((i,n)=>{t += `${n+1}. ${i.texto}\n`;});
   t += `\n📝 *RECADOS:*\n`;
-  if(data.recados.length===0)t += `• Sin recados.\n`;
-  else data.recados.forEach((i,n)=>{
-    const est = i.completado ? '✅' : '⏳';
-    const cond = i.conducta ? ` — Conducta: ${i.conducta}` : '';
-    t += `${n+1}. ${est} ${i.texto}${cond}\n`;
-  });
+  const rec = data.recados.filter(i=>!i.completado);
+  if(rec.length===0)t += `• Sin recados.\n`;
+  else rec.forEach((i,n)=>{t += `${n+1}. ${i.texto}\n`;});
   t += `\n💔 *FALLECIDOS:*\n`;
   const fal = data.pacientes.filter(p=>p.fallecido===true);
   if(fal.length===0)t += `• Sin fallecidos.\n`;
@@ -3737,7 +3782,7 @@ function enviarInformeGuardia(){
 }
 
 /* ============================================================
-   PDF GENERAL (CON RECADOS/RESOLUCIÓN Y EPICRISIS POR LOCALIZACIÓN)
+   PDF GENERAL
 ============================================================ */
 function generarPDFInforme(){
   const fecha = new Date().toLocaleDateString('es-ES',{weekday:'long',year:'numeric',month:'long',day:'numeric'});
@@ -3746,30 +3791,26 @@ function generarPDFInforme(){
     const doc = new jsPDF({unit:'mm',format:'a4'});
     const margin=15;let y=margin;const maxW=180;
     function line(text,opts={}){
-      const{size=10,bold=false,indent=0,color=[0,0,0],lineHeight=5}=opts;
-      doc.setFontSize(size);doc.setFont('helvetica',bold?'bold':'normal');doc.setTextColor(...color);
+      const{size=10,bold=false,indent=0}=opts;
+      doc.setFontSize(size);doc.setFont('helvetica',bold?'bold':'normal');doc.setTextColor(0,0,0);
       const lines = doc.splitTextToSize(String(text),maxW-indent);
-      lines.forEach(l=>{if(y>280){doc.addPage();y=margin;}doc.text(l,margin+indent,y);y+=lineHeight;});
+      lines.forEach(l=>{if(y>280){doc.addPage();y=margin;}doc.text(l,margin+indent,y);y+=5;});
     }
-    doc.setFontSize(18);doc.setFont('helvetica','bold');doc.setTextColor(0,119,182);
-    doc.text('INFORME DE GUARDIA - CIRUGÍA GENERAL',margin,y);y+=7;
-    doc.setFontSize(11);doc.setFont('helvetica','normal');doc.setTextColor(80,80,80);
-    doc.text(fecha,margin,y);y+=9;
-
+    doc.setFontSize(18);doc.setFont('helvetica','bold');doc.text('INFORME DE GUARDIA - CIRUGÍA GENERAL',margin,y);y+=8;
+    doc.setFontSize(12);doc.setFont('helvetica','normal');doc.text(fecha,margin,y);y+=10;
     const secciones = [
       {titulo:'INGRESOS',filtro:p=>!p.egresado&&p.estado==='ingresado'},
       {titulo:'POLIVALENTE',filtro:p=>!p.egresado&&p.sala==='Polivalente'},
       {titulo:'SOP',filtro:p=>!p.egresado&&p.sala==='SOP'},
     ];
     secciones.forEach(({titulo,filtro})=>{
-      line(titulo+':',{size:12,bold:true,color:[0,95,138]});
+      line(titulo+':',{size:12,bold:true});
       const lista = data.pacientes.filter(filtro);
       if(lista.length===0)line('• Sin pacientes.',{indent:3});
       else lista.forEach((p,i)=>line(formatearPacienteInline(p,i+1),{indent:3}));
       y += 3;
     });
-
-    line('OPERADOS:',{size:12,bold:true,color:[0,95,138]});
+    line('OPERADOS:',{size:12,bold:true});
     const ops = data.pacientes.filter(p=>p.operado&&!p.egresado);
     if(ops.length===0)line('• Sin pacientes operados.',{indent:3});
     else ops.forEach((p,i)=>{
@@ -3778,112 +3819,23 @@ function generarPDFInforme(){
       line(`Dx Op: ${p.diagnosticoOperatorio||'N/A'}`,{indent:8,size:9});
     });
     y += 3;
-
-    line('PENDIENTES A OPERAR:',{size:12,bold:true,color:[0,95,138]});
+    line('PENDIENTES A OPERAR:',{size:12,bold:true});
     const pend = data.pendientes.filter(i=>!i.completado);
     if(pend.length===0)line('• Sin pendientes.',{indent:3});
     else pend.forEach((i,n)=>{line(`${n+1}. ${i.texto}`,{indent:3});});
     y += 3;
-
-    line('RECADOS Y RESOLUCIÓN:',{size:12,bold:true,color:[0,95,138]});
-    if(data.recados.length===0){
-      line('• Sin recados.',{indent:3});
-    } else {
-      data.recados.forEach((r,n)=>{
-        const estadoTxt = r.completado ? '[RESUELTO]' : '[PENDIENTE]';
-        line(`${n+1}. ${estadoTxt} ${r.texto}`,{indent:3,bold:true});
-        if(r.conducta && r.conducta.trim()){
-          line(`Conducta / Resolución: ${r.conducta.trim()}`,{indent:8,size:9,color:[30,64,175]});
-        } else {
-          line('Conducta / Resolución: Sin conducta registrada',{indent:8,size:9,color:[110,110,110]});
-        }
-      });
-    }
+    line('RECADOS:',{size:12,bold:true});
+    const rec = data.recados.filter(i=>!i.completado);
+    if(rec.length===0)line('• Sin recados.',{indent:3});
+    else rec.forEach((i,n)=>{line(`${n+1}. ${i.texto}`,{indent:3});});
     y += 3;
-
-    line('FALLECIDOS:',{size:12,bold:true,color:[0,95,138]});
+    line('FALLECIDOS:',{size:12,bold:true});
     const fal = data.pacientes.filter(p=>p.fallecido===true);
     if(fal.length===0)line('• Sin fallecidos.',{indent:3});
     else fal.forEach((p,i)=>{
       const ub = p.cama?`${p.sala}, C${p.cama}`:p.sala;
       line(`${i+1}. ${p.nombre||'Anónimo'} (${ub}) - ${getDiagnosticoMostrar(p)}`,{indent:3});
     });
-
-    // EPICRISIS DE CADA PACIENTE POR LOCALIZACIÓN
-    const pacientesActivos = data.pacientes.filter(p=>!p.egresado);
-    if(pacientesActivos.length > 0){
-      doc.addPage();
-      y = margin;
-      doc.setFontSize(16);doc.setFont('helvetica','bold');doc.setTextColor(0,119,182);
-      doc.text('EPICRISIS DE PACIENTES POR LOCALIZACIÓN',margin,y);y+=8;
-
-      const salasOrdenadas = [...listadoSalas];
-      pacientesActivos.forEach(p=>{
-        if(p.sala && !salasOrdenadas.includes(p.sala))salasOrdenadas.push(p.sala);
-      });
-
-      salasOrdenadas.forEach(sala=>{
-        const pacsSala = pacientesActivos
-          .filter(p=>p.sala===sala)
-          .sort((a,b)=>(parseInt(a.cama)||9999)-(parseInt(b.cama)||9999));
-        if(pacsSala.length === 0)return;
-
-        if(y > 260){doc.addPage();y=margin;}
-        doc.setFillColor(232,244,248);
-        doc.rect(margin,y-4,maxW,7,'F');
-        line(`LOCALIZACIÓN: ${sala.toUpperCase()} (${pacsSala.length})`,{size:11,bold:true,indent:2,color:[0,95,138],lineHeight:6});
-        y += 1;
-
-        pacsSala.forEach((p,idx)=>{
-          if(y > 255){doc.addPage();y=margin;}
-          const camaTxt = p.cama ? `Cama ${p.cama}` : 'Sin cama';
-          const demog = [
-            p.historiaClinica ? `HC: ${p.historiaClinica}` : '',
-            p.edad ? `${p.edad} años` : '',
-            p.sexo ? `Sexo: ${p.sexo}` : ''
-          ].filter(Boolean).join(' · ');
-
-          line(`${idx+1}. ${p.nombre||'Anónimo'} (${camaTxt})`,{size:10.5,bold:true,indent:2});
-          if(demog)line(demog,{size:9,indent:5,color:[80,80,80]});
-
-          const estadoDesc = p.fallecido ? 'Fallecido' : (p.operado ? 'Operado' : (p.pendienteOperar ? 'Pendiente a operar' : (p.estado||'Ingresado')));
-          line(`Estado: ${estadoDesc} · Gravedad: ${(p.reporte||'de cuidado').toUpperCase()} · Tipo: ${p.tipo||'-'}`,{size:9,indent:5});
-          line(`Diagnóstico: ${p.diagnostico||'Sin diagnóstico'}`,{size:9.5,indent:5});
-
-          if(p.operado){
-            line(`Cirugía realizada: ${p.cirugiaRealizada||'N/A'}`,{size:9.5,indent:5,color:[91,33,182]});
-            line(`Diagnóstico operatorio: ${p.diagnosticoOperatorio||'N/A'}`,{size:9.5,indent:5,color:[91,33,182]});
-            if(p.comentariosOperacion)line(`Comentarios operatorios: ${p.comentariosOperacion}`,{size:9,indent:5});
-          }
-
-          // Evolución cronológica del paciente
-          const eventos = [];
-          eventos.push({fecha:Number(p.id)||Date.now(),texto:`Ingreso en ${p.sala}${p.cama?' C'+p.cama:''} — ${p.diagnostico||''}`});
-          (p.timeline||[]).forEach(ev=>eventos.push({fecha:Number(ev.fecha)||0,texto:ev.texto}));
-          (p.comentarios||[]).forEach(c=>eventos.push({fecha:Number(c.fecha)||0,texto:`Nota${c.autor?' ('+c.autor+')':''}: ${c.texto}`}));
-          (p.tareas||[]).forEach(t=>eventos.push({fecha:Number(t.completadoFecha||p.id)||0,texto:`Tarea [${t.completado?'Realizada':'Pendiente'}]: ${t.texto}`}));
-          eventos.sort((a,b)=>a.fecha-b.fecha);
-
-          if(eventos.length > 0){
-            line('Evolución:',{size:9,bold:true,indent:5});
-            eventos.forEach(ev=>{
-              line(`• ${formatHora(ev.fecha)} — ${ev.texto}`,{size:8.5,indent:8,color:[50,50,50],lineHeight:4.5});
-            });
-          }
-
-          if(Array.isArray(p.dosis) && p.dosis.length > 0){
-            const meds = p.dosis.map(d=>`${d.medicamento} (c/${d.frecuenciaHoras}h)`).join(', ');
-            line(`Medicación: ${meds}`,{size:8.5,indent:5,color:[50,50,50],lineHeight:4.5});
-          }
-
-          y += 2;
-          doc.setDrawColor(220,225,230);
-          if(y <= 280){doc.line(margin+2,y,margin+maxW-2,y);y+=4;}
-        });
-        y += 2;
-      });
-    }
-
     doc.save(`Informe_Guardia_Cirugia_${new Date().toISOString().slice(0,10)}.pdf`);
     const menu = document.getElementById('fabMenu');
     if(menu && menu.style.display==='flex')toggleFabMenu();
@@ -4040,28 +3992,28 @@ window.addEventListener('beforeinstallprompt', (e) => {
 
     const btn = document.createElement('button');
     btn.id = 'btn-instalar-pwa';
-    btn.innerHTML = '📲 Instalar aplicación';
+    btn.innerHTML = '📲 Instalar';
     btn.style.cssText = `
         position: fixed;
-        bottom: 20px;
-        right: 20px;
+        bottom: calc(20px + env(safe-area-inset-bottom, 0px));
+        left: 16px;
         background: #0b2b4a;
         color: white;
         border: none;
-        padding: 14px 22px;
+        padding: 12px 18px;
         border-radius: 30px;
-        font-size: 0.95rem;
+        font-size: 0.85rem;
         font-weight: 600;
         font-family: 'Segoe UI', sans-serif;
         cursor: pointer;
         box-shadow: 0 6px 24px rgba(0,0,0,0.35);
-        z-index: 99998;
+        z-index: 998;
         display: flex;
         align-items: center;
-        gap: 8px;
+        gap: 6px;
         transition: 0.2s;
     `;
-    btn.onmouseover = () => btn.style.transform = 'scale(1.05)';
+    btn.onmouseover = () => btn.style.transform = 'scale(1.04)';
     btn.onmouseout = () => btn.style.transform = 'scale(1)';
 
     btn.addEventListener('click', async () => {
