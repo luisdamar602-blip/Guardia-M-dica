@@ -21,25 +21,42 @@
         "historiaClinica": null,
         "edad": null,
         "sexo": null,
-        "cama": "8",
+        "cama": null,
         "diagnostico": "Apendicitis aguda",
-        "sala": "Polivalente",
+        "sala": "SOP",
         "estado": "ingreso_anterior",
         "reporte": "de cuidado",
         "tipo": "Urgencia",
         "egresado": false,
-        "operado": false,
+        "operado": true,
         "fallecido": false,
-        "pendienteOperar": true,
-        "cirugiaRealizada": null,
-        "diagnosticoOperatorio": null,
+        "pendienteOperar": false,
+        "cirugiaRealizada": "Apendicectomía",
+        "diagnosticoOperatorio": "Apendicitis Aguda Flegmonosa",
         "comentariosOperacion": null,
         "tareas": [],
         "comentarios": [],
         "dosis": [],
-        "timeline": [],
+        "timeline": [
+          {
+            "id": "8ef4aab4-c8c6-4d95-85f1-d309f9265a62",
+            "tipo": "cambio",
+            "fecha": 1796515240919,
+            "texto": "Ubicación post-op: Polivalente C8 → SOP",
+            "autor": "LuisDamar Martínez Hevia"
+          },
+          {
+            "id": "5923bfea-9dc0-40a7-9c04-6709e67d959d",
+            "tipo": "operacion",
+            "fecha": 1796515240919,
+            "texto": "Operado: Apendicectomía — Dx Op: Apendicitis Aguda Flegmonosa",
+            "autor": "LuisDamar Martínez Hevia"
+          }
+        ],
         "checklists": {},
-        "fotosCount": 0
+        "fotosCount": 0,
+        "comentariosOperatorio": null,
+        "operadoFecha": 1796515240918
       },
       {
         "id": "1796478602431",
@@ -255,8 +272,11 @@
         "texto": "Anónimo - Polivalente (Cama 8): Apendicitis aguda",
         "sala": "Polivalente",
         "cama": "8",
-        "completado": false,
-        "pacienteId": "1796478586426"
+        "completado": true,
+        "pacienteId": "1796478586426",
+        "cirugiaRealizada": "Apendicectomía",
+        "diagnosticoOperatorio": "Apendicitis Aguda Flegmonosa",
+        "comentariosOperatorio": null
       },
       {
         "id": "ce1ff657-1261-488b-ba65-c6f575a76764",
@@ -320,17 +340,16 @@
     "guardiaInicio": 1796478411499
   },
   "widget": {
-    "actualizadoEn": "2026-12-05T22:23:36.487Z",
+    "actualizadoEn": "2026-12-06T00:00:41.626Z",
     "ingresos": 1,
-    "cirugias": 3,
+    "cirugias": 4,
     "graves": 1,
-    "pendientesOperar": 2,
+    "pendientesOperar": 1,
     "tareasPendientes": 0,
     "recadosPendientes": 3,
     "topPendientes": [
-      "Anónimo - Polivalente (Cama 8): Apendicitis aguda",
       "Anónimo - Cuerpo de Guardia (Sin cama): Apendicitis aguda"
     ]
   },
-  "actualizadoEn": 1796509416489
+  "actualizadoEn": 1796515241631
 }
