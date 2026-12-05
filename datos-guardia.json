@@ -357,13 +357,18 @@
       {
         "id": "f1fe9c39-55d7-4fbe-91ad-91890e17e13d",
         "texto": "UCIA-10 Cura",
+        "completado": true
+      },
+      {
+        "id": "cb36d30d-df44-4c99-9752-26afd9b1f88b",
+        "texto": "Escara 3G-10",
         "completado": false
       }
     ],
     "guardiaInicio": 1796478411499
   },
   "widget": {
-    "actualizadoEn": "2026-12-06T00:10:51.522Z",
+    "actualizadoEn": "2026-12-06T00:11:34.372Z",
     "ingresos": 1,
     "cirugias": 4,
     "graves": 1,
@@ -374,5 +379,5 @@
       "Anónimo - 1B (Cama 7): Apendicitis aguda"
     ]
   },
-  "actualizadoEn": 1796515851522
+  "actualizadoEn": 1796515894372
 }
