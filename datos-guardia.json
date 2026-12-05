@@ -47,9 +47,9 @@
         "historiaClinica": null,
         "edad": null,
         "sexo": null,
-        "cama": "9",
+        "cama": null,
         "diagnostico": "Úlcera gastroduodenal perforada ",
-        "sala": "Polivalente",
+        "sala": "SOP",
         "estado": "ingreso_anterior",
         "reporte": "de cuidado",
         "tipo": "Urgencia",
@@ -63,7 +63,15 @@
         "tareas": [],
         "comentarios": [],
         "dosis": [],
-        "timeline": [],
+        "timeline": [
+          {
+            "id": "01717c84-3bf8-4862-9896-969a8b5bb6ed",
+            "tipo": "cambio",
+            "fecha": 1796488375999,
+            "texto": "Localización: Polivalente C9 → SOP",
+            "autor": "LuisDamar Martínez Hevia"
+          }
+        ],
         "checklists": {},
         "fotosCount": 0
       },
@@ -183,9 +191,9 @@
       },
       {
         "id": "ce1ff657-1261-488b-ba65-c6f575a76764",
-        "texto": "Anónimo - Polivalente (Cama 9): Úlcera gastroduodenal perforada ",
-        "sala": "Polivalente",
-        "cama": "9",
+        "texto": "Anónimo - SOP (Sin cama): Úlcera gastroduodenal perforada ",
+        "sala": "SOP",
+        "cama": null,
         "completado": false,
         "pacienteId": "1796478602431"
       },
@@ -226,7 +234,7 @@
     "guardiaInicio": 1796478411499
   },
   "widget": {
-    "actualizadoEn": "2026-12-05T16:32:38.026Z",
+    "actualizadoEn": "2026-12-05T16:32:56.703Z",
     "ingresos": 0,
     "cirugias": 0,
     "graves": 0,
@@ -235,10 +243,10 @@
     "recadosPendientes": 3,
     "topPendientes": [
       "Anónimo - Polivalente (Cama 8): Apendicitis aguda",
-      "Anónimo - Polivalente (Cama 9): Úlcera gastroduodenal perforada ",
+      "Anónimo - SOP (Sin cama): Úlcera gastroduodenal perforada ",
       "Anónimo - 1A (Cama 23): Apendicitis Aguda ",
       "Idalberto Estrada Paneque - Cuerpo de Guardia (Sin cama): Colecistitis Aguda "
     ]
   },
-  "actualizadoEn": 1796488358030
+  "actualizadoEn": 1796488376703
 }
