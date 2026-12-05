@@ -118,6 +118,32 @@
         "timeline": [],
         "checklists": {},
         "fotosCount": 0
+      },
+      {
+        "id": "1796483143111",
+        "nombre": "Idalberto Estrada Paneque",
+        "historiaClinica": null,
+        "edad": 29,
+        "sexo": "M",
+        "cama": null,
+        "diagnostico": "Colecistitis Aguda ",
+        "sala": "Cuerpo de Guardia",
+        "estado": "ingreso_anterior",
+        "reporte": "de cuidado",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": true,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [],
+        "comentarios": [],
+        "dosis": [],
+        "timeline": [],
+        "checklists": {},
+        "fotosCount": 0
       }
     ],
     "pendientes": [
@@ -144,6 +170,14 @@
         "cama": "23",
         "completado": false,
         "pacienteId": "1796478642204"
+      },
+      {
+        "id": "da5b3ba5-6636-44da-a6a0-85877e53fab9",
+        "texto": "Idalberto Estrada Paneque - Cuerpo de Guardia (Sin cama): Colecistitis Aguda ",
+        "sala": "Cuerpo de Guardia",
+        "cama": null,
+        "completado": false,
+        "pacienteId": "1796483143111"
       }
     ],
     "recados": [
@@ -161,18 +195,19 @@
     "guardiaInicio": 1796478411499
   },
   "widget": {
-    "actualizadoEn": "2026-12-05T14:06:11.851Z",
+    "actualizadoEn": "2026-12-05T15:05:43.820Z",
     "ingresos": 0,
     "cirugias": 0,
     "graves": 0,
-    "pendientesOperar": 3,
+    "pendientesOperar": 4,
     "tareasPendientes": 0,
     "recadosPendientes": 2,
     "topPendientes": [
       "Anónimo - Polivalente (Cama 8): Apendicitis aguda",
       "Anónimo - Polivalente (Cama 9): Úlcera gastroduodenal perforada ",
-      "Anónimo - 1A (Cama 23): Apendicitis Aguda "
+      "Anónimo - 1A (Cama 23): Apendicitis Aguda ",
+      "Idalberto Estrada Paneque - Cuerpo de Guardia (Sin cama): Colecistitis Aguda "
     ]
   },
-  "actualizadoEn": 1796479571857
+  "actualizadoEn": 1796483143826
 }
