@@ -127,7 +127,7 @@
         "estado": "observacion",
         "reporte": "de cuidado",
         "tipo": "Urgencia",
-        "egresado": false,
+        "egresado": true,
         "operado": false,
         "fallecido": false,
         "pendienteOperar": false,
@@ -137,7 +137,15 @@
         "tareas": [],
         "comentarios": [],
         "dosis": [],
-        "timeline": [],
+        "timeline": [
+          {
+            "id": "dabb4792-ca74-4bf8-8739-fc6acc3fed05",
+            "tipo": "cambio",
+            "fecha": 1796515845557,
+            "texto": "Paciente egresado",
+            "autor": "LuisDamar Martínez Hevia"
+          }
+        ],
         "checklists": {},
         "fotosCount": 0
       },
@@ -355,7 +363,7 @@
     "guardiaInicio": 1796478411499
   },
   "widget": {
-    "actualizadoEn": "2026-12-06T00:10:24.043Z",
+    "actualizadoEn": "2026-12-06T00:10:46.260Z",
     "ingresos": 1,
     "cirugias": 4,
     "graves": 1,
@@ -366,5 +374,5 @@
       "Anónimo - 1B (Cama 7): Apendicitis aguda"
     ]
   },
-  "actualizadoEn": 1796515824043
+  "actualizadoEn": 1796515846260
 }
