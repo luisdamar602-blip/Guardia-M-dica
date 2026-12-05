@@ -352,7 +352,7 @@
       {
         "id": "12942f5d-f1f0-4329-a4a6-2205ab54ba53",
         "texto": "UCIA- 3 cura de HQ",
-        "completado": false
+        "completado": true
       },
       {
         "id": "f1fe9c39-55d7-4fbe-91ad-91890e17e13d",
@@ -363,16 +363,16 @@
     "guardiaInicio": 1796478411499
   },
   "widget": {
-    "actualizadoEn": "2026-12-06T00:10:46.260Z",
+    "actualizadoEn": "2026-12-06T00:10:51.522Z",
     "ingresos": 1,
     "cirugias": 4,
     "graves": 1,
     "pendientesOperar": 1,
     "tareasPendientes": 0,
-    "recadosPendientes": 3,
+    "recadosPendientes": 2,
     "topPendientes": [
       "Anónimo - 1B (Cama 7): Apendicitis aguda"
     ]
   },
-  "actualizadoEn": 1796515846260
+  "actualizadoEn": 1796515851522
 }
