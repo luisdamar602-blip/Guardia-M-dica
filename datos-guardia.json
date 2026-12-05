@@ -74,7 +74,7 @@
         "edad": null,
         "sexo": null,
         "cama": "7",
-        "diagnostico": "Dol",
+        "diagnostico": "Dolor abdominal ",
         "sala": "Polivalente",
         "estado": "observacion",
         "reporte": "de cuidado",
@@ -116,7 +116,7 @@
     "guardiaInicio": 1796478411499
   },
   "widget": {
-    "actualizadoEn": "2026-12-05T13:50:15.537Z",
+    "actualizadoEn": "2026-12-05T13:50:22.955Z",
     "ingresos": 0,
     "cirugias": 0,
     "graves": 0,
@@ -128,5 +128,5 @@
       "Anónimo - Polivalente (Cama 9): Úlcera gastroduodenal perforada "
     ]
   },
-  "actualizadoEn": 1796478615537
+  "actualizadoEn": 1796478622955
 }
