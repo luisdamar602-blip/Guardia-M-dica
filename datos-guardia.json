@@ -159,9 +159,9 @@
         "historiaClinica": null,
         "edad": 29,
         "sexo": "M",
-        "cama": null,
+        "cama": "4",
         "diagnostico": "Colecistitis Aguda ",
-        "sala": "Cuerpo de Guardia",
+        "sala": "1A",
         "estado": "ingreso_anterior",
         "reporte": "de cuidado",
         "tipo": "Urgencia",
@@ -175,7 +175,15 @@
         "tareas": [],
         "comentarios": [],
         "dosis": [],
-        "timeline": [],
+        "timeline": [
+          {
+            "id": "a752f34c-f0d7-4020-95f3-89f6daa96caa",
+            "tipo": "cambio",
+            "fecha": 1796509394199,
+            "texto": "Localización: Cuerpo de Guardia → 1A C4",
+            "autor": "LuisDamar Martínez Hevia"
+          }
+        ],
         "checklists": {},
         "fotosCount": 0
       },
@@ -265,9 +273,9 @@
       },
       {
         "id": "da5b3ba5-6636-44da-a6a0-85877e53fab9",
-        "texto": "Idalberto Estrada Paneque - Cuerpo de Guardia (Sin cama): Colecistitis Aguda ",
-        "sala": "Cuerpo de Guardia",
-        "cama": null,
+        "texto": "Idalberto Estrada Paneque - 1A (Cama 4): Colecistitis Aguda ",
+        "sala": "1A",
+        "cama": "4",
         "completado": false,
         "pacienteId": "1796483143111"
       },
@@ -300,7 +308,7 @@
     "guardiaInicio": 1796478411499
   },
   "widget": {
-    "actualizadoEn": "2026-12-05T21:45:29.211Z",
+    "actualizadoEn": "2026-12-05T22:23:14.909Z",
     "ingresos": 1,
     "cirugias": 2,
     "graves": 1,
@@ -309,9 +317,9 @@
     "recadosPendientes": 3,
     "topPendientes": [
       "Anónimo - Polivalente (Cama 8): Apendicitis aguda",
-      "Idalberto Estrada Paneque - Cuerpo de Guardia (Sin cama): Colecistitis Aguda ",
+      "Idalberto Estrada Paneque - 1A (Cama 4): Colecistitis Aguda ",
       "Anónimo - Cuerpo de Guardia (Sin cama): Apendicitis aguda"
     ]
   },
-  "actualizadoEn": 1796507129211
+  "actualizadoEn": 1796509394915
 }
