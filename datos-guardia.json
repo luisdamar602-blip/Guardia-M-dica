@@ -66,6 +66,32 @@
         "timeline": [],
         "checklists": {},
         "fotosCount": 0
+      },
+      {
+        "id": "1796478614832",
+        "nombre": "Anónimo",
+        "historiaClinica": null,
+        "edad": null,
+        "sexo": null,
+        "cama": "7",
+        "diagnostico": "Dol",
+        "sala": "Polivalente",
+        "estado": "observacion",
+        "reporte": "de cuidado",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": false,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [],
+        "comentarios": [],
+        "dosis": [],
+        "timeline": [],
+        "checklists": {},
+        "fotosCount": 0
       }
     ],
     "pendientes": [
@@ -90,7 +116,7 @@
     "guardiaInicio": 1796478411499
   },
   "widget": {
-    "actualizadoEn": "2026-12-05T13:50:03.134Z",
+    "actualizadoEn": "2026-12-05T13:50:15.537Z",
     "ingresos": 0,
     "cirugias": 0,
     "graves": 0,
@@ -102,5 +128,5 @@
       "Anónimo - Polivalente (Cama 9): Úlcera gastroduodenal perforada "
     ]
   },
-  "actualizadoEn": 1796478603134
+  "actualizadoEn": 1796478615537
 }
