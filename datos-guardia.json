@@ -119,10 +119,10 @@
       },
       {
         "id": "1796478642204",
-        "nombre": "Anónimo",
+        "nombre": "Sergio Ramón Vega",
         "historiaClinica": null,
         "edad": null,
-        "sexo": null,
+        "sexo": "M",
         "cama": "23",
         "diagnostico": "Apendicitis Aguda ",
         "sala": "1A",
@@ -300,7 +300,7 @@
     "guardiaInicio": 1796478411499
   },
   "widget": {
-    "actualizadoEn": "2026-12-05T21:45:04.765Z",
+    "actualizadoEn": "2026-12-05T21:45:29.211Z",
     "ingresos": 1,
     "cirugias": 2,
     "graves": 1,
@@ -313,5 +313,5 @@
       "Anónimo - Cuerpo de Guardia (Sin cama): Apendicitis aguda"
     ]
   },
-  "actualizadoEn": 1796507104774
+  "actualizadoEn": 1796507129211
 }
