@@ -313,6 +313,32 @@
         "timeline": [],
         "checklists": {},
         "fotosCount": 0
+      },
+      {
+        "id": "1796516062391",
+        "nombre": "Anónimo",
+        "historiaClinica": null,
+        "edad": null,
+        "sexo": null,
+        "cama": "13",
+        "diagnostico": "Trauma Toracoabdominal Cerrado",
+        "sala": "Polivalente",
+        "estado": "ingresado",
+        "reporte": "de cuidado",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": false,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [],
+        "comentarios": [],
+        "dosis": [],
+        "timeline": [],
+        "checklists": {},
+        "fotosCount": 0
       }
     ],
     "pendientes": [
@@ -402,8 +428,8 @@
     "guardiaInicio": 1796478411499
   },
   "widget": {
-    "actualizadoEn": "2026-12-06T00:13:46.228Z",
-    "ingresos": 3,
+    "actualizadoEn": "2026-12-06T00:14:23.097Z",
+    "ingresos": 4,
     "cirugias": 4,
     "graves": 1,
     "pendientesOperar": 2,
@@ -414,5 +440,5 @@
       "Anónimo - 1A (Cama 1): Hidroneumotorax izquierdo"
     ]
   },
-  "actualizadoEn": 1796516026228
+  "actualizadoEn": 1796516063098
 }
