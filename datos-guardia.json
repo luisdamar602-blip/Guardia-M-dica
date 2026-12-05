@@ -194,7 +194,7 @@
         "cama": "4",
         "diagnostico": "Colecistitis Aguda ",
         "sala": "1A",
-        "estado": "ingreso_anterior",
+        "estado": "ingresado",
         "reporte": "de cuidado",
         "tipo": "Urgencia",
         "egresado": false,
@@ -287,6 +287,32 @@
         ],
         "checklists": {},
         "fotosCount": 0
+      },
+      {
+        "id": "1796516006840",
+        "nombre": "Anónimo",
+        "historiaClinica": null,
+        "edad": null,
+        "sexo": null,
+        "cama": "1",
+        "diagnostico": "Hidroneumotorax",
+        "sala": "1A",
+        "estado": "ingresado",
+        "reporte": "de cuidado",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": true,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [],
+        "comentarios": [],
+        "dosis": [],
+        "timeline": [],
+        "checklists": {},
+        "fotosCount": 0
       }
     ],
     "pendientes": [
@@ -341,6 +367,14 @@
         "cama": "7",
         "completado": false,
         "pacienteId": "1796497987559"
+      },
+      {
+        "id": "5dade051-3fc4-4056-8711-70e805b7e4ad",
+        "texto": "Anónimo - 1A (Cama 1): Hidroneumotorax",
+        "sala": "1A",
+        "cama": "1",
+        "completado": false,
+        "pacienteId": "1796516006840"
       }
     ],
     "recados": [
@@ -368,16 +402,17 @@
     "guardiaInicio": 1796478411499
   },
   "widget": {
-    "actualizadoEn": "2026-12-06T00:11:34.372Z",
-    "ingresos": 1,
+    "actualizadoEn": "2026-12-06T00:13:27.543Z",
+    "ingresos": 3,
     "cirugias": 4,
     "graves": 1,
-    "pendientesOperar": 1,
+    "pendientesOperar": 2,
     "tareasPendientes": 0,
     "recadosPendientes": 2,
     "topPendientes": [
-      "Anónimo - 1B (Cama 7): Apendicitis aguda"
+      "Anónimo - 1B (Cama 7): Apendicitis aguda",
+      "Anónimo - 1A (Cama 1): Hidroneumotorax"
     ]
   },
-  "actualizadoEn": 1796515894372
+  "actualizadoEn": 1796516007543
 }
