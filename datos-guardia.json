@@ -166,11 +166,11 @@
         "reporte": "de cuidado",
         "tipo": "Urgencia",
         "egresado": false,
-        "operado": false,
+        "operado": true,
         "fallecido": false,
-        "pendienteOperar": true,
-        "cirugiaRealizada": null,
-        "diagnosticoOperatorio": null,
+        "pendienteOperar": false,
+        "cirugiaRealizada": "Colecistectomía",
+        "diagnosticoOperatorio": "Colecistitis Aguda Edematosa Litiasica",
         "comentariosOperacion": null,
         "tareas": [],
         "comentarios": [],
@@ -182,10 +182,19 @@
             "fecha": 1796509394199,
             "texto": "Localización: Cuerpo de Guardia → 1A C4",
             "autor": "LuisDamar Martínez Hevia"
+          },
+          {
+            "id": "baffdc71-59b6-4268-b08c-f0ccae861a39",
+            "tipo": "operacion",
+            "fecha": 1796509415780,
+            "texto": "Operado: Colecistectomía — Dx Op: Colecistitis Aguda Edematosa Litiasica",
+            "autor": "LuisDamar Martínez Hevia"
           }
         ],
         "checklists": {},
-        "fotosCount": 0
+        "fotosCount": 0,
+        "comentariosOperatorio": null,
+        "operadoFecha": 1796509415780
       },
       {
         "id": "1796487655106",
@@ -276,8 +285,11 @@
         "texto": "Idalberto Estrada Paneque - 1A (Cama 4): Colecistitis Aguda ",
         "sala": "1A",
         "cama": "4",
-        "completado": false,
-        "pacienteId": "1796483143111"
+        "completado": true,
+        "pacienteId": "1796483143111",
+        "cirugiaRealizada": "Colecistectomía",
+        "diagnosticoOperatorio": "Colecistitis Aguda Edematosa Litiasica",
+        "comentariosOperatorio": null
       },
       {
         "id": "11bc68ce-ed19-4375-804b-0c0fa322084a",
@@ -308,18 +320,17 @@
     "guardiaInicio": 1796478411499
   },
   "widget": {
-    "actualizadoEn": "2026-12-05T22:23:14.909Z",
+    "actualizadoEn": "2026-12-05T22:23:36.487Z",
     "ingresos": 1,
-    "cirugias": 2,
+    "cirugias": 3,
     "graves": 1,
-    "pendientesOperar": 3,
+    "pendientesOperar": 2,
     "tareasPendientes": 0,
     "recadosPendientes": 3,
     "topPendientes": [
       "Anónimo - Polivalente (Cama 8): Apendicitis aguda",
-      "Idalberto Estrada Paneque - 1A (Cama 4): Colecistitis Aguda ",
       "Anónimo - Cuerpo de Guardia (Sin cama): Apendicitis aguda"
     ]
   },
-  "actualizadoEn": 1796509394915
+  "actualizadoEn": 1796509416489
 }
