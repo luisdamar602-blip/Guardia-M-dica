@@ -351,17 +351,6 @@ textarea{resize:vertical;min-height:50px;font-family:inherit}
     </div>
     <p id="ghEstadoTexto" style="font-size:11px;color:var(--text-light);margin-top:10px;"></p>
 
-    <div style="margin-top:12px;padding:10px;background:#f8fafc;border:1px solid var(--border);border-radius:8px;">
-      <div style="font-size:12px;font-weight:600;color:var(--text);margin-bottom:4px;">📱 URL JSON para widget en Android</div>
-      <p style="font-size:11px;color:var(--text-light);margin-bottom:6px;">
-        Usa esta URL en tu app de widgets Android (lectura periódica JSON) para leer <code>widget</code> (contadores y pendientes):
-      </p>
-      <div style="display:flex;gap:6px;">
-        <input type="text" id="ghWidgetRawUrl" readonly placeholder="Completa usuario, repo y ruta..." style="margin-bottom:0;font-size:11px;background:#fff;">
-        <button type="button" class="btn-main btn-sm" onclick="copiarUrlWidgetAndroid()">📋 Copiar</button>
-      </div>
-    </div>
-
     <div style="margin-top:14px;padding-top:12px;border-top:1px dashed var(--border);">
       <p style="font-size:12px;font-weight:600;color:var(--text);margin-bottom:6px;">
         🔗 Vincular otro dispositivo con enlace
@@ -501,7 +490,6 @@ textarea{resize:vertical;min-height:50px;font-family:inherit}
 <div class="floating-container">
   <button class="btn-floating" id="mainFab" onclick="toggleFabMenu()">+</button>
   <div class="floating-menu" id="fabMenu">
-    <button class="btn-menu-item" onclick="enviarDatosPorWhatsApp()" style="background:#25D366;color:#fff;">💬 Sincronizar por WhatsApp</button>
     <button class="btn-menu-item btn-menu-report" onclick="enviarInformeGuardia()">📋 Informe Guardia</button>
     <button class="btn-menu-item btn-menu-entrante" onclick="enviarInformeEntrante()">📋 Informe Entrante</button>
     <button class="btn-menu-item" onclick="abrirModal('modalPaciente')">📥 Añadir Paciente</button>
