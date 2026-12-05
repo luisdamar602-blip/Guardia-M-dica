@@ -21,9 +21,9 @@
         "historiaClinica": null,
         "edad": 34,
         "sexo": "M",
-        "cama": null,
+        "cama": "8",
         "diagnostico": "Apendicitis aguda",
-        "sala": "SOP",
+        "sala": "1A",
         "estado": "ingreso_anterior",
         "reporte": "de cuidado",
         "tipo": "Urgencia",
@@ -50,6 +50,13 @@
             "tipo": "operacion",
             "fecha": 1796515240919,
             "texto": "Operado: Apendicectomía — Dx Op: Apendicitis Aguda Flegmonosa",
+            "autor": "LuisDamar Martínez Hevia"
+          },
+          {
+            "id": "3d5729bd-ef0e-4dcb-8697-b4bc636b0575",
+            "tipo": "cambio",
+            "fecha": 1796515823339,
+            "texto": "Localización: SOP → 1A C8",
             "autor": "LuisDamar Martínez Hevia"
           }
         ],
@@ -348,7 +355,7 @@
     "guardiaInicio": 1796478411499
   },
   "widget": {
-    "actualizadoEn": "2026-12-06T00:10:13.526Z",
+    "actualizadoEn": "2026-12-06T00:10:24.043Z",
     "ingresos": 1,
     "cirugias": 4,
     "graves": 1,
@@ -359,5 +366,5 @@
       "Anónimo - 1B (Cama 7): Apendicitis aguda"
     ]
   },
-  "actualizadoEn": 1796515813526
+  "actualizadoEn": 1796515824043
 }
