@@ -130,18 +130,28 @@
         "reporte": "de cuidado",
         "tipo": "Urgencia",
         "egresado": false,
-        "operado": false,
+        "operado": true,
         "fallecido": false,
-        "pendienteOperar": true,
-        "cirugiaRealizada": null,
-        "diagnosticoOperatorio": null,
+        "pendienteOperar": false,
+        "cirugiaRealizada": "Apendicectomía",
+        "diagnosticoOperatorio": "Apendicitis Aguda Flegmonosa",
         "comentariosOperacion": null,
         "tareas": [],
         "comentarios": [],
         "dosis": [],
-        "timeline": [],
+        "timeline": [
+          {
+            "id": "7a88623f-0e25-4f61-b541-13b08201804c",
+            "tipo": "operacion",
+            "fecha": 1796507104054,
+            "texto": "Operado: Apendicectomía — Dx Op: Apendicitis Aguda Flegmonosa",
+            "autor": "LuisDamar Martínez Hevia"
+          }
+        ],
         "checklists": {},
-        "fotosCount": 0
+        "fotosCount": 0,
+        "comentariosOperatorio": null,
+        "operadoFecha": 1796507104053
       },
       {
         "id": "1796483143111",
@@ -247,8 +257,11 @@
         "texto": "Anónimo - 1A (Cama 23): Apendicitis Aguda ",
         "sala": "1A",
         "cama": "23",
-        "completado": false,
-        "pacienteId": "1796478642204"
+        "completado": true,
+        "pacienteId": "1796478642204",
+        "cirugiaRealizada": "Apendicectomía",
+        "diagnosticoOperatorio": "Apendicitis Aguda Flegmonosa",
+        "comentariosOperatorio": null
       },
       {
         "id": "da5b3ba5-6636-44da-a6a0-85877e53fab9",
@@ -287,19 +300,18 @@
     "guardiaInicio": 1796478411499
   },
   "widget": {
-    "actualizadoEn": "2026-12-05T19:13:08.265Z",
+    "actualizadoEn": "2026-12-05T21:45:04.765Z",
     "ingresos": 1,
-    "cirugias": 1,
+    "cirugias": 2,
     "graves": 1,
-    "pendientesOperar": 4,
+    "pendientesOperar": 3,
     "tareasPendientes": 0,
     "recadosPendientes": 3,
     "topPendientes": [
       "Anónimo - Polivalente (Cama 8): Apendicitis aguda",
-      "Anónimo - 1A (Cama 23): Apendicitis Aguda ",
       "Idalberto Estrada Paneque - Cuerpo de Guardia (Sin cama): Colecistitis Aguda ",
       "Anónimo - Cuerpo de Guardia (Sin cama): Apendicitis aguda"
     ]
   },
-  "actualizadoEn": 1796497988267
+  "actualizadoEn": 1796507104774
 }
