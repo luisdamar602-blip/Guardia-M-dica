@@ -489,7 +489,6 @@ textarea{resize:vertical;min-height:50px;font-family:inherit}
 <div class="floating-container">
   <button class="btn-floating" id="mainFab" onclick="toggleFabMenu()">+</button>
   <div class="floating-menu" id="fabMenu">
-    <button class="btn-menu-item" onclick="enviarDatosPorWhatsApp()" style="background:#25D366;color:#fff;">💬 Sincronizar por WhatsApp</button>
     <button class="btn-menu-item btn-menu-report" onclick="enviarInformeGuardia()">📋 Informe Guardia</button>
     <button class="btn-menu-item btn-menu-entrante" onclick="enviarInformeEntrante()">📋 Informe Entrante</button>
     <button class="btn-menu-item" onclick="abrirModal('modalPaciente')">📥 Añadir Paciente</button>
@@ -2192,6 +2191,40 @@ async function descifrarTexto(b64,password){
 }
 
 /* ============================================================
+   LIMPIEZA DE TEXTO PARA PDF (EVITA LETRAS ROTAS / EMOJIS EN jsPDF)
+============================================================ */
+function limpiarTextoPDF(str){
+  if(str == null) return '';
+  return String(str)
+    .replace(/•/g, '-')
+    .replace(/·/g, '-')
+    .replace(/—/g, '-')
+    .replace(/–/g, '-')
+    .replace(/[“”]/g, '"')
+    .replace(/[‘’]/g, "'")
+    .replace(/…/g, '...')
+    .replace(/[^\x09\x0A\x0D\x20-\x7E\xA0-\xFF]/g, '')
+    .replace(/[ \t]+/g, ' ')
+    .trim();
+}
+
+function formatearPacientePDF(p, n){
+  const ubic = p.cama ? `${p.sala}, C${p.cama}` : p.sala;
+  const hc = p.historiaClinica ? ` [HC: ${p.historiaClinica}]` : '';
+  const tareas = (p.tareas||[]).filter(t=>!t.completado).length;
+  const numCom = (p.comentarios||[]).length;
+  const numFotos = getFotosPaciente(p.id).length;
+  const extras = [
+    tareas>0 ? `[Tareas: ${tareas}]` : '',
+    numCom>0 ? `[Notas: ${numCom}]` : '',
+    numFotos>0 ? `[Fotos: ${numFotos}]` : '',
+    p.operado ? '[Operado]' : '',
+    p.fallecido ? '[Fallecido]' : ''
+  ].filter(Boolean).join(' ');
+  return limpiarTextoPDF(`${n}. ${p.nombre||'Anónimo'}${hc} (${ubic}) - ${getDiagnosticoMostrar(p)} ${extras}`);
+}
+
+/* ============================================================
    EPICRISIS (PDF)
 ============================================================ */
 async function abrirEpicrisis(pacienteId){
@@ -2210,20 +2243,25 @@ async function generarEpicrisis(){
     const margin=15;let y=margin;const maxW=180;
     function line(text,opts={}){
       const{size=10,bold=false,indent=0,color=[0,0,0]}=opts;
+      const limpio = limpiarTextoPDF(text);
+      if(!limpio)return;
       doc.setFontSize(size);doc.setFont('helvetica',bold?'bold':'normal');doc.setTextColor(...color);
-      const lines = doc.splitTextToSize(String(text),maxW-indent);
+      const lines = doc.splitTextToSize(limpio,maxW-indent);
       lines.forEach(l=>{
-        if(y>280){doc.addPage();y=margin;}
+        if(y>280){
+          doc.addPage();y=margin;
+          doc.setFontSize(size);doc.setFont('helvetica',bold?'bold':'normal');doc.setTextColor(...color);
+        }
         doc.text(l,margin+indent,y);y+=5;
       });
     }
     doc.setFontSize(16);doc.setFont('helvetica','bold');doc.text('EPICRISIS - CIRUGÍA GENERAL',margin,y);y+=8;
-    doc.setFontSize(10);doc.setFont('helvetica','normal');doc.text(new Date().toLocaleString('es-ES'),margin,y);y+=10;
+    doc.setFontSize(10);doc.setFont('helvetica','normal');doc.text(limpiarTextoPDF(new Date().toLocaleString('es-ES')),margin,y);y+=10;
     line('DATOS DEL PACIENTE',{size:12,bold:true});y+=1;
     line(`Nombre: ${p.nombre||'Anónimo'}`);
-    line(`HC: ${p.historiaClinica||'N/A'} · Edad: ${p.edad||'N/A'} · Sexo: ${p.sexo||'N/A'}`);
+    line(`HC: ${p.historiaClinica||'N/A'} - Edad: ${p.edad||'N/A'} - Sexo: ${p.sexo||'N/A'}`);
     line(`Sala/Cama: ${p.sala}${p.cama?' C'+p.cama:''}`);
-    line(`Estado: ${p.estado||'-'} · Gravedad: ${p.reporte||'-'} · Tipo: ${p.tipo||'-'}`);y+=3;
+    line(`Estado: ${p.estado||'-'} - Gravedad: ${p.reporte||'-'} - Tipo: ${p.tipo||'-'}`);y+=3;
     line('DIAGNÓSTICO',{size:12,bold:true});
     line(p.diagnostico||'Sin diagnóstico');y+=3;
     if(p.operado){
@@ -2235,11 +2273,11 @@ async function generarEpicrisis(){
     if(incluirComentarios){
       line('EVOLUCIÓN',{size:12,bold:true});
       const eventos = [];
-      eventos.push({fecha:p.id,texto:'Ingreso en '+p.sala+(p.cama?' C'+p.cama:'')+' — '+p.diagnostico});
+      eventos.push({fecha:p.id,texto:'Ingreso en '+p.sala+(p.cama?' C'+p.cama:'')+' - '+p.diagnostico});
       (p.comentarios||[]).forEach(c=>eventos.push({fecha:c.fecha,texto:(c.autor?c.autor+': ':'')+c.texto}));
       (p.tareas||[]).filter(t=>t.completado).forEach(t=>eventos.push({fecha:t.completadoFecha||p.id,texto:'[Tarea] '+t.texto}));
       eventos.sort((a,b)=>a.fecha-b.fecha);
-      eventos.forEach(ev=>line(`${formatHora(ev.fecha)} — ${ev.texto}`,{size:9,indent:2}));
+      eventos.forEach(ev=>line(`${formatHora(ev.fecha)} - ${ev.texto}`,{size:9.5,indent:2}));
       y+=3;
     }
     if(p.checklists && Object.keys(p.checklists).length>0){
@@ -2247,14 +2285,14 @@ async function generarEpicrisis(){
       Object.entries(p.checklists).forEach(([tipo,items])=>{
         const plantilla = PLANTILLAS_CHECKLIST[tipo]||[];
         const hechos = plantilla.filter((_,i)=>items[i]).length;
-        line(`${tipo.toUpperCase()}: ${hechos}/${plantilla.length} completados`,{size:9,indent:2});
+        line(`${tipo.toUpperCase()}: ${hechos}/${plantilla.length} completados`,{size:9.5,indent:2});
       });
       y+=3;
     }
     if(p.dosis && p.dosis.length>0){
       line('MEDICACIÓN',{size:12,bold:true});
       p.dosis.forEach(d=>{
-        line(`${d.medicamento} — cada ${d.frecuenciaHoras}h · última: ${formatHora(d.ultimaDosis)}`,{size:9,indent:2});
+        line(`${d.medicamento} - cada ${d.frecuenciaHoras}h - última: ${formatHora(d.ultimaDosis)}`,{size:9.5,indent:2});
       });
       y+=3;
     }
@@ -2274,7 +2312,7 @@ async function generarEpicrisis(){
             if(h>80){h=80;w=h*ratio;}
             doc.addImage(imgData,'JPEG',margin,y,w,h);
             doc.setFontSize(9);doc.setTextColor(0,0,0);doc.setFont('helvetica','normal');
-            doc.text(`${f.titulo||'Foto'} (${f.tipo}) — ${formatHora(f.fecha)}`,margin,y+h+4);
+            doc.text(limpiarTextoPDF(`${f.titulo||'Foto'} (${f.tipo}) - ${formatHora(f.fecha)}`),margin,y+h+4);
             y += h+12;
           }catch(e){console.error('Error añadiendo foto:',e);}
         }
@@ -2282,10 +2320,11 @@ async function generarEpicrisis(){
     }
     y+=10;
     if(y>260){doc.addPage();y=margin;}
-    doc.setFontSize(10);doc.text('_________________________',margin,y);
+    doc.setFontSize(10);doc.setFont('helvetica','normal');doc.setTextColor(0,0,0);
+    doc.text('_________________________',margin,y);
     doc.text('_________________________',margin+90,y);
     y+=5;
-    doc.text('Firma Residente: '+(perfil.nombre||''),margin,y);
+    doc.text(limpiarTextoPDF('Firma Residente: '+(perfil.nombre||'')),margin,y);
     doc.text('Firma Adjunto',margin+90,y);
     doc.save(`Epicrisis_${(p.nombre||'Paciente').replace(/\s+/g,'_')}_${new Date().toISOString().slice(0,10)}.pdf`);
     cerrarModal('modalEpicrisis');
@@ -3746,15 +3785,23 @@ function generarPDFInforme(){
     const doc = new jsPDF({unit:'mm',format:'a4'});
     const margin=15;let y=margin;const maxW=180;
     function line(text,opts={}){
-      const{size=10,bold=false,indent=0,color=[0,0,0],lineHeight=5}=opts;
+      const{size=10,bold=false,indent=0,color=[30,41,59],lineHeight=5.2}=opts;
+      const limpio = limpiarTextoPDF(text);
+      if(!limpio)return;
       doc.setFontSize(size);doc.setFont('helvetica',bold?'bold':'normal');doc.setTextColor(...color);
-      const lines = doc.splitTextToSize(String(text),maxW-indent);
-      lines.forEach(l=>{if(y>280){doc.addPage();y=margin;}doc.text(l,margin+indent,y);y+=lineHeight;});
+      const lines = doc.splitTextToSize(limpio,maxW-indent);
+      lines.forEach(l=>{
+        if(y>280){
+          doc.addPage();y=margin;
+          doc.setFontSize(size);doc.setFont('helvetica',bold?'bold':'normal');doc.setTextColor(...color);
+        }
+        doc.text(l,margin+indent,y);y+=lineHeight;
+      });
     }
     doc.setFontSize(18);doc.setFont('helvetica','bold');doc.setTextColor(0,119,182);
     doc.text('INFORME DE GUARDIA - CIRUGÍA GENERAL',margin,y);y+=7;
     doc.setFontSize(11);doc.setFont('helvetica','normal');doc.setTextColor(80,80,80);
-    doc.text(fecha,margin,y);y+=9;
+    doc.text(limpiarTextoPDF(fecha),margin,y);y+=9;
 
     const secciones = [
       {titulo:'INGRESOS',filtro:p=>!p.egresado&&p.estado==='ingresado'},
@@ -3764,38 +3811,38 @@ function generarPDFInforme(){
     secciones.forEach(({titulo,filtro})=>{
       line(titulo+':',{size:12,bold:true,color:[0,95,138]});
       const lista = data.pacientes.filter(filtro);
-      if(lista.length===0)line('• Sin pacientes.',{indent:3});
-      else lista.forEach((p,i)=>line(formatearPacienteInline(p,i+1),{indent:3}));
+      if(lista.length===0)line('- Sin pacientes.',{size:10,indent:3,color:[100,116,139]});
+      else lista.forEach((p,i)=>line(formatearPacientePDF(p,i+1),{size:10,indent:3}));
       y += 3;
     });
 
     line('OPERADOS:',{size:12,bold:true,color:[0,95,138]});
     const ops = data.pacientes.filter(p=>p.operado&&!p.egresado);
-    if(ops.length===0)line('• Sin pacientes operados.',{indent:3});
+    if(ops.length===0)line('- Sin pacientes operados.',{size:10,indent:3,color:[100,116,139]});
     else ops.forEach((p,i)=>{
-      line(`${i+1}. ${p.nombre||'Anónimo'}`,{indent:3,bold:true});
-      line(`Cirugía: ${p.cirugiaRealizada||'N/A'}`,{indent:8,size:9});
-      line(`Dx Op: ${p.diagnosticoOperatorio||'N/A'}`,{indent:8,size:9});
+      line(`${i+1}. ${p.nombre||'Anónimo'}`,{size:10,indent:3,bold:true});
+      line(`Cirugía: ${p.cirugiaRealizada||'N/A'}`,{indent:8,size:9.5});
+      line(`Dx Op: ${p.diagnosticoOperatorio||'N/A'}`,{indent:8,size:9.5});
     });
     y += 3;
 
     line('PENDIENTES A OPERAR:',{size:12,bold:true,color:[0,95,138]});
     const pend = data.pendientes.filter(i=>!i.completado);
-    if(pend.length===0)line('• Sin pendientes.',{indent:3});
-    else pend.forEach((i,n)=>{line(`${n+1}. ${i.texto}`,{indent:3});});
+    if(pend.length===0)line('- Sin pendientes.',{size:10,indent:3,color:[100,116,139]});
+    else pend.forEach((i,n)=>{line(`${n+1}. ${i.texto}`,{size:10,indent:3});});
     y += 3;
 
     line('RECADOS Y RESOLUCIÓN:',{size:12,bold:true,color:[0,95,138]});
     if(data.recados.length===0){
-      line('• Sin recados.',{indent:3});
+      line('- Sin recados.',{size:10,indent:3,color:[100,116,139]});
     } else {
       data.recados.forEach((r,n)=>{
         const estadoTxt = r.completado ? '[RESUELTO]' : '[PENDIENTE]';
-        line(`${n+1}. ${estadoTxt} ${r.texto}`,{indent:3,bold:true});
+        line(`${n+1}. ${estadoTxt} ${r.texto}`,{size:10,indent:3,bold:true});
         if(r.conducta && r.conducta.trim()){
-          line(`Conducta / Resolución: ${r.conducta.trim()}`,{indent:8,size:9,color:[30,64,175]});
+          line(`Conducta / Resolución: ${r.conducta.trim()}`,{indent:8,size:9.5,color:[30,64,175]});
         } else {
-          line('Conducta / Resolución: Sin conducta registrada',{indent:8,size:9,color:[110,110,110]});
+          line('Conducta / Resolución: Sin conducta registrada',{indent:8,size:9.5,color:[100,116,139]});
         }
       });
     }
@@ -3803,10 +3850,10 @@ function generarPDFInforme(){
 
     line('FALLECIDOS:',{size:12,bold:true,color:[0,95,138]});
     const fal = data.pacientes.filter(p=>p.fallecido===true);
-    if(fal.length===0)line('• Sin fallecidos.',{indent:3});
+    if(fal.length===0)line('- Sin fallecidos.',{size:10,indent:3,color:[100,116,139]});
     else fal.forEach((p,i)=>{
       const ub = p.cama?`${p.sala}, C${p.cama}`:p.sala;
-      line(`${i+1}. ${p.nombre||'Anónimo'} (${ub}) - ${getDiagnosticoMostrar(p)}`,{indent:3});
+      line(`${i+1}. ${p.nombre||'Anónimo'} (${ub}) - ${getDiagnosticoMostrar(p)}`,{size:10,indent:3});
     });
 
     // EPICRISIS DE CADA PACIENTE POR LOCALIZACIÓN
@@ -3841,13 +3888,13 @@ function generarPDFInforme(){
             p.historiaClinica ? `HC: ${p.historiaClinica}` : '',
             p.edad ? `${p.edad} años` : '',
             p.sexo ? `Sexo: ${p.sexo}` : ''
-          ].filter(Boolean).join(' · ');
+          ].filter(Boolean).join(' - ');
 
           line(`${idx+1}. ${p.nombre||'Anónimo'} (${camaTxt})`,{size:10.5,bold:true,indent:2});
           if(demog)line(demog,{size:9,indent:5,color:[80,80,80]});
 
           const estadoDesc = p.fallecido ? 'Fallecido' : (p.operado ? 'Operado' : (p.pendienteOperar ? 'Pendiente a operar' : (p.estado||'Ingresado')));
-          line(`Estado: ${estadoDesc} · Gravedad: ${(p.reporte||'de cuidado').toUpperCase()} · Tipo: ${p.tipo||'-'}`,{size:9,indent:5});
+          line(`Estado: ${estadoDesc} - Gravedad: ${(p.reporte||'de cuidado').toUpperCase()} - Tipo: ${p.tipo||'-'}`,{size:9,indent:5});
           line(`Diagnóstico: ${p.diagnostico||'Sin diagnóstico'}`,{size:9.5,indent:5});
 
           if(p.operado){
@@ -3858,7 +3905,7 @@ function generarPDFInforme(){
 
           // Evolución cronológica del paciente
           const eventos = [];
-          eventos.push({fecha:Number(p.id)||Date.now(),texto:`Ingreso en ${p.sala}${p.cama?' C'+p.cama:''} — ${p.diagnostico||''}`});
+          eventos.push({fecha:Number(p.id)||Date.now(),texto:`Ingreso en ${p.sala}${p.cama?' C'+p.cama:''} - ${p.diagnostico||''}`});
           (p.timeline||[]).forEach(ev=>eventos.push({fecha:Number(ev.fecha)||0,texto:ev.texto}));
           (p.comentarios||[]).forEach(c=>eventos.push({fecha:Number(c.fecha)||0,texto:`Nota${c.autor?' ('+c.autor+')':''}: ${c.texto}`}));
           (p.tareas||[]).forEach(t=>eventos.push({fecha:Number(t.completadoFecha||p.id)||0,texto:`Tarea [${t.completado?'Realizada':'Pendiente'}]: ${t.texto}`}));
@@ -3867,7 +3914,7 @@ function generarPDFInforme(){
           if(eventos.length > 0){
             line('Evolución:',{size:9,bold:true,indent:5});
             eventos.forEach(ev=>{
-              line(`• ${formatHora(ev.fecha)} — ${ev.texto}`,{size:8.5,indent:8,color:[50,50,50],lineHeight:4.5});
+              line(`- ${formatHora(ev.fecha)} - ${ev.texto}`,{size:8.5,indent:8,color:[50,50,50],lineHeight:4.5});
             });
           }
 
