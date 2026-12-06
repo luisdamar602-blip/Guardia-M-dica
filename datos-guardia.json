@@ -473,7 +473,7 @@
         "historiaClinica": null,
         "edad": null,
         "sexo": "F",
-        "cama": null,
+        "cama": "12",
         "diagnostico": "Hemorragia Digestiva Baja",
         "sala": "Polivalente",
         "estado": "ingresado",
@@ -595,7 +595,7 @@
     "guardiaInicio": 1796478411499
   },
   "widget": {
-    "actualizadoEn": "2026-12-06T05:34:20.650Z",
+    "actualizadoEn": "2026-12-06T05:39:06.852Z",
     "ingresos": 6,
     "cirugias": 6,
     "graves": 3,
@@ -606,5 +606,5 @@
       "Paciente (3G, C10): Escara sacra séptica"
     ]
   },
-  "actualizadoEn": 1796535260650
+  "actualizadoEn": 1796535546853
 }
