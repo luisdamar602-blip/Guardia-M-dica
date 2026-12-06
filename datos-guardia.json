@@ -440,6 +440,32 @@
         "timeline": [],
         "checklists": {},
         "fotosCount": 0
+      },
+      {
+        "id": "d7538043-5d35-4703-a977-ee2e5702232f",
+        "nombre": "Paciente",
+        "historiaClinica": null,
+        "edad": null,
+        "sexo": null,
+        "cama": "10",
+        "diagnostico": "Escara sacra séptica",
+        "sala": "3G",
+        "estado": "ingreso_anterior",
+        "reporte": "de cuidado",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": true,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [],
+        "comentarios": [],
+        "dosis": [],
+        "timeline": [],
+        "checklists": {},
+        "fotosCount": 0
       }
     ],
     "pendientes": [
@@ -508,6 +534,14 @@
         "cirugiaRealizada": "Toracostomia por sonda media izquierda",
         "diagnosticoOperatorio": "Hidroneumotorax izquierdo",
         "comentariosOperatorio": null
+      },
+      {
+        "id": "9cab4ef0-b69c-41bf-aa34-b84e5c045fd8",
+        "texto": "Paciente (3G, C10): Escara sacra séptica",
+        "sala": "3G",
+        "cama": "10",
+        "completado": false,
+        "pacienteId": "d7538043-5d35-4703-a977-ee2e5702232f"
       }
     ],
     "recados": [
@@ -535,14 +569,16 @@
     "guardiaInicio": 1796478411499
   },
   "widget": {
-    "actualizadoEn": "2026-12-06T05:32:00.680Z",
+    "actualizadoEn": "2026-12-06T05:33:19.993Z",
     "ingresos": 5,
     "cirugias": 6,
     "graves": 3,
-    "pendientesOperar": 0,
+    "pendientesOperar": 1,
     "tareasPendientes": 0,
     "recadosPendientes": 2,
-    "topPendientes": []
+    "topPendientes": [
+      "Paciente (3G, C10): Escara sacra séptica"
+    ]
   },
-  "actualizadoEn": 1796535120680
+  "actualizadoEn": 1796535199993
 }
