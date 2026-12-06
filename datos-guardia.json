@@ -481,7 +481,7 @@
         "edad": null,
         "sexo": "F",
         "cama": "12",
-        "diagnostico": "Hemorragia Digestiva Baja",
+        "diagnostico": "Hemorragia Digestiva Baja por Angiodisplasia de Colon",
         "sala": "Polivalente",
         "estado": "ingresado",
         "reporte": "de cuidado",
@@ -643,7 +643,7 @@
     "guardiaInicio": 1796478411499
   },
   "widget": {
-    "actualizadoEn": "2026-12-06T12:31:21.909Z",
+    "actualizadoEn": "2026-12-06T12:33:11.899Z",
     "ingresos": 6,
     "cirugias": 6,
     "graves": 3,
@@ -654,5 +654,5 @@
       "Paciente (3G, C10): Escara sacra séptica"
     ]
   },
-  "actualizadoEn": 1796560281916
+  "actualizadoEn": 1796560391900
 }
