@@ -480,9 +480,9 @@
         "historiaClinica": null,
         "edad": null,
         "sexo": "F",
-        "cama": "1",
+        "cama": "12",
         "diagnostico": "Hemorragia Digestiva Baja",
-        "sala": "1A",
+        "sala": "Polivalente",
         "estado": "ingresado",
         "reporte": "de cuidado",
         "tipo": "Urgencia",
@@ -502,6 +502,13 @@
             "tipo": "cambio",
             "fecha": 1796556400015,
             "texto": "Localización: Polivalente C12 → 1A C1",
+            "autor": "LuisDamar Martínez Hevia"
+          },
+          {
+            "id": "d8a40f61-cc57-48b4-97b4-8e17449ff17d",
+            "tipo": "cambio",
+            "fecha": 1796560281202,
+            "texto": "Localización: 1A C1 → Polivalente C12",
             "autor": "LuisDamar Martínez Hevia"
           }
         ],
@@ -636,7 +643,7 @@
     "guardiaInicio": 1796478411499
   },
   "widget": {
-    "actualizadoEn": "2026-12-06T11:26:40.718Z",
+    "actualizadoEn": "2026-12-06T12:31:21.909Z",
     "ingresos": 6,
     "cirugias": 6,
     "graves": 3,
@@ -647,5 +654,5 @@
       "Paciente (3G, C10): Escara sacra séptica"
     ]
   },
-  "actualizadoEn": 1796556400718
+  "actualizadoEn": 1796560281916
 }
