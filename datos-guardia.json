@@ -448,7 +448,14 @@
         "cirugiaRealizada": null,
         "diagnosticoOperatorio": null,
         "comentariosOperacion": null,
-        "tareas": [],
+        "tareas": [
+          {
+            "id": "9a9e7421-8f60-42dc-aaa9-85ba20e71681",
+            "texto": "Valoración por neurocirugía",
+            "completado": false,
+            "autor": "LuisDamar Martínez Hevia"
+          }
+        ],
         "comentarios": [],
         "dosis": [],
         "timeline": [],
@@ -650,16 +657,16 @@
     "guardiaInicio": 1796478411499
   },
   "widget": {
-    "actualizadoEn": "2026-12-06T12:33:46.393Z",
+    "actualizadoEn": "2026-12-06T12:34:13.406Z",
     "ingresos": 6,
     "cirugias": 6,
     "graves": 3,
     "pendientesOperar": 1,
-    "tareasPendientes": 0,
+    "tareasPendientes": 1,
     "recadosPendientes": 1,
     "topPendientes": [
       "Paciente (3G, C10): Escara sacra séptica"
     ]
   },
-  "actualizadoEn": 1796560426393
+  "actualizadoEn": 1796560453407
 }
