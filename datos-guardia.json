@@ -311,25 +311,49 @@
         "historiaClinica": null,
         "edad": null,
         "sexo": null,
-        "cama": "1",
+        "cama": null,
         "diagnostico": "Hidroneumotorax izquierdo",
-        "sala": "1A",
+        "sala": "SOP",
         "estado": "ingresado",
-        "reporte": "de cuidado",
+        "reporte": "grave",
         "tipo": "Urgencia",
         "egresado": false,
-        "operado": false,
+        "operado": true,
         "fallecido": false,
-        "pendienteOperar": true,
-        "cirugiaRealizada": null,
-        "diagnosticoOperatorio": null,
+        "pendienteOperar": false,
+        "cirugiaRealizada": "Toracostomia por sonda media izquierda",
+        "diagnosticoOperatorio": "Hidroneumotorax izquierdo",
         "comentariosOperacion": null,
         "tareas": [],
         "comentarios": [],
         "dosis": [],
-        "timeline": [],
+        "timeline": [
+          {
+            "id": "570227fa-1913-4332-b5bd-2e4314c40190",
+            "tipo": "cambio",
+            "fecha": 1796535119977,
+            "texto": "Reporte cambiado: de cuidado → grave",
+            "autor": "LuisDamar Martínez Hevia"
+          },
+          {
+            "id": "5f429744-b414-4bd9-ab15-3c7a6954914a",
+            "tipo": "cambio",
+            "fecha": 1796535119977,
+            "texto": "Ubicación post-op: 1A C1 → SOP",
+            "autor": "LuisDamar Martínez Hevia"
+          },
+          {
+            "id": "ad6cd143-0aaf-4e7b-8230-9ebeee9b3ce8",
+            "tipo": "operacion",
+            "fecha": 1796535119977,
+            "texto": "Operado: Toracostomia por sonda media izquierda — Dx Op: Hidroneumotorax izquierdo",
+            "autor": "LuisDamar Martínez Hevia"
+          }
+        ],
         "checklists": {},
-        "fotosCount": 0
+        "fotosCount": 0,
+        "comentariosOperatorio": null,
+        "operadoFecha": 1796535119977
       },
       {
         "id": "1796516062391",
@@ -479,8 +503,11 @@
         "texto": "Anónimo - 1A (Cama 1): Hidroneumotorax izquierdo",
         "sala": "1A",
         "cama": "1",
-        "completado": false,
-        "pacienteId": "1796516006840"
+        "completado": true,
+        "pacienteId": "1796516006840",
+        "cirugiaRealizada": "Toracostomia por sonda media izquierda",
+        "diagnosticoOperatorio": "Hidroneumotorax izquierdo",
+        "comentariosOperatorio": null
       }
     ],
     "recados": [
@@ -508,16 +535,14 @@
     "guardiaInicio": 1796478411499
   },
   "widget": {
-    "actualizadoEn": "2026-12-06T05:31:19.259Z",
+    "actualizadoEn": "2026-12-06T05:32:00.680Z",
     "ingresos": 5,
-    "cirugias": 5,
-    "graves": 2,
-    "pendientesOperar": 1,
+    "cirugias": 6,
+    "graves": 3,
+    "pendientesOperar": 0,
     "tareasPendientes": 0,
     "recadosPendientes": 2,
-    "topPendientes": [
-      "Anónimo - 1A (Cama 1): Hidroneumotorax izquierdo"
-    ]
+    "topPendientes": []
   },
-  "actualizadoEn": 1796535079264
+  "actualizadoEn": 1796535120680
 }
