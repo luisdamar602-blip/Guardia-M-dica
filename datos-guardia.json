@@ -256,9 +256,9 @@
       },
       {
         "id": "1796497987559",
-        "nombre": "Anónimo",
+        "nombre": "Marisleidis Reyes Espinoza",
         "historiaClinica": null,
-        "edad": null,
+        "edad": 23,
         "sexo": "F",
         "cama": "7",
         "diagnostico": "Apendicitis aguda",
@@ -388,7 +388,7 @@
       },
       {
         "id": "11bc68ce-ed19-4375-804b-0c0fa322084a",
-        "texto": "Anónimo - 1B (Cama 7): Apendicitis aguda",
+        "texto": "Marisleidis Reyes Espinoza - 1B (Cama 7): Apendicitis aguda",
         "sala": "1B",
         "cama": "7",
         "completado": false,
@@ -428,7 +428,7 @@
     "guardiaInicio": 1796478411499
   },
   "widget": {
-    "actualizadoEn": "2026-12-06T00:14:23.097Z",
+    "actualizadoEn": "2026-12-06T01:20:12.883Z",
     "ingresos": 4,
     "cirugias": 4,
     "graves": 1,
@@ -436,9 +436,9 @@
     "tareasPendientes": 0,
     "recadosPendientes": 2,
     "topPendientes": [
-      "Anónimo - 1B (Cama 7): Apendicitis aguda",
+      "Marisleidis Reyes Espinoza - 1B (Cama 7): Apendicitis aguda",
       "Anónimo - 1A (Cama 1): Hidroneumotorax izquierdo"
     ]
   },
-  "actualizadoEn": 1796516063098
+  "actualizadoEn": 1796520012889
 }
