@@ -267,11 +267,11 @@
         "reporte": "de cuidado",
         "tipo": "Urgencia",
         "egresado": false,
-        "operado": false,
+        "operado": true,
         "fallecido": false,
-        "pendienteOperar": true,
-        "cirugiaRealizada": null,
-        "diagnosticoOperatorio": null,
+        "pendienteOperar": false,
+        "cirugiaRealizada": "Apendicectomía",
+        "diagnosticoOperatorio": "Apendicitis Aguda Flegmonosa",
         "comentariosOperacion": null,
         "tareas": [],
         "comentarios": [],
@@ -283,10 +283,19 @@
             "fecha": 1796515812822,
             "texto": "Localización: Cuerpo de Guardia → 1B C7",
             "autor": "LuisDamar Martínez Hevia"
+          },
+          {
+            "id": "2b53925b-e8e2-4fcc-a34a-4b386fd30d8c",
+            "tipo": "operacion",
+            "fecha": 1796520028869,
+            "texto": "Operado: Apendicectomía — Dx Op: Apendicitis Aguda Flegmonosa",
+            "autor": "LuisDamar Martínez Hevia"
           }
         ],
         "checklists": {},
-        "fotosCount": 0
+        "fotosCount": 0,
+        "comentariosOperatorio": null,
+        "operadoFecha": 1796520028868
       },
       {
         "id": "1796516006840",
@@ -391,8 +400,11 @@
         "texto": "Marisleidis Reyes Espinoza - 1B (Cama 7): Apendicitis aguda",
         "sala": "1B",
         "cama": "7",
-        "completado": false,
-        "pacienteId": "1796497987559"
+        "completado": true,
+        "pacienteId": "1796497987559",
+        "cirugiaRealizada": "Apendicectomía",
+        "diagnosticoOperatorio": "Apendicitis Aguda Flegmonosa",
+        "comentariosOperatorio": null
       },
       {
         "id": "5dade051-3fc4-4056-8711-70e805b7e4ad",
@@ -428,17 +440,16 @@
     "guardiaInicio": 1796478411499
   },
   "widget": {
-    "actualizadoEn": "2026-12-06T01:20:12.883Z",
+    "actualizadoEn": "2026-12-06T01:20:29.573Z",
     "ingresos": 4,
-    "cirugias": 4,
+    "cirugias": 5,
     "graves": 1,
-    "pendientesOperar": 2,
+    "pendientesOperar": 1,
     "tareasPendientes": 0,
     "recadosPendientes": 2,
     "topPendientes": [
-      "Marisleidis Reyes Espinoza - 1B (Cama 7): Apendicitis aguda",
       "Anónimo - 1A (Cama 1): Hidroneumotorax izquierdo"
     ]
   },
-  "actualizadoEn": 1796520012889
+  "actualizadoEn": 1796520029573
 }
