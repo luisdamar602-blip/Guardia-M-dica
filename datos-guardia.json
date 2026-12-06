@@ -71,9 +71,9 @@
         "historiaClinica": null,
         "edad": 68,
         "sexo": "F",
-        "cama": null,
+        "cama": "14",
         "diagnostico": "Úlcera gastroduodenal perforada ",
-        "sala": "SOP",
+        "sala": "UCI-B",
         "estado": "ingreso_anterior",
         "reporte": "grave",
         "tipo": "Urgencia",
@@ -107,6 +107,13 @@
             "tipo": "operacion",
             "fecha": 1796497052332,
             "texto": "Operado: Desbridamiento + lavado + drenaje — Dx Op: Peritonitis fibrinopurulenta difusa por residiva tumoral perforada",
+            "autor": "LuisDamar Martínez Hevia"
+          },
+          {
+            "id": "bb7724b3-2aed-47af-88f8-57c1a7a6c906",
+            "tipo": "cambio",
+            "fecha": 1796556375196,
+            "texto": "Localización: SOP → UCI-B C14",
             "autor": "LuisDamar Martínez Hevia"
           }
         ],
@@ -621,7 +628,7 @@
     "guardiaInicio": 1796478411499
   },
   "widget": {
-    "actualizadoEn": "2026-12-06T11:25:37.649Z",
+    "actualizadoEn": "2026-12-06T11:26:15.899Z",
     "ingresos": 6,
     "cirugias": 6,
     "graves": 3,
@@ -632,5 +639,5 @@
       "Paciente (3G, C10): Escara sacra séptica"
     ]
   },
-  "actualizadoEn": 1796556337655
+  "actualizadoEn": 1796556375899
 }
