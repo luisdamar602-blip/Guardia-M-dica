@@ -363,11 +363,11 @@
         "historiaClinica": null,
         "edad": null,
         "sexo": null,
-        "cama": "8",
-        "diagnostico": "Dolor abdominal ",
-        "sala": "Polivalente",
-        "estado": "observacion",
-        "reporte": "de cuidado",
+        "cama": "2",
+        "diagnostico": "Litiasis Coledociana ",
+        "sala": "UCI-E",
+        "estado": "ingresado",
+        "reporte": "grave",
         "tipo": "Urgencia",
         "egresado": false,
         "operado": false,
@@ -379,7 +379,15 @@
         "tareas": [],
         "comentarios": [],
         "dosis": [],
-        "timeline": [],
+        "timeline": [
+          {
+            "id": "bd9bdf0a-857f-4de9-9372-7d1434216a9d",
+            "tipo": "cambio",
+            "fecha": 1796535078551,
+            "texto": "Movido de Polivalente a UCI-E",
+            "autor": "LuisDamar Martínez Hevia"
+          }
+        ],
         "checklists": {},
         "fotosCount": 0
       },
@@ -500,10 +508,10 @@
     "guardiaInicio": 1796478411499
   },
   "widget": {
-    "actualizadoEn": "2026-12-06T02:58:47.767Z",
-    "ingresos": 4,
+    "actualizadoEn": "2026-12-06T05:31:19.259Z",
+    "ingresos": 5,
     "cirugias": 5,
-    "graves": 1,
+    "graves": 2,
     "pendientesOperar": 1,
     "tareasPendientes": 0,
     "recadosPendientes": 2,
@@ -511,5 +519,5 @@
       "Anónimo - 1A (Cama 1): Hidroneumotorax izquierdo"
     ]
   },
-  "actualizadoEn": 1796525927767
+  "actualizadoEn": 1796535079264
 }
