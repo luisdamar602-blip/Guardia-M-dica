@@ -563,22 +563,22 @@
       {
         "id": "cb36d30d-df44-4c99-9752-26afd9b1f88b",
         "texto": "Escara 3G-10",
-        "completado": false
+        "completado": true
       }
     ],
     "guardiaInicio": 1796478411499
   },
   "widget": {
-    "actualizadoEn": "2026-12-06T05:33:19.993Z",
+    "actualizadoEn": "2026-12-06T05:33:23.394Z",
     "ingresos": 5,
     "cirugias": 6,
     "graves": 3,
     "pendientesOperar": 1,
     "tareasPendientes": 0,
-    "recadosPendientes": 2,
+    "recadosPendientes": 1,
     "topPendientes": [
       "Paciente (3G, C10): Escara sacra séptica"
     ]
   },
-  "actualizadoEn": 1796535199993
+  "actualizadoEn": 1796535203395
 }
