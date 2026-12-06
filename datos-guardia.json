@@ -507,7 +507,14 @@
         "cirugiaRealizada": null,
         "diagnosticoOperatorio": null,
         "comentariosOperacion": null,
-        "tareas": [],
+        "tareas": [
+          {
+            "id": "4f5c8124-2726-4719-b93d-8d3c0925bb00",
+            "texto": "Pendiente a subir a 1A-12",
+            "completado": false,
+            "autor": "LuisDamar Martínez Hevia"
+          }
+        ],
         "comentarios": [],
         "dosis": [],
         "timeline": [
@@ -657,16 +664,16 @@
     "guardiaInicio": 1796478411499
   },
   "widget": {
-    "actualizadoEn": "2026-12-06T12:34:13.406Z",
+    "actualizadoEn": "2026-12-06T12:35:10.520Z",
     "ingresos": 6,
     "cirugias": 6,
     "graves": 3,
     "pendientesOperar": 1,
-    "tareasPendientes": 1,
+    "tareasPendientes": 2,
     "recadosPendientes": 1,
     "topPendientes": [
       "Paciente (3G, C10): Escara sacra séptica"
     ]
   },
-  "actualizadoEn": 1796560453407
+  "actualizadoEn": 1796560510520
 }
