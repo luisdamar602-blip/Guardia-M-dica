@@ -234,9 +234,9 @@
         "historiaClinica": null,
         "edad": null,
         "sexo": null,
-        "cama": "5",
+        "cama": "13",
         "diagnostico": "OIM x Bridas ",
-        "sala": "Polivalente",
+        "sala": "1A",
         "estado": "ingreso_anterior",
         "reporte": "de cuidado",
         "tipo": "Urgencia",
@@ -250,7 +250,15 @@
         "tareas": [],
         "comentarios": [],
         "dosis": [],
-        "timeline": [],
+        "timeline": [
+          {
+            "id": "09fef28e-15eb-4548-9d9d-0a3f938b8051",
+            "tipo": "cambio",
+            "fecha": 1796525885906,
+            "texto": "Localización: Polivalente C5 → 1A C13",
+            "autor": "LuisDamar Martínez Hevia"
+          }
+        ],
         "checklists": {},
         "fotosCount": 0
       },
@@ -440,7 +448,7 @@
     "guardiaInicio": 1796478411499
   },
   "widget": {
-    "actualizadoEn": "2026-12-06T01:20:29.573Z",
+    "actualizadoEn": "2026-12-06T02:58:06.612Z",
     "ingresos": 4,
     "cirugias": 5,
     "graves": 1,
@@ -451,5 +459,5 @@
       "Anónimo - 1A (Cama 1): Hidroneumotorax izquierdo"
     ]
   },
-  "actualizadoEn": 1796520029573
+  "actualizadoEn": 1796525886617
 }
