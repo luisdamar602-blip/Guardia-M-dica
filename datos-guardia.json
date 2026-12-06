@@ -382,7 +382,14 @@
         "diagnosticoOperatorio": null,
         "comentariosOperacion": null,
         "tareas": [],
-        "comentarios": [],
+        "comentarios": [
+          {
+            "id": "7b95bfa3-d3ed-4f08-bb6c-7ddabad9e87a",
+            "texto": "LLC laminar en hepatorrenal, interasas e hipogastrio",
+            "fecha": 1796560425686,
+            "autor": "LuisDamar Martínez Hevia"
+          }
+        ],
         "dosis": [],
         "timeline": [],
         "checklists": {},
@@ -643,7 +650,7 @@
     "guardiaInicio": 1796478411499
   },
   "widget": {
-    "actualizadoEn": "2026-12-06T12:33:11.899Z",
+    "actualizadoEn": "2026-12-06T12:33:46.393Z",
     "ingresos": 6,
     "cirugias": 6,
     "graves": 3,
@@ -654,5 +661,5 @@
       "Paciente (3G, C10): Escara sacra séptica"
     ]
   },
-  "actualizadoEn": 1796560391900
+  "actualizadoEn": 1796560426393
 }
