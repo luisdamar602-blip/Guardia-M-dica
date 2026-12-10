@@ -381,25 +381,42 @@
         "historiaClinica": null,
         "edad": null,
         "sexo": null,
-        "cama": null,
+        "cama": "2",
         "diagnostico": "Hernia Inguinoescrotal derecha Atascada ",
-        "sala": "Cuerpo de Guardia",
+        "sala": "1A",
         "estado": "ingresado",
         "reporte": "de cuidado",
         "tipo": "Urgencia",
         "egresado": false,
-        "operado": false,
+        "operado": true,
         "fallecido": false,
-        "pendienteOperar": true,
-        "cirugiaRealizada": null,
-        "diagnosticoOperatorio": null,
+        "pendienteOperar": false,
+        "cirugiaRealizada": "Hernioplastia Inguinal",
+        "diagnosticoOperatorio": "Hernia Inguinoescrotal derecha atascada",
         "comentariosOperacion": null,
         "tareas": [],
         "comentarios": [],
         "dosis": [],
-        "timeline": [],
+        "timeline": [
+          {
+            "id": "799a3a2b-695c-465d-8f90-78c08fbddc42",
+            "tipo": "cambio",
+            "fecha": 1796934395299,
+            "texto": "Ubicación post-op: Cuerpo de Guardia → 1A C2",
+            "autor": "LuisDamar Martínez Hevia"
+          },
+          {
+            "id": "c19a0ff3-31f2-4e21-85fb-0ef4ed5fbdea",
+            "tipo": "operacion",
+            "fecha": 1796934395299,
+            "texto": "Operado: Hernioplastia Inguinal — Dx Op: Hernia Inguinoescrotal derecha atascada",
+            "autor": "LuisDamar Martínez Hevia"
+          }
+        ],
         "checklists": {},
-        "fotosCount": 0
+        "fotosCount": 0,
+        "comentariosOperatorio": null,
+        "operadoFecha": 1796934395298
       },
       {
         "id": "1796933383951",
@@ -480,8 +497,11 @@
         "texto": "Anónimo - Cuerpo de Guardia (Sin cama): Hernia Inguinoescrotal derecha Atascada ",
         "sala": "Cuerpo de Guardia",
         "cama": null,
-        "completado": false,
-        "pacienteId": "1796913470483"
+        "completado": true,
+        "pacienteId": "1796913470483",
+        "cirugiaRealizada": "Hernioplastia Inguinal",
+        "diagnosticoOperatorio": "Hernia Inguinoescrotal derecha atascada",
+        "comentariosOperatorio": null
       },
       {
         "id": "1c1c5ca6-7d0b-4234-b94b-8688a427ffb9",
@@ -506,5 +526,5 @@
     "recados": [],
     "guardiaInicio": 1796606201549
   },
-  "actualizadoEn": 1796933564285
+  "actualizadoEn": 1796934396013
 }
