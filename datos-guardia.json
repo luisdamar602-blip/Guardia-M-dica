@@ -385,6 +385,32 @@
         "timeline": [],
         "checklists": {},
         "fotosCount": 0
+      },
+      {
+        "id": "1796933383951",
+        "nombre": "Anónimo",
+        "historiaClinica": null,
+        "edad": null,
+        "sexo": null,
+        "cama": null,
+        "diagnostico": "Colecistitis Aguda ",
+        "sala": "Cuerpo de Guardia",
+        "estado": "ingresado",
+        "reporte": "de cuidado",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": true,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [],
+        "comentarios": [],
+        "dosis": [],
+        "timeline": [],
+        "checklists": {},
+        "fotosCount": 0
       }
     ],
     "pendientes": [
@@ -452,10 +478,18 @@
         "cirugiaRealizada": "Lavado + drenaje",
         "diagnosticoOperatorio": "Peritonitis fibrinopurulenta primaria",
         "comentariosOperatorio": null
+      },
+      {
+        "id": "d1186ae7-73aa-463e-8228-9c6341b6c420",
+        "texto": "Anónimo - Cuerpo de Guardia (Sin cama): Colecistitis Aguda ",
+        "sala": "Cuerpo de Guardia",
+        "cama": null,
+        "completado": false,
+        "pacienteId": "1796933383951"
       }
     ],
     "recados": [],
     "guardiaInicio": 1796606201549
   },
-  "actualizadoEn": 1796933339534
+  "actualizadoEn": 1796933384656
 }
