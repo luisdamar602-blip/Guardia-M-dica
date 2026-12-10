@@ -312,14 +312,7 @@
         "diagnosticoOperatorio": null,
         "comentariosOperacion": null,
         "tareas": [],
-        "comentarios": [
-          {
-            "id": "61053259-9e35-4ee2-832b-0f2e5089360f",
-            "texto": "Yacel",
-            "fecha": 1796913468280,
-            "autor": "LuisDamar Martínez Hevia"
-          }
-        ],
+        "comentarios": [],
         "dosis": [],
         "timeline": [],
         "checklists": {},
@@ -379,5 +372,5 @@
     "recados": [],
     "guardiaInicio": 1796606201549
   },
-  "actualizadoEn": 1796913471185
+  "actualizadoEn": 1796913480494
 }
