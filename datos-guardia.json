@@ -74,8 +74,9 @@
           {
             "id": "1ff56179-cb5b-4cf3-9da8-a10423c7b0d0",
             "texto": "Valoración clínica",
-            "completado": false,
-            "autor": "LuisDamar Martínez Hevia"
+            "completado": true,
+            "autor": "LuisDamar Martínez Hevia",
+            "completadoFecha": 1796924869266
           }
         ],
         "comentarios": [],
@@ -93,6 +94,13 @@
             "tipo": "operacion",
             "fecha": 1796924844477,
             "texto": "Operado: Colecistectomía — Dx Op: Colecistitis Aguda Edematosa Litiasica",
+            "autor": "LuisDamar Martínez Hevia"
+          },
+          {
+            "id": "45ee5580-5fae-4251-9dfe-b174299e66c7",
+            "tipo": "tarea",
+            "fecha": 1796924869266,
+            "texto": "Tarea completada: Valoración clínica",
             "autor": "LuisDamar Martínez Hevia"
           }
         ],
@@ -413,5 +421,5 @@
     "recados": [],
     "guardiaInicio": 1796606201549
   },
-  "actualizadoEn": 1796924862833
+  "actualizadoEn": 1796924869968
 }
