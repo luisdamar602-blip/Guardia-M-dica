@@ -80,7 +80,7 @@
         "historiaClinica": null,
         "edad": null,
         "sexo": null,
-        "cama": "8",
+        "cama": "9",
         "diagnostico": "OIM x Bridas",
         "sala": "Polivalente",
         "estado": "ingreso_anterior",
@@ -103,7 +103,15 @@
         ],
         "comentarios": [],
         "dosis": [],
-        "timeline": [],
+        "timeline": [
+          {
+            "id": "e42b5221-ff00-4cdd-b640-e56770dd5df7",
+            "tipo": "cambio",
+            "fecha": 1796913078184,
+            "texto": "Localización: Polivalente C8 → Polivalente C9",
+            "autor": "LuisDamar Martínez Hevia"
+          }
+        ],
         "checklists": {},
         "fotosCount": 0
       },
@@ -270,5 +278,5 @@
     "recados": [],
     "guardiaInicio": 1796606201549
   },
-  "actualizadoEn": 1796909215166
+  "actualizadoEn": 1796913078895
 }
