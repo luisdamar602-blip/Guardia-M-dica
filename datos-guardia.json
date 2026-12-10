@@ -163,11 +163,11 @@
         "reporte": "grave",
         "tipo": "Emergencia",
         "egresado": false,
-        "operado": false,
+        "operado": true,
         "fallecido": false,
-        "pendienteOperar": true,
-        "cirugiaRealizada": null,
-        "diagnosticoOperatorio": null,
+        "pendienteOperar": false,
+        "cirugiaRealizada": "Lavado + drenaje",
+        "diagnosticoOperatorio": "Peritonitis fibrinopurulenta primaria",
         "comentariosOperacion": null,
         "tareas": [
           {
@@ -194,10 +194,19 @@
             "fecha": 1796925161847,
             "texto": "Movido de Polivalente a SOP",
             "autor": "LuisDamar Martínez Hevia"
+          },
+          {
+            "id": "8e11a15a-77f5-44aa-8bea-5fc20475ef32",
+            "tipo": "operacion",
+            "fecha": 1796931546760,
+            "texto": "Operado: Lavado + drenaje — Dx Op: Peritonitis fibrinopurulenta primaria",
+            "autor": "LuisDamar Martínez Hevia"
           }
         ],
         "checklists": {},
-        "fotosCount": 0
+        "fotosCount": 0,
+        "comentariosOperatorio": null,
+        "operadoFecha": 1796931546759
       },
       {
         "id": "1796909125214",
@@ -430,12 +439,15 @@
         "texto": "Thalia Ricardo Leyva - SOP (Sin cama): Hemoperitoneo ",
         "sala": "SOP",
         "cama": null,
-        "completado": false,
-        "pacienteId": "1796909038896"
+        "completado": true,
+        "pacienteId": "1796909038896",
+        "cirugiaRealizada": "Lavado + drenaje",
+        "diagnosticoOperatorio": "Peritonitis fibrinopurulenta primaria",
+        "comentariosOperatorio": null
       }
     ],
     "recados": [],
     "guardiaInicio": 1796606201549
   },
-  "actualizadoEn": 1796925162550
+  "actualizadoEn": 1796931547466
 }
