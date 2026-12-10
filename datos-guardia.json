@@ -173,13 +173,22 @@
           {
             "id": "00c1e7c5-40cf-4d98-85d0-d463a0d02a58",
             "texto": "US",
-            "completado": false,
-            "autor": "LuisDamar Martínez Hevia"
+            "completado": true,
+            "autor": "LuisDamar Martínez Hevia",
+            "completadoFecha": 1796925108205
           }
         ],
         "comentarios": [],
         "dosis": [],
-        "timeline": [],
+        "timeline": [
+          {
+            "id": "a4ff879f-1b17-460c-97b1-5dbeccffef85",
+            "tipo": "tarea",
+            "fecha": 1796925108206,
+            "texto": "Tarea completada: US",
+            "autor": "LuisDamar Martínez Hevia"
+          }
+        ],
         "checklists": {},
         "fotosCount": 0
       },
@@ -421,5 +430,5 @@
     "recados": [],
     "guardiaInicio": 1796606201549
   },
-  "actualizadoEn": 1796924869968
+  "actualizadoEn": 1796925108911
 }
