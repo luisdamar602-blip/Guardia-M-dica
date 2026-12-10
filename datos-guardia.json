@@ -132,15 +132,15 @@
         "edad": null,
         "sexo": null,
         "cama": "11",
-        "diagnostico": "Dolor abdominal ",
+        "diagnostico": "Peritonitis",
         "sala": "Polivalente",
-        "estado": "observacion",
+        "estado": "ingresado",
         "reporte": "de cuidado",
         "tipo": "Urgencia",
         "egresado": false,
         "operado": false,
         "fallecido": false,
-        "pendienteOperar": false,
+        "pendienteOperar": true,
         "cirugiaRealizada": null,
         "diagnosticoOperatorio": null,
         "comentariosOperacion": null,
@@ -380,10 +380,18 @@
         "cama": null,
         "completado": false,
         "pacienteId": "1796913470483"
+      },
+      {
+        "id": "1c1c5ca6-7d0b-4234-b94b-8688a427ffb9",
+        "texto": "Anónimo - Polivalente (Cama 11): Peritonitis",
+        "sala": "Polivalente",
+        "cama": "11",
+        "completado": false,
+        "pacienteId": "1796909038896"
       }
     ],
     "recados": [],
     "guardiaInicio": 1796606201549
   },
-  "actualizadoEn": 1796917614163
+  "actualizadoEn": 1796917656484
 }
