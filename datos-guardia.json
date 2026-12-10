@@ -112,7 +112,14 @@
         "cirugiaRealizada": null,
         "diagnosticoOperatorio": null,
         "comentariosOperacion": null,
-        "tareas": [],
+        "tareas": [
+          {
+            "id": "00c1e7c5-40cf-4d98-85d0-d463a0d02a58",
+            "texto": "US",
+            "completado": false,
+            "autor": "LuisDamar Martínez Hevia"
+          }
+        ],
         "comentarios": [],
         "dosis": [],
         "timeline": [],
@@ -141,5 +148,5 @@
     "recados": [],
     "guardiaInicio": 1796606201549
   },
-  "actualizadoEn": 1796909039599
+  "actualizadoEn": 1796909050853
 }
