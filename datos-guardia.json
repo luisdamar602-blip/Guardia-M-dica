@@ -60,7 +60,14 @@
         "cirugiaRealizada": null,
         "diagnosticoOperatorio": null,
         "comentariosOperacion": null,
-        "tareas": [],
+        "tareas": [
+          {
+            "id": "1ff56179-cb5b-4cf3-9da8-a10423c7b0d0",
+            "texto": "Valoración clínica",
+            "completado": false,
+            "autor": "LuisDamar Martínez Hevia"
+          }
+        ],
         "comentarios": [],
         "dosis": [],
         "timeline": [],
@@ -148,5 +155,5 @@
     "recados": [],
     "guardiaInicio": 1796606201549
   },
-  "actualizadoEn": 1796909050853
+  "actualizadoEn": 1796909063615
 }
