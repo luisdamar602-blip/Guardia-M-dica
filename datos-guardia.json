@@ -205,6 +205,32 @@
         "timeline": [],
         "checklists": {},
         "fotosCount": 0
+      },
+      {
+        "id": "1796909214463",
+        "nombre": "Anónimo",
+        "historiaClinica": null,
+        "edad": null,
+        "sexo": null,
+        "cama": "20",
+        "diagnostico": "Colangitis Aguda",
+        "sala": "1B",
+        "estado": "ingreso_anterior",
+        "reporte": "de cuidado",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": true,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [],
+        "comentarios": [],
+        "dosis": [],
+        "timeline": [],
+        "checklists": {},
+        "fotosCount": 0
       }
     ],
     "pendientes": [
@@ -231,10 +257,18 @@
         "cama": "23",
         "completado": false,
         "pacienteId": "1796909159788"
+      },
+      {
+        "id": "896b6d2f-aca0-40b2-80d8-58c071578e32",
+        "texto": "Anónimo - 1B (Cama 20): Colangitis Aguda",
+        "sala": "1B",
+        "cama": "20",
+        "completado": false,
+        "pacienteId": "1796909214463"
       }
     ],
     "recados": [],
     "guardiaInicio": 1796606201549
   },
-  "actualizadoEn": 1796909174632
+  "actualizadoEn": 1796909215166
 }
