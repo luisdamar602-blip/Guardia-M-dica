@@ -424,9 +424,9 @@
         "historiaClinica": null,
         "edad": null,
         "sexo": null,
-        "cama": null,
+        "cama": "6",
         "diagnostico": "Colecistitis Aguda ",
-        "sala": "Cuerpo de Guardia",
+        "sala": "1B",
         "estado": "ingresado",
         "reporte": "de cuidado",
         "tipo": "Urgencia",
@@ -440,7 +440,15 @@
         "tareas": [],
         "comentarios": [],
         "dosis": [],
-        "timeline": [],
+        "timeline": [
+          {
+            "id": "d79b8ff6-8e18-4cda-9779-1d1a414b7cf9",
+            "tipo": "cambio",
+            "fecha": 1796934449931,
+            "texto": "Localización: Cuerpo de Guardia → 1B C6",
+            "autor": "LuisDamar Martínez Hevia"
+          }
+        ],
         "checklists": {},
         "fotosCount": 0
       }
@@ -516,9 +524,9 @@
       },
       {
         "id": "d1186ae7-73aa-463e-8228-9c6341b6c420",
-        "texto": "Daniela - Cuerpo de Guardia (Sin cama): Colecistitis Aguda ",
-        "sala": "Cuerpo de Guardia",
-        "cama": null,
+        "texto": "Daniela - 1B (Cama 6): Colecistitis Aguda ",
+        "sala": "1B",
+        "cama": "6",
         "completado": false,
         "pacienteId": "1796933383951"
       }
@@ -526,5 +534,5 @@
     "recados": [],
     "guardiaInicio": 1796606201549
   },
-  "actualizadoEn": 1796934430391
+  "actualizadoEn": 1796934450633
 }
