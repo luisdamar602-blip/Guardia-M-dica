@@ -351,13 +351,13 @@
       },
       {
         "id": "1796913449969",
-        "nombre": "Luis Damar",
+        "nombre": "Luis Damar Ayala Arias",
         "historiaClinica": null,
-        "edad": null,
-        "sexo": null,
-        "cama": null,
+        "edad": 54,
+        "sexo": "M",
+        "cama": "3",
         "diagnostico": "Colecistitis aguda",
-        "sala": "Cuerpo de Guardia",
+        "sala": "1A",
         "estado": "ingresado",
         "reporte": "de cuidado",
         "tipo": "Urgencia",
@@ -371,7 +371,15 @@
         "tareas": [],
         "comentarios": [],
         "dosis": [],
-        "timeline": [],
+        "timeline": [
+          {
+            "id": "30939d52-a935-4d3d-91fa-0780e84af856",
+            "tipo": "cambio",
+            "fecha": 1796934549188,
+            "texto": "Movido de Cuerpo de Guardia a 1A",
+            "autor": "LuisDamar Martínez Hevia"
+          }
+        ],
         "checklists": {},
         "fotosCount": 0
       },
@@ -494,9 +502,9 @@
       },
       {
         "id": "29a175ec-9a5e-482a-8aea-d43ff223146a",
-        "texto": "Luis Damar - Cuerpo de Guardia (Sin cama): Colecistitis aguda",
-        "sala": "Cuerpo de Guardia",
-        "cama": null,
+        "texto": "Luis Damar Ayala Arias - 1A (Cama 3): Colecistitis aguda",
+        "sala": "1A",
+        "cama": "3",
         "completado": false,
         "pacienteId": "1796913449969"
       },
@@ -534,5 +542,5 @@
     "recados": [],
     "guardiaInicio": 1796606201549
   },
-  "actualizadoEn": 1796934508934
+  "actualizadoEn": 1796934549892
 }
