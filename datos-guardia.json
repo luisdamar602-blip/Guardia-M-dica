@@ -323,14 +323,22 @@
         "egresado": false,
         "operado": false,
         "fallecido": false,
-        "pendienteOperar": false,
+        "pendienteOperar": true,
         "cirugiaRealizada": null,
         "diagnosticoOperatorio": null,
         "comentariosOperacion": null,
         "tareas": [],
         "comentarios": [],
         "dosis": [],
-        "timeline": [],
+        "timeline": [
+          {
+            "id": "472f85d6-5929-487e-a5aa-ff8c0d7600c7",
+            "tipo": "cambio",
+            "fecha": 1796933526895,
+            "texto": "Marcado para operar",
+            "autor": "LuisDamar Martínez Hevia"
+          }
+        ],
         "checklists": {},
         "fotosCount": 0
       },
@@ -486,10 +494,18 @@
         "cama": null,
         "completado": false,
         "pacienteId": "1796933383951"
+      },
+      {
+        "id": "aac4638e-86e8-44af-9545-41b073cf9f2a",
+        "texto": "Anónimo - Cuerpo de Guardia (Sin cama): Dolor abdominal ",
+        "sala": "Cuerpo de Guardia",
+        "cama": null,
+        "completado": false,
+        "pacienteId": "1796913105021"
       }
     ],
     "recados": [],
     "guardiaInicio": 1796606201549
   },
-  "actualizadoEn": 1796933413799
+  "actualizadoEn": 1796933527598
 }
