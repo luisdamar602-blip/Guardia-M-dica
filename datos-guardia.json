@@ -291,6 +291,39 @@
         "timeline": [],
         "checklists": {},
         "fotosCount": 0
+      },
+      {
+        "id": "1796913470483",
+        "nombre": "Anónimo",
+        "historiaClinica": null,
+        "edad": null,
+        "sexo": null,
+        "cama": null,
+        "diagnostico": "Hernia Inguinoescrotal derecha Atascada ",
+        "sala": "Cuerpo de Guardia",
+        "estado": "ingresado",
+        "reporte": "de cuidado",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": true,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [],
+        "comentarios": [
+          {
+            "id": "61053259-9e35-4ee2-832b-0f2e5089360f",
+            "texto": "Yacel",
+            "fecha": 1796913468280,
+            "autor": "LuisDamar Martínez Hevia"
+          }
+        ],
+        "dosis": [],
+        "timeline": [],
+        "checklists": {},
+        "fotosCount": 0
       }
     ],
     "pendientes": [
@@ -333,10 +366,18 @@
         "cama": null,
         "completado": false,
         "pacienteId": "1796913449969"
+      },
+      {
+        "id": "ab63bc9b-7376-42dc-85ba-eadfa9aa126a",
+        "texto": "Anónimo - Cuerpo de Guardia (Sin cama): Hernia Inguinoescrotal derecha Atascada ",
+        "sala": "Cuerpo de Guardia",
+        "cama": null,
+        "completado": false,
+        "pacienteId": "1796913470483"
       }
     ],
     "recados": [],
     "guardiaInicio": 1796606201549
   },
-  "actualizadoEn": 1796913450680
+  "actualizadoEn": 1796913471185
 }
