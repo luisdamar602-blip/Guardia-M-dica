@@ -17,10 +17,10 @@
     "pacientes": [
       {
         "id": "1796908955926",
-        "nombre": "Anónimo",
+        "nombre": "Daniel Castillo Arias",
         "historiaClinica": null,
-        "edad": null,
-        "sexo": null,
+        "edad": 24,
+        "sexo": "M",
         "cama": "1",
         "diagnostico": "Apendicitis aguda",
         "sala": "1A",
@@ -322,7 +322,7 @@
     "pendientes": [
       {
         "id": "961658bc-7972-4650-b66f-cd557b765e25",
-        "texto": "Anónimo - 1A (Cama 1): Apendicitis aguda",
+        "texto": "Daniel Castillo Arias - 1A (Cama 1): Apendicitis aguda",
         "sala": "1A",
         "cama": "1",
         "completado": false,
@@ -372,5 +372,5 @@
     "recados": [],
     "guardiaInicio": 1796606201549
   },
-  "actualizadoEn": 1796913480494
+  "actualizadoEn": 1796914801198
 }
