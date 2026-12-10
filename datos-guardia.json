@@ -132,8 +132,9 @@
           {
             "id": "4da08201-948c-4adc-9af5-e24be3cd64c7",
             "texto": "Evolutivos 9am",
-            "completado": false,
-            "autor": "LuisDamar Martínez Hevia"
+            "completado": true,
+            "autor": "LuisDamar Martínez Hevia",
+            "completadoFecha": 1796936337976
           }
         ],
         "comentarios": [],
@@ -144,6 +145,13 @@
             "tipo": "cambio",
             "fecha": 1796913078184,
             "texto": "Localización: Polivalente C8 → Polivalente C9",
+            "autor": "LuisDamar Martínez Hevia"
+          },
+          {
+            "id": "cc629695-f578-4cd2-839e-be45f2bb9d72",
+            "tipo": "tarea",
+            "fecha": 1796936337976,
+            "texto": "Tarea completada: Evolutivos 9am",
             "autor": "LuisDamar Martínez Hevia"
           }
         ],
@@ -594,5 +602,5 @@
     "recados": [],
     "guardiaInicio": 1796606201549
   },
-  "actualizadoEn": 1796934582323
+  "actualizadoEn": 1796936338678
 }
