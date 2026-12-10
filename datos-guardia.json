@@ -265,6 +265,32 @@
         "timeline": [],
         "checklists": {},
         "fotosCount": 0
+      },
+      {
+        "id": "1796913449969",
+        "nombre": "Anónimo",
+        "historiaClinica": null,
+        "edad": null,
+        "sexo": null,
+        "cama": null,
+        "diagnostico": "Colecistitis aguda",
+        "sala": "Cuerpo de Guardia",
+        "estado": "ingresado",
+        "reporte": "de cuidado",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": true,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [],
+        "comentarios": [],
+        "dosis": [],
+        "timeline": [],
+        "checklists": {},
+        "fotosCount": 0
       }
     ],
     "pendientes": [
@@ -299,10 +325,18 @@
         "cama": "20",
         "completado": false,
         "pacienteId": "1796909214463"
+      },
+      {
+        "id": "29a175ec-9a5e-482a-8aea-d43ff223146a",
+        "texto": "Anónimo - Cuerpo de Guardia (Sin cama): Colecistitis aguda",
+        "sala": "Cuerpo de Guardia",
+        "cama": null,
+        "completado": false,
+        "pacienteId": "1796913449969"
       }
     ],
     "recados": [],
     "guardiaInicio": 1796606201549
   },
-  "actualizadoEn": 1796913105725
+  "actualizadoEn": 1796913450680
 }
