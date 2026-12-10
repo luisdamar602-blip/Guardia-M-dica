@@ -446,7 +446,7 @@
       },
       {
         "id": "896b6d2f-aca0-40b2-80d8-58c071578e32",
-        "texto": "Anónimo - 1B (Cama 20): Colangitis Aguda",
+        "texto": "Anónimo - 1B (Cama 20): Litiasis Coledociana",
         "sala": "1B",
         "cama": "20",
         "completado": false,
@@ -491,5 +491,5 @@
     "recados": [],
     "guardiaInicio": 1796606201549
   },
-  "actualizadoEn": 1796933384656
+  "actualizadoEn": 1796933413799
 }
