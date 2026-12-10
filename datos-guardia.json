@@ -57,18 +57,18 @@
         "historiaClinica": null,
         "edad": null,
         "sexo": null,
-        "cama": "2",
+        "cama": null,
         "diagnostico": "Colecistitis aguda",
-        "sala": "Polivalente",
+        "sala": "SOP",
         "estado": "ingreso_anterior",
         "reporte": "de cuidado",
         "tipo": "Urgencia",
         "egresado": false,
-        "operado": false,
+        "operado": true,
         "fallecido": false,
-        "pendienteOperar": true,
-        "cirugiaRealizada": null,
-        "diagnosticoOperatorio": null,
+        "pendienteOperar": false,
+        "cirugiaRealizada": "Colecistectomía",
+        "diagnosticoOperatorio": "Colecistitis Aguda Edematosa Litiasica",
         "comentariosOperacion": null,
         "tareas": [
           {
@@ -80,9 +80,26 @@
         ],
         "comentarios": [],
         "dosis": [],
-        "timeline": [],
+        "timeline": [
+          {
+            "id": "e6317fed-fceb-43ea-83e2-740e47354403",
+            "tipo": "cambio",
+            "fecha": 1796924844477,
+            "texto": "Ubicación post-op: Polivalente C2 → SOP",
+            "autor": "LuisDamar Martínez Hevia"
+          },
+          {
+            "id": "4914b271-c2db-4551-83f1-b0c9c50a9907",
+            "tipo": "operacion",
+            "fecha": 1796924844477,
+            "texto": "Operado: Colecistectomía — Dx Op: Colecistitis Aguda Edematosa Litiasica",
+            "autor": "LuisDamar Martínez Hevia"
+          }
+        ],
         "checklists": {},
-        "fotosCount": 0
+        "fotosCount": 0,
+        "comentariosOperatorio": null,
+        "operadoFecha": 1796924844476
       },
       {
         "id": "1796909020280",
@@ -346,8 +363,11 @@
         "texto": "Anónimo - Polivalente (Cama 2): Colecistitis aguda",
         "sala": "Polivalente",
         "cama": "2",
-        "completado": false,
-        "pacienteId": "1796908986322"
+        "completado": true,
+        "pacienteId": "1796908986322",
+        "cirugiaRealizada": "Colecistectomía",
+        "diagnosticoOperatorio": "Colecistitis Aguda Edematosa Litiasica",
+        "comentariosOperatorio": null
       },
       {
         "id": "4dfec529-cf34-4894-ae46-1ce600c44016",
@@ -393,5 +413,5 @@
     "recados": [],
     "guardiaInicio": 1796606201549
   },
-  "actualizadoEn": 1796917656484
+  "actualizadoEn": 1796924845189
 }
