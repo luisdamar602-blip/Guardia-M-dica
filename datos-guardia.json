@@ -351,7 +351,7 @@
       },
       {
         "id": "1796913449969",
-        "nombre": "Anónimo",
+        "nombre": "Luis Damar",
         "historiaClinica": null,
         "edad": null,
         "sexo": null,
@@ -469,7 +469,7 @@
       },
       {
         "id": "29a175ec-9a5e-482a-8aea-d43ff223146a",
-        "texto": "Anónimo - Cuerpo de Guardia (Sin cama): Colecistitis aguda",
+        "texto": "Luis Damar - Cuerpo de Guardia (Sin cama): Colecistitis aguda",
         "sala": "Cuerpo de Guardia",
         "cama": null,
         "completado": false,
@@ -506,5 +506,5 @@
     "recados": [],
     "guardiaInicio": 1796606201549
   },
-  "actualizadoEn": 1796933533919
+  "actualizadoEn": 1796933555030
 }
