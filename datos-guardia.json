@@ -239,8 +239,9 @@
           {
             "id": "f6b831b7-4509-4856-a362-0c429eab8997",
             "texto": "Pendiente UCI-A",
-            "completado": false,
-            "autor": "LuisDamar Martínez Hevia"
+            "completado": true,
+            "autor": "LuisDamar Martínez Hevia",
+            "completadoFecha": 1796936352244
           }
         ],
         "comentarios": [],
@@ -251,6 +252,13 @@
             "tipo": "cambio",
             "fecha": 1796933338828,
             "texto": "Marcado como fallecido",
+            "autor": "LuisDamar Martínez Hevia"
+          },
+          {
+            "id": "4cda6286-b5bc-4d0d-9442-1845d0323407",
+            "tipo": "tarea",
+            "fecha": 1796936352245,
+            "texto": "Tarea completada: Pendiente UCI-A",
             "autor": "LuisDamar Martínez Hevia"
           }
         ],
@@ -602,5 +610,5 @@
     "recados": [],
     "guardiaInicio": 1796606201549
   },
-  "actualizadoEn": 1796936338678
+  "actualizadoEn": 1796936352950
 }
