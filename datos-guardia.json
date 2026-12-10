@@ -222,7 +222,7 @@
         "tipo": "Urgencia",
         "egresado": false,
         "operado": false,
-        "fallecido": false,
+        "fallecido": true,
         "pendienteOperar": false,
         "cirugiaRealizada": null,
         "diagnosticoOperatorio": null,
@@ -237,7 +237,15 @@
         ],
         "comentarios": [],
         "dosis": [],
-        "timeline": [],
+        "timeline": [
+          {
+            "id": "8298a99c-5e17-4fc0-be44-98aa6354d9fe",
+            "tipo": "cambio",
+            "fecha": 1796933338828,
+            "texto": "Marcado como fallecido",
+            "autor": "LuisDamar Martínez Hevia"
+          }
+        ],
         "checklists": {},
         "fotosCount": 0
       },
@@ -449,5 +457,5 @@
     "recados": [],
     "guardiaInicio": 1796606201549
   },
-  "actualizadoEn": 1796931547466
+  "actualizadoEn": 1796933339534
 }
