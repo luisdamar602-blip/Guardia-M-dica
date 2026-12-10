@@ -377,10 +377,10 @@
       },
       {
         "id": "1796913470483",
-        "nombre": "Anónimo",
+        "nombre": "Elvis Aguilar Tamayo",
         "historiaClinica": null,
-        "edad": null,
-        "sexo": null,
+        "edad": 68,
+        "sexo": "M",
         "cama": "2",
         "diagnostico": "Hernia Inguinoescrotal derecha Atascada ",
         "sala": "1A",
@@ -526,5 +526,5 @@
     "recados": [],
     "guardiaInicio": 1796606201549
   },
-  "actualizadoEn": 1796934396013
+  "actualizadoEn": 1796934430391
 }
