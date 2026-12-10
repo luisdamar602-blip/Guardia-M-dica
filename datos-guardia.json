@@ -28,18 +28,28 @@
         "reporte": "de cuidado",
         "tipo": "Urgencia",
         "egresado": false,
-        "operado": false,
+        "operado": true,
         "fallecido": false,
-        "pendienteOperar": true,
-        "cirugiaRealizada": null,
-        "diagnosticoOperatorio": null,
+        "pendienteOperar": false,
+        "cirugiaRealizada": "Apendicectomía · Drenaje de absceso",
+        "diagnosticoOperatorio": "Apendicitis Aguda Gangrenada",
         "comentariosOperacion": null,
         "tareas": [],
         "comentarios": [],
         "dosis": [],
-        "timeline": [],
+        "timeline": [
+          {
+            "id": "ec8dfa5d-fb09-4668-8b7b-0ef390d3c338",
+            "tipo": "operacion",
+            "fecha": 1796917613453,
+            "texto": "Operado: Apendicectomía · Drenaje de absceso — Dx Op: Apendicitis Aguda Gangrenada",
+            "autor": "LuisDamar Martínez Hevia"
+          }
+        ],
         "checklists": {},
-        "fotosCount": 0
+        "fotosCount": 0,
+        "comentariosOperatorio": null,
+        "operadoFecha": 1796917613452
       },
       {
         "id": "1796908986322",
@@ -325,8 +335,11 @@
         "texto": "Daniel Castillo Arias - 1A (Cama 1): Apendicitis aguda",
         "sala": "1A",
         "cama": "1",
-        "completado": false,
-        "pacienteId": "1796908955926"
+        "completado": true,
+        "pacienteId": "1796908955926",
+        "cirugiaRealizada": "Apendicectomía · Drenaje de absceso",
+        "diagnosticoOperatorio": "Apendicitis Aguda Gangrenada",
+        "comentariosOperatorio": null
       },
       {
         "id": "42720622-985a-4966-bdb4-8fdeb38bccd1",
@@ -372,5 +385,5 @@
     "recados": [],
     "guardiaInicio": 1796606201549
   },
-  "actualizadoEn": 1796914801198
+  "actualizadoEn": 1796917614163
 }
