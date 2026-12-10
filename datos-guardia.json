@@ -53,10 +53,10 @@
       },
       {
         "id": "1796908986322",
-        "nombre": "Anónimo",
+        "nombre": "Belkis García Cedeño",
         "historiaClinica": null,
-        "edad": null,
-        "sexo": null,
+        "edad": 60,
+        "sexo": "F",
         "cama": null,
         "diagnostico": "Colecistitis aguda",
         "sala": "SOP",
@@ -413,5 +413,5 @@
     "recados": [],
     "guardiaInicio": 1796606201549
   },
-  "actualizadoEn": 1796924845189
+  "actualizadoEn": 1796924862833
 }
