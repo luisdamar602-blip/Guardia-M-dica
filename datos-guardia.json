@@ -193,7 +193,14 @@
         "diagnosticoOperatorio": null,
         "comentariosOperacion": null,
         "tareas": [],
-        "comentarios": [],
+        "comentarios": [
+          {
+            "id": "fe7d707d-79ab-4424-892d-502e0c4661b2",
+            "texto": "VIH",
+            "fecha": 1796909173929,
+            "autor": "LuisDamar Martínez Hevia"
+          }
+        ],
         "dosis": [],
         "timeline": [],
         "checklists": {},
@@ -229,5 +236,5 @@
     "recados": [],
     "guardiaInicio": 1796606201549
   },
-  "actualizadoEn": 1796909160492
+  "actualizadoEn": 1796909174632
 }
