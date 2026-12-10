@@ -139,6 +139,39 @@
         "timeline": [],
         "checklists": {},
         "fotosCount": 0
+      },
+      {
+        "id": "1796909125214",
+        "nombre": "Anónimo",
+        "historiaClinica": null,
+        "edad": null,
+        "sexo": null,
+        "cama": "2",
+        "diagnostico": "Politraumatizado",
+        "sala": "UCI-E",
+        "estado": "ingreso_anterior",
+        "reporte": "de cuidado",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": false,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [
+          {
+            "id": "f6b831b7-4509-4856-a362-0c429eab8997",
+            "texto": "Pendiente UCI-A",
+            "completado": false,
+            "autor": "LuisDamar Martínez Hevia"
+          }
+        ],
+        "comentarios": [],
+        "dosis": [],
+        "timeline": [],
+        "checklists": {},
+        "fotosCount": 0
       }
     ],
     "pendientes": [
@@ -162,5 +195,5 @@
     "recados": [],
     "guardiaInicio": 1796606201549
   },
-  "actualizadoEn": 1796909077218
+  "actualizadoEn": 1796909125916
 }
