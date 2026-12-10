@@ -152,16 +152,16 @@
       },
       {
         "id": "1796909038896",
-        "nombre": "Anónimo",
+        "nombre": "Thalia Ricardo Leyva",
         "historiaClinica": null,
-        "edad": null,
-        "sexo": null,
-        "cama": "11",
-        "diagnostico": "Peritonitis",
-        "sala": "Polivalente",
+        "edad": 26,
+        "sexo": "F",
+        "cama": null,
+        "diagnostico": "Hemoperitoneo ",
+        "sala": "SOP",
         "estado": "ingresado",
-        "reporte": "de cuidado",
-        "tipo": "Urgencia",
+        "reporte": "grave",
+        "tipo": "Emergencia",
         "egresado": false,
         "operado": false,
         "fallecido": false,
@@ -186,6 +186,13 @@
             "tipo": "tarea",
             "fecha": 1796925108206,
             "texto": "Tarea completada: US",
+            "autor": "LuisDamar Martínez Hevia"
+          },
+          {
+            "id": "41682837-3634-4206-97ec-dcfe88aae26d",
+            "tipo": "cambio",
+            "fecha": 1796925161847,
+            "texto": "Movido de Polivalente a SOP",
             "autor": "LuisDamar Martínez Hevia"
           }
         ],
@@ -420,9 +427,9 @@
       },
       {
         "id": "1c1c5ca6-7d0b-4234-b94b-8688a427ffb9",
-        "texto": "Anónimo - Polivalente (Cama 11): Peritonitis",
-        "sala": "Polivalente",
-        "cama": "11",
+        "texto": "Thalia Ricardo Leyva - SOP (Sin cama): Hemoperitoneo ",
+        "sala": "SOP",
+        "cama": null,
         "completado": false,
         "pacienteId": "1796909038896"
       }
@@ -430,5 +437,5 @@
     "recados": [],
     "guardiaInicio": 1796606201549
   },
-  "actualizadoEn": 1796925108911
+  "actualizadoEn": 1796925162550
 }
