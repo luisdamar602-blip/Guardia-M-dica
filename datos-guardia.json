@@ -57,9 +57,9 @@
         "historiaClinica": null,
         "edad": 60,
         "sexo": "F",
-        "cama": null,
+        "cama": "6",
         "diagnostico": "Colecistitis aguda",
-        "sala": "SOP",
+        "sala": "1B",
         "estado": "ingreso_anterior",
         "reporte": "de cuidado",
         "tipo": "Urgencia",
@@ -101,6 +101,13 @@
             "tipo": "tarea",
             "fecha": 1796924869266,
             "texto": "Tarea completada: Valoración clínica",
+            "autor": "LuisDamar Martínez Hevia"
+          },
+          {
+            "id": "5c10352a-3c3f-48b8-b6b1-332f2da5ddb5",
+            "tipo": "cambio",
+            "fecha": 1796962433361,
+            "texto": "Localización: SOP → 1B C6",
             "autor": "LuisDamar Martínez Hevia"
           }
         ],
@@ -870,5 +877,5 @@
     "recados": [],
     "guardiaInicio": 1796606201549
   },
-  "actualizadoEn": 1796962361537
+  "actualizadoEn": 1796962434067
 }
