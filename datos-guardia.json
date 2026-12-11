@@ -852,9 +852,9 @@
         "historiaClinica": null,
         "edad": null,
         "sexo": "M",
-        "cama": null,
+        "cama": "9",
         "diagnostico": "Postoperatorio Complicado por ISQ",
-        "sala": "Cuerpo de Guardia",
+        "sala": "1B",
         "estado": "ingresado",
         "reporte": "de cuidado",
         "tipo": "Urgencia",
@@ -868,7 +868,15 @@
         "tareas": [],
         "comentarios": [],
         "dosis": [],
-        "timeline": [],
+        "timeline": [
+          {
+            "id": "236bcb9c-086f-45dd-984c-3bcecd6d0519",
+            "tipo": "cambio",
+            "fecha": 1796978623738,
+            "texto": "Movido de Cuerpo de Guardia a 1B",
+            "autor": "LuisDamar Martínez Hevia"
+          }
+        ],
         "checklists": {},
         "fotosCount": 0
       },
@@ -1079,5 +1087,5 @@
     "recados": [],
     "guardiaInicio": 1796606201549
   },
-  "actualizadoEn": 1796978481353
+  "actualizadoEn": 1796978624441
 }
