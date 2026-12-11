@@ -825,7 +825,14 @@
         "diagnosticoOperatorio": null,
         "comentariosOperacion": null,
         "tareas": [],
-        "comentarios": [],
+        "comentarios": [
+          {
+            "id": "55e52f69-c75d-4eff-9b58-841ea293f9e6",
+            "texto": "Operada de tumor de cabeza de páncreas\nTriple derivación \nAhora hematemesis \nHto 0.14",
+            "fecha": 1796979424732,
+            "autor": "LuisDamar Martínez Hevia"
+          }
+        ],
         "dosis": [],
         "timeline": [
           {
@@ -1087,5 +1094,5 @@
     "recados": [],
     "guardiaInicio": 1796606201549
   },
-  "actualizadoEn": 1796979225492
+  "actualizadoEn": 1796979425437
 }
