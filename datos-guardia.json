@@ -629,6 +629,32 @@
         "timeline": [],
         "checklists": {},
         "fotosCount": 0
+      },
+      {
+        "id": "1796957131233",
+        "nombre": "Luis Hernandez Dominguez",
+        "historiaClinica": null,
+        "edad": 72,
+        "sexo": "M",
+        "cama": null,
+        "diagnostico": "Hernia Inguinoescrotal Izquierda Atascada ",
+        "sala": "Polivalente",
+        "estado": "ingresado",
+        "reporte": "de cuidado",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": true,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [],
+        "comentarios": [],
+        "dosis": [],
+        "timeline": [],
+        "checklists": {},
+        "fotosCount": 0
       }
     ],
     "pendientes": [
@@ -718,10 +744,18 @@
         "cama": null,
         "completado": false,
         "pacienteId": "1796957083832"
+      },
+      {
+        "id": "e3559b13-3f4a-47f6-9c79-7708d6839447",
+        "texto": "Luis Hernandez Dominguez - Polivalente (Sin cama): Hernia Inguinoescrotal Izquierda Atascada ",
+        "sala": "Polivalente",
+        "cama": null,
+        "completado": false,
+        "pacienteId": "1796957131233"
       }
     ],
     "recados": [],
     "guardiaInicio": 1796606201549
   },
-  "actualizadoEn": 1796957084537
+  "actualizadoEn": 1796957131936
 }
