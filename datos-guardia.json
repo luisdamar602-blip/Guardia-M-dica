@@ -304,25 +304,49 @@
         "historiaClinica": null,
         "edad": null,
         "sexo": null,
-        "cama": "20",
+        "cama": null,
         "diagnostico": "Colangitis Aguda",
-        "sala": "1B",
+        "sala": "SOP",
         "estado": "ingreso_anterior",
-        "reporte": "de cuidado",
+        "reporte": "grave",
         "tipo": "Urgencia",
         "egresado": false,
-        "operado": false,
+        "operado": true,
         "fallecido": false,
-        "pendienteOperar": true,
-        "cirugiaRealizada": null,
-        "diagnosticoOperatorio": null,
+        "pendienteOperar": false,
+        "cirugiaRealizada": "Coledocoduodenostomía + colangiografía + drenaje",
+        "diagnosticoOperatorio": "Litiasis Coledociana",
         "comentariosOperacion": null,
         "tareas": [],
         "comentarios": [],
         "dosis": [],
-        "timeline": [],
+        "timeline": [
+          {
+            "id": "1f1674d9-d7c8-4881-a929-428d26469fba",
+            "tipo": "cambio",
+            "fecha": 1796956498332,
+            "texto": "Reporte cambiado: de cuidado → grave",
+            "autor": "LuisDamar Martínez Hevia"
+          },
+          {
+            "id": "ea451b63-c619-4473-b139-33edfd3f0546",
+            "tipo": "cambio",
+            "fecha": 1796956498332,
+            "texto": "Ubicación post-op: 1B C20 → SOP",
+            "autor": "LuisDamar Martínez Hevia"
+          },
+          {
+            "id": "bfcfa539-1562-4dbb-942e-76baf86f50c7",
+            "tipo": "operacion",
+            "fecha": 1796956498332,
+            "texto": "Operado: Coledocoduodenostomía + colangiografía + drenaje — Dx Op: Litiasis Coledociana",
+            "autor": "LuisDamar Martínez Hevia"
+          }
+        ],
         "checklists": {},
-        "fotosCount": 0
+        "fotosCount": 0,
+        "comentariosOperatorio": null,
+        "operadoFecha": 1796956498331
       },
       {
         "id": "1796913105021",
@@ -565,8 +589,11 @@
         "texto": "Anónimo - 1B (Cama 20): Litiasis Coledociana",
         "sala": "1B",
         "cama": "20",
-        "completado": false,
-        "pacienteId": "1796909214463"
+        "completado": true,
+        "pacienteId": "1796909214463",
+        "cirugiaRealizada": "Coledocoduodenostomía + colangiografía + drenaje",
+        "diagnosticoOperatorio": "Litiasis Coledociana",
+        "comentariosOperatorio": null
       },
       {
         "id": "29a175ec-9a5e-482a-8aea-d43ff223146a",
@@ -610,5 +637,5 @@
     "recados": [],
     "guardiaInicio": 1796606201549
   },
-  "actualizadoEn": 1796936352950
+  "actualizadoEn": 1796956499043
 }
