@@ -577,6 +577,32 @@
         "timeline": [],
         "checklists": {},
         "fotosCount": 0
+      },
+      {
+        "id": "1796957046135",
+        "nombre": "Eriberto Riquenes Valdés",
+        "historiaClinica": null,
+        "edad": 58,
+        "sexo": "M",
+        "cama": null,
+        "diagnostico": "OIM x Bridas",
+        "sala": "Polivalente",
+        "estado": "ingresado",
+        "reporte": "de cuidado",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": false,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [],
+        "comentarios": [],
+        "dosis": [],
+        "timeline": [],
+        "checklists": {},
+        "fotosCount": 0
       }
     ],
     "pendientes": [
@@ -663,5 +689,5 @@
     "recados": [],
     "guardiaInicio": 1796606201549
   },
-  "actualizadoEn": 1796957006962
+  "actualizadoEn": 1796957046840
 }
