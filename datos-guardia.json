@@ -717,10 +717,10 @@
       },
       {
         "id": "1796957342752",
-        "nombre": "Anónimo",
+        "nombre": "Margarita Garcia Rosales",
         "historiaClinica": null,
-        "edad": null,
-        "sexo": "M",
+        "edad": 69,
+        "sexo": "F",
         "cama": "13",
         "diagnostico": "HDA",
         "sala": "Polivalente",
@@ -858,5 +858,5 @@
     "recados": [],
     "guardiaInicio": 1796606201549
   },
-  "actualizadoEn": 1796957343455
+  "actualizadoEn": 1796957404935
 }
