@@ -601,14 +601,14 @@
       },
       {
         "id": "1796934581619",
-        "nombre": "Anónimo",
+        "nombre": "Idael Martínez Sonan",
         "historiaClinica": null,
-        "edad": null,
+        "edad": 58,
         "sexo": null,
         "cama": "12",
-        "diagnostico": "Policontuso ",
+        "diagnostico": "Trauma Toracoabdominal Cerrado",
         "sala": "Polivalente",
-        "estado": "observacion",
+        "estado": "ingresado",
         "reporte": "de cuidado",
         "tipo": "Urgencia",
         "egresado": false,
@@ -1087,5 +1087,5 @@
     "recados": [],
     "guardiaInicio": 1796606201549
   },
-  "actualizadoEn": 1796978624441
+  "actualizadoEn": 1796979206387
 }
