@@ -900,11 +900,11 @@
         "nombre": "Anónimo",
         "historiaClinica": null,
         "edad": null,
-        "sexo": null,
+        "sexo": "M",
         "cama": "11",
-        "diagnostico": "Dolor abdominal ",
+        "diagnostico": "Plastrón apendicular ",
         "sala": "Polivalente",
-        "estado": "observacion",
+        "estado": "ingresado",
         "reporte": "de cuidado",
         "tipo": "Urgencia",
         "egresado": false,
@@ -1170,5 +1170,5 @@
     "recados": [],
     "guardiaInicio": 1796606201549
   },
-  "actualizadoEn": 1796994075236
+  "actualizadoEn": 1796994092619
 }
