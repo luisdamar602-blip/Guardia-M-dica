@@ -288,10 +288,10 @@
       },
       {
         "id": "1796909159788",
-        "nombre": "Anónimo",
+        "nombre": "Ana Virgen Aguilar Millan",
         "historiaClinica": null,
-        "edad": null,
-        "sexo": null,
+        "edad": 31,
+        "sexo": "F",
         "cama": "23",
         "diagnostico": "Absceso Gluteo",
         "sala": "1B",
@@ -825,7 +825,7 @@
       },
       {
         "id": "4dfec529-cf34-4894-ae46-1ce600c44016",
-        "texto": "Anónimo - 1B (Cama 23): Absceso Gluteo",
+        "texto": "Ana Virgen Aguilar Millan - 1B (Cama 23): Absceso Gluteo",
         "sala": "1B",
         "cama": "23",
         "completado": false,
@@ -922,5 +922,5 @@
     "recados": [],
     "guardiaInicio": 1796606201549
   },
-  "actualizadoEn": 1796969231826
+  "actualizadoEn": 1796969301401
 }
