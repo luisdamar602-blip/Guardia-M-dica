@@ -603,6 +603,32 @@
         "timeline": [],
         "checklists": {},
         "fotosCount": 0
+      },
+      {
+        "id": "1796957083832",
+        "nombre": "Damaris Cordero Jimenez",
+        "historiaClinica": null,
+        "edad": 61,
+        "sexo": "F",
+        "cama": null,
+        "diagnostico": "Colecistitis Aguda ",
+        "sala": "Polivalente",
+        "estado": "ingresado",
+        "reporte": "de cuidado",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": true,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [],
+        "comentarios": [],
+        "dosis": [],
+        "timeline": [],
+        "checklists": {},
+        "fotosCount": 0
       }
     ],
     "pendientes": [
@@ -684,10 +710,18 @@
         "cama": "6",
         "completado": false,
         "pacienteId": "1796933383951"
+      },
+      {
+        "id": "441d742e-c728-4954-b22a-69558df83893",
+        "texto": "Damaris Cordero Jimenez - Polivalente (Sin cama): Colecistitis Aguda ",
+        "sala": "Polivalente",
+        "cama": null,
+        "completado": false,
+        "pacienteId": "1796957083832"
       }
     ],
     "recados": [],
     "guardiaInicio": 1796606201549
   },
-  "actualizadoEn": 1796957046840
+  "actualizadoEn": 1796957084537
 }
