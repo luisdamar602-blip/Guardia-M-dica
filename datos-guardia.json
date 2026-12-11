@@ -683,7 +683,7 @@
         "historiaClinica": null,
         "edad": 61,
         "sexo": "F",
-        "cama": null,
+        "cama": "13",
         "diagnostico": "Colecistitis Aguda ",
         "sala": "Polivalente",
         "estado": "ingresado",
@@ -699,7 +699,15 @@
         "tareas": [],
         "comentarios": [],
         "dosis": [],
-        "timeline": [],
+        "timeline": [
+          {
+            "id": "10f316e9-c584-4e93-a2d3-fb8d8ee067a5",
+            "tipo": "cambio",
+            "fecha": 1796978406773,
+            "texto": "Localización: Polivalente → Polivalente C13",
+            "autor": "LuisDamar Martínez Hevia"
+          }
+        ],
         "checklists": {},
         "fotosCount": 0
       },
@@ -1019,9 +1027,9 @@
       },
       {
         "id": "441d742e-c728-4954-b22a-69558df83893",
-        "texto": "Damaris Cordero Jimenez - Polivalente (Sin cama): Colecistitis Aguda ",
+        "texto": "Damaris Cordero Jimenez - Polivalente (Cama 13): Colecistitis Aguda ",
         "sala": "Polivalente",
-        "cama": null,
+        "cama": "13",
         "completado": false,
         "pacienteId": "1796957083832"
       },
@@ -1056,5 +1064,5 @@
     "recados": [],
     "guardiaInicio": 1796606201549
   },
-  "actualizadoEn": 1796978349011
+  "actualizadoEn": 1796978407476
 }
