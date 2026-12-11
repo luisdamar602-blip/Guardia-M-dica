@@ -300,10 +300,10 @@
       },
       {
         "id": "1796909214463",
-        "nombre": "Anónimo",
+        "nombre": "Enma Alvarez Rios",
         "historiaClinica": null,
-        "edad": null,
-        "sexo": null,
+        "edad": 64,
+        "sexo": "F",
         "cama": null,
         "diagnostico": "Colangitis Aguda",
         "sala": "SOP",
@@ -637,5 +637,5 @@
     "recados": [],
     "guardiaInicio": 1796606201549
   },
-  "actualizadoEn": 1796956499043
+  "actualizadoEn": 1796956552574
 }
