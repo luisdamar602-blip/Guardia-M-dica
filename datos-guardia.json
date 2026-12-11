@@ -136,11 +136,11 @@
         "reporte": "de cuidado",
         "tipo": "Urgencia",
         "egresado": false,
-        "operado": false,
+        "operado": true,
         "fallecido": false,
-        "pendienteOperar": true,
-        "cirugiaRealizada": null,
-        "diagnosticoOperatorio": null,
+        "pendienteOperar": false,
+        "cirugiaRealizada": "Lisis de bridas",
+        "diagnosticoOperatorio": "OIM x Bridas",
         "comentariosOperacion": null,
         "tareas": [
           {
@@ -181,10 +181,19 @@
             "fecha": 1796976000600,
             "texto": "Movido de Polivalente a 1A",
             "autor": "LuisDamar Martínez Hevia"
+          },
+          {
+            "id": "38037cb9-ce6e-4413-8294-6cfdafdc3c82",
+            "tipo": "operacion",
+            "fecha": 1796976074208,
+            "texto": "Operado: Lisis de bridas — Dx Op: OIM x Bridas",
+            "autor": "LuisDamar Martínez Hevia"
           }
         ],
         "checklists": {},
-        "fotosCount": 0
+        "fotosCount": 0,
+        "comentariosOperatorio": null,
+        "operadoFecha": 1796976074208
       },
       {
         "id": "1796909038896",
@@ -935,12 +944,15 @@
         "texto": "Fidel Fonseca Bernal - 1A (Cama 8): OIM x Bridas",
         "sala": "1A",
         "cama": "8",
-        "completado": false,
-        "pacienteId": "1796909020280"
+        "completado": true,
+        "pacienteId": "1796909020280",
+        "cirugiaRealizada": "Lisis de bridas",
+        "diagnosticoOperatorio": "OIM x Bridas",
+        "comentariosOperatorio": null
       }
     ],
     "recados": [],
     "guardiaInicio": 1796606201549
   },
-  "actualizadoEn": 1796976001307
+  "actualizadoEn": 1796976074913
 }
