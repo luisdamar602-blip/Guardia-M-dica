@@ -631,9 +631,9 @@
         "historiaClinica": null,
         "edad": 26,
         "sexo": "M",
-        "cama": "8",
+        "cama": "10",
         "diagnostico": "Herida Lumbar derecha",
-        "sala": "Polivalente",
+        "sala": "1A",
         "estado": "ingresado",
         "reporte": "de cuidado",
         "tipo": "Urgencia",
@@ -647,7 +647,15 @@
         "tareas": [],
         "comentarios": [],
         "dosis": [],
-        "timeline": [],
+        "timeline": [
+          {
+            "id": "a52e2325-138d-4425-b8e4-4561365b8c14",
+            "tipo": "cambio",
+            "fecha": 1796994069204,
+            "texto": "Localización: Polivalente C8 → 1A C10",
+            "autor": "LuisDamar Martínez Hevia"
+          }
+        ],
         "checklists": {},
         "fotosCount": 0
       },
@@ -1154,5 +1162,5 @@
     "recados": [],
     "guardiaInicio": 1796606201549
   },
-  "actualizadoEn": 1796994054959
+  "actualizadoEn": 1796994069909
 }
