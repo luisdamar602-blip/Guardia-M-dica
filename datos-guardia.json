@@ -939,9 +939,9 @@
         "edad": null,
         "sexo": null,
         "cama": "9",
-        "diagnostico": "Diverticulitis de colon",
+        "diagnostico": "Dolor abdominal ",
         "sala": "Polivalente",
-        "estado": "ingresado",
+        "estado": "observacion",
         "reporte": "de cuidado",
         "tipo": "Urgencia",
         "egresado": false,
@@ -1087,5 +1087,5 @@
     "recados": [],
     "guardiaInicio": 1796606201549
   },
-  "actualizadoEn": 1796979206387
+  "actualizadoEn": 1796979225492
 }
