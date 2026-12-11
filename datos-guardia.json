@@ -125,13 +125,13 @@
       },
       {
         "id": "1796909020280",
-        "nombre": "Anónimo",
+        "nombre": "Fidel Fonseca Bernal",
         "historiaClinica": null,
-        "edad": null,
-        "sexo": null,
-        "cama": "9",
+        "edad": 45,
+        "sexo": "M",
+        "cama": "8",
         "diagnostico": "OIM x Bridas",
-        "sala": "Polivalente",
+        "sala": "1A",
         "estado": "ingreso_anterior",
         "reporte": "de cuidado",
         "tipo": "Urgencia",
@@ -173,6 +173,13 @@
             "tipo": "cambio",
             "fecha": 1796957277250,
             "texto": "Marcado para operar",
+            "autor": "LuisDamar Martínez Hevia"
+          },
+          {
+            "id": "6d946f4d-1d5c-4a75-85e2-6de498c18214",
+            "tipo": "cambio",
+            "fecha": 1796976000600,
+            "texto": "Movido de Polivalente a 1A",
             "autor": "LuisDamar Martínez Hevia"
           }
         ],
@@ -925,9 +932,9 @@
       },
       {
         "id": "d34cf2c4-c936-4897-a039-f0e1a7363759",
-        "texto": "Anónimo - Polivalente (Cama 9): OIM x Bridas",
-        "sala": "Polivalente",
-        "cama": "9",
+        "texto": "Fidel Fonseca Bernal - 1A (Cama 8): OIM x Bridas",
+        "sala": "1A",
+        "cama": "8",
         "completado": false,
         "pacienteId": "1796909020280"
       }
@@ -935,5 +942,5 @@
     "recados": [],
     "guardiaInicio": 1796606201549
   },
-  "actualizadoEn": 1796970281144
+  "actualizadoEn": 1796976001307
 }
