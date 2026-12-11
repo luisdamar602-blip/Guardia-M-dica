@@ -468,7 +468,7 @@
       },
       {
         "id": "1796933383951",
-        "nombre": "Daniela Snachez Sanchez",
+        "nombre": "Daniela Sanchez Sanchez",
         "historiaClinica": null,
         "edad": 30,
         "sexo": "F",
@@ -757,7 +757,7 @@
       },
       {
         "id": "d1186ae7-73aa-463e-8228-9c6341b6c420",
-        "texto": "Daniela Snachez Sanchez - 1B (Cama 6): Colecistitis Aguda ",
+        "texto": "Daniela Sanchez Sanchez - 1B (Cama 6): Colecistitis Aguda ",
         "sala": "1B",
         "cama": "6",
         "completado": false,
@@ -783,5 +783,5 @@
     "recados": [],
     "guardiaInicio": 1796606201549
   },
-  "actualizadoEn": 1796957202525
+  "actualizadoEn": 1796957238330
 }
