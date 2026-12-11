@@ -803,7 +803,7 @@
         "historiaClinica": null,
         "edad": 69,
         "sexo": "F",
-        "cama": "16",
+        "cama": "17",
         "diagnostico": "HDA",
         "sala": "Polivalente",
         "estado": "ingresado",
@@ -825,6 +825,13 @@
             "tipo": "cambio",
             "fecha": 1796978257601,
             "texto": "Localización: Polivalente C13 → Polivalente C16",
+            "autor": "LuisDamar Martínez Hevia"
+          },
+          {
+            "id": "ce29e0ab-73f8-4578-a3b1-3e6182e765ed",
+            "tipo": "cambio",
+            "fecha": 1796978418339,
+            "texto": "Localización: Polivalente C16 → Polivalente C17",
             "autor": "LuisDamar Martínez Hevia"
           }
         ],
@@ -1064,5 +1071,5 @@
     "recados": [],
     "guardiaInicio": 1796606201549
   },
-  "actualizadoEn": 1796978407476
+  "actualizadoEn": 1796978419043
 }
