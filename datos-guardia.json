@@ -57,7 +57,7 @@
         "historiaClinica": null,
         "edad": 60,
         "sexo": "F",
-        "cama": "6",
+        "cama": "7",
         "diagnostico": "Colecistitis aguda",
         "sala": "1B",
         "estado": "ingreso_anterior",
@@ -108,6 +108,13 @@
             "tipo": "cambio",
             "fecha": 1796962433361,
             "texto": "Localización: SOP → 1B C6",
+            "autor": "LuisDamar Martínez Hevia"
+          },
+          {
+            "id": "85c79609-d2ce-43b9-bb9a-20dee631f930",
+            "tipo": "cambio",
+            "fecha": 1796964643001,
+            "texto": "Localización: 1B C6 → 1B C7",
             "autor": "LuisDamar Martínez Hevia"
           }
         ],
@@ -903,5 +910,5 @@
     "recados": [],
     "guardiaInicio": 1796606201549
   },
-  "actualizadoEn": 1796964078909
+  "actualizadoEn": 1796964643706
 }
