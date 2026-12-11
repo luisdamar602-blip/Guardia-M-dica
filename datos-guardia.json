@@ -735,9 +735,9 @@
         "historiaClinica": null,
         "edad": 47,
         "sexo": "M",
-        "cama": null,
+        "cama": "11",
         "diagnostico": "Postoperatorio Complicado por ISQ",
-        "sala": "Polivalente",
+        "sala": "1B",
         "estado": "ingresado",
         "reporte": "de cuidado",
         "tipo": "Urgencia",
@@ -751,7 +751,15 @@
         "tareas": [],
         "comentarios": [],
         "dosis": [],
-        "timeline": [],
+        "timeline": [
+          {
+            "id": "e5e6b599-cc7a-40eb-bd63-d8ca6e27126a",
+            "tipo": "cambio",
+            "fecha": 1796978348306,
+            "texto": "Localización: Polivalente → 1B C11",
+            "autor": "LuisDamar Martínez Hevia"
+          }
+        ],
         "checklists": {},
         "fotosCount": 0
       },
@@ -1048,5 +1056,5 @@
     "recados": [],
     "guardiaInicio": 1796606201549
   },
-  "actualizadoEn": 1796978316639
+  "actualizadoEn": 1796978349011
 }
