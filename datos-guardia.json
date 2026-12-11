@@ -855,10 +855,10 @@
       },
       {
         "id": "1796964078204",
-        "nombre": "Anónimo",
+        "nombre": "Naimet Rodriguez Osorio",
         "historiaClinica": null,
-        "edad": null,
-        "sexo": "M",
+        "edad": 21,
+        "sexo": "F",
         "cama": "9",
         "diagnostico": "Postoperatorio Complicado por ISQ",
         "sala": "1B",
@@ -1146,5 +1146,5 @@
     "recados": [],
     "guardiaInicio": 1796606201549
   },
-  "actualizadoEn": 1796979686724
+  "actualizadoEn": 1796979914079
 }
