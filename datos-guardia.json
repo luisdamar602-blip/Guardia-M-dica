@@ -777,9 +777,9 @@
         "historiaClinica": null,
         "edad": 24,
         "sexo": "F",
-        "cama": null,
+        "cama": "4",
         "diagnostico": "Colecistitis Aguda ",
-        "sala": "Polivalente",
+        "sala": "1B",
         "estado": "ingresado",
         "reporte": "de cuidado",
         "tipo": "Urgencia",
@@ -793,7 +793,15 @@
         "tareas": [],
         "comentarios": [],
         "dosis": [],
-        "timeline": [],
+        "timeline": [
+          {
+            "id": "e097d57c-c938-40aa-9e15-47f1e5af7050",
+            "tipo": "cambio",
+            "fecha": 1796978480651,
+            "texto": "Localización: Polivalente → 1B C4",
+            "autor": "LuisDamar Martínez Hevia"
+          }
+        ],
         "checklists": {},
         "fotosCount": 0
       },
@@ -1050,9 +1058,9 @@
       },
       {
         "id": "6247b89f-4c6d-48ba-80d4-9c944a53a572",
-        "texto": "Daniela Aguilar Diaz - Polivalente (Sin cama): Colecistitis Aguda ",
-        "sala": "Polivalente",
-        "cama": null,
+        "texto": "Daniela Aguilar Diaz - 1B (Cama 4): Colecistitis Aguda ",
+        "sala": "1B",
+        "cama": "4",
         "completado": false,
         "pacienteId": "1796957263935"
       },
@@ -1071,5 +1079,5 @@
     "recados": [],
     "guardiaInicio": 1796606201549
   },
-  "actualizadoEn": 1796978419043
+  "actualizadoEn": 1796978481353
 }
