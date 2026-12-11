@@ -591,7 +591,7 @@
         "historiaClinica": null,
         "edad": 58,
         "sexo": "M",
-        "cama": null,
+        "cama": "18",
         "diagnostico": "OIM x Bridas",
         "sala": "Polivalente",
         "estado": "ingresado",
@@ -858,5 +858,5 @@
     "recados": [],
     "guardiaInicio": 1796606201549
   },
-  "actualizadoEn": 1796957404935
+  "actualizadoEn": 1796957639452
 }
