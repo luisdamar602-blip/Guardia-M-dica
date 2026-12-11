@@ -815,7 +815,7 @@
         "diagnostico": "HDA",
         "sala": "Polivalente",
         "estado": "ingresado",
-        "reporte": "de cuidado",
+        "reporte": "grave estable",
         "tipo": "Urgencia",
         "egresado": false,
         "operado": false,
@@ -1146,5 +1146,5 @@
     "recados": [],
     "guardiaInicio": 1796606201549
   },
-  "actualizadoEn": 1796979516096
+  "actualizadoEn": 1796979686724
 }
