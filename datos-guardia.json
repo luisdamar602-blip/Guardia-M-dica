@@ -681,6 +681,32 @@
         "timeline": [],
         "checklists": {},
         "fotosCount": 0
+      },
+      {
+        "id": "1796957263935",
+        "nombre": "Daniela Aguilar Diaz",
+        "historiaClinica": null,
+        "edad": 24,
+        "sexo": "F",
+        "cama": null,
+        "diagnostico": "Colecistitis Aguda ",
+        "sala": "Polivalente",
+        "estado": "ingresado",
+        "reporte": "de cuidado",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": true,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [],
+        "comentarios": [],
+        "dosis": [],
+        "timeline": [],
+        "checklists": {},
+        "fotosCount": 0
       }
     ],
     "pendientes": [
@@ -778,10 +804,18 @@
         "cama": null,
         "completado": false,
         "pacienteId": "1796957131233"
+      },
+      {
+        "id": "6247b89f-4c6d-48ba-80d4-9c944a53a572",
+        "texto": "Daniela Aguilar Diaz - Polivalente (Sin cama): Colecistitis Aguda ",
+        "sala": "Polivalente",
+        "cama": null,
+        "completado": false,
+        "pacienteId": "1796957263935"
       }
     ],
     "recados": [],
     "guardiaInicio": 1796606201549
   },
-  "actualizadoEn": 1796957238330
+  "actualizadoEn": 1796957264637
 }
