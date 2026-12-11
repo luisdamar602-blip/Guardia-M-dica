@@ -631,7 +631,7 @@
         "historiaClinica": null,
         "edad": 26,
         "sexo": "M",
-        "cama": null,
+        "cama": "8",
         "diagnostico": "Herida Lumbar derecha",
         "sala": "Polivalente",
         "estado": "ingresado",
@@ -892,6 +892,32 @@
         "timeline": [],
         "checklists": {},
         "fotosCount": 0
+      },
+      {
+        "id": "1796978304390",
+        "nombre": "Anónimo",
+        "historiaClinica": null,
+        "edad": null,
+        "sexo": null,
+        "cama": "9",
+        "diagnostico": "Diverticulitis de colon",
+        "sala": "Polivalente",
+        "estado": "ingresado",
+        "reporte": "de cuidado",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": false,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [],
+        "comentarios": [],
+        "dosis": [],
+        "timeline": [],
+        "checklists": {},
+        "fotosCount": 0
       }
     ],
     "pendientes": [
@@ -1022,5 +1048,5 @@
     "recados": [],
     "guardiaInicio": 1796606201549
   },
-  "actualizadoEn": 1796978258306
+  "actualizadoEn": 1796978316639
 }
