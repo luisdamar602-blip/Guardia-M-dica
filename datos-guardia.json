@@ -643,7 +643,7 @@
         "historiaClinica": null,
         "edad": 72,
         "sexo": "M",
-        "cama": null,
+        "cama": "7",
         "diagnostico": "Hernia Inguinoescrotal Izquierda Atascada ",
         "sala": "Polivalente",
         "estado": "ingresado",
@@ -832,9 +832,9 @@
       },
       {
         "id": "e3559b13-3f4a-47f6-9c79-7708d6839447",
-        "texto": "Luis Hernandez Dominguez - Polivalente (Sin cama): Hernia Inguinoescrotal Izquierda Atascada ",
+        "texto": "Luis Hernandez Dominguez - Polivalente (Cama 7): Hernia Inguinoescrotal Izquierda Atascada ",
         "sala": "Polivalente",
-        "cama": null,
+        "cama": "7",
         "completado": false,
         "pacienteId": "1796957131233"
       },
@@ -858,5 +858,5 @@
     "recados": [],
     "guardiaInicio": 1796606201549
   },
-  "actualizadoEn": 1796957639452
+  "actualizadoEn": 1796957653674
 }
