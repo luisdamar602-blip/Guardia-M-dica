@@ -787,7 +787,7 @@
         "historiaClinica": null,
         "edad": 69,
         "sexo": "F",
-        "cama": "13",
+        "cama": "16",
         "diagnostico": "HDA",
         "sala": "Polivalente",
         "estado": "ingresado",
@@ -803,7 +803,15 @@
         "tareas": [],
         "comentarios": [],
         "dosis": [],
-        "timeline": [],
+        "timeline": [
+          {
+            "id": "6e342090-c582-4ea0-8ab8-5c59ddf8d87a",
+            "tipo": "cambio",
+            "fecha": 1796978257601,
+            "texto": "Localización: Polivalente C13 → Polivalente C16",
+            "autor": "LuisDamar Martínez Hevia"
+          }
+        ],
         "checklists": {},
         "fotosCount": 0
       },
@@ -1014,5 +1022,5 @@
     "recados": [],
     "guardiaInicio": 1796606201549
   },
-  "actualizadoEn": 1796978241653
+  "actualizadoEn": 1796978258306
 }
