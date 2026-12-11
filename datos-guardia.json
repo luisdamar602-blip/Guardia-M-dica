@@ -124,7 +124,7 @@
         "egresado": false,
         "operado": false,
         "fallecido": false,
-        "pendienteOperar": false,
+        "pendienteOperar": true,
         "cirugiaRealizada": null,
         "diagnosticoOperatorio": null,
         "comentariosOperacion": null,
@@ -152,6 +152,13 @@
             "tipo": "tarea",
             "fecha": 1796936337976,
             "texto": "Tarea completada: Evolutivos 9am",
+            "autor": "LuisDamar Martínez Hevia"
+          },
+          {
+            "id": "daef7a32-1afc-4654-b76e-b2776161a969",
+            "tipo": "cambio",
+            "fecha": 1796957277250,
+            "texto": "Marcado para operar",
             "autor": "LuisDamar Martínez Hevia"
           }
         ],
@@ -812,10 +819,18 @@
         "cama": null,
         "completado": false,
         "pacienteId": "1796957263935"
+      },
+      {
+        "id": "d34cf2c4-c936-4897-a039-f0e1a7363759",
+        "texto": "Anónimo - Polivalente (Cama 9): OIM x Bridas",
+        "sala": "Polivalente",
+        "cama": "9",
+        "completado": false,
+        "pacienteId": "1796909020280"
       }
     ],
     "recados": [],
     "guardiaInicio": 1796606201549
   },
-  "actualizadoEn": 1796957264637
+  "actualizadoEn": 1796957277954
 }
