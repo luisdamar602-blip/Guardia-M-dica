@@ -509,11 +509,11 @@
         "reporte": "de cuidado",
         "tipo": "Urgencia",
         "egresado": false,
-        "operado": false,
+        "operado": true,
         "fallecido": false,
-        "pendienteOperar": true,
-        "cirugiaRealizada": null,
-        "diagnosticoOperatorio": null,
+        "pendienteOperar": false,
+        "cirugiaRealizada": "Colecistectomía",
+        "diagnosticoOperatorio": "Colecistitis Aguda Edematosa Litiasica",
         "comentariosOperacion": null,
         "tareas": [],
         "comentarios": [],
@@ -525,10 +525,19 @@
             "fecha": 1796934449931,
             "texto": "Localización: Cuerpo de Guardia → 1B C6",
             "autor": "LuisDamar Martínez Hevia"
+          },
+          {
+            "id": "dd63ea04-93a7-454e-81e2-9c019b4b56c2",
+            "tipo": "operacion",
+            "fecha": 1796969231120,
+            "texto": "Operado: Colecistectomía — Dx Op: Colecistitis Aguda Edematosa Litiasica",
+            "autor": "LuisDamar Martínez Hevia"
           }
         ],
         "checklists": {},
-        "fotosCount": 0
+        "fotosCount": 0,
+        "comentariosOperatorio": null,
+        "operadoFecha": 1796969231120
       },
       {
         "id": "1796934570915",
@@ -871,8 +880,11 @@
         "texto": "Daniela Sanchez Sanchez - 1B (Cama 6): Colecistitis Aguda ",
         "sala": "1B",
         "cama": "6",
-        "completado": false,
-        "pacienteId": "1796933383951"
+        "completado": true,
+        "pacienteId": "1796933383951",
+        "cirugiaRealizada": "Colecistectomía",
+        "diagnosticoOperatorio": "Colecistitis Aguda Edematosa Litiasica",
+        "comentariosOperatorio": null
       },
       {
         "id": "441d742e-c728-4954-b22a-69558df83893",
@@ -910,5 +922,5 @@
     "recados": [],
     "guardiaInicio": 1796606201549
   },
-  "actualizadoEn": 1796964643706
+  "actualizadoEn": 1796969231826
 }
