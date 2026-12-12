@@ -38,11 +38,11 @@
           {
             "id": "7579e7c3-dad3-4f6e-98fa-4e8b9e06e784",
             "texto": "Valoración clínica",
-            "completado": false,
+            "completado": true,
             "autor": "LuisDamar Martínez Hevia",
             "horaAlarma": "16:51",
             "alarmaTimestamp": 1797108660000,
-            "completadoFecha": 1797112360709
+            "completadoFecha": 1797113382658
           }
         ],
         "comentarios": [],
@@ -59,6 +59,13 @@
             "id": "bc42fba7-5c15-42d3-99ee-9282c67a54e2",
             "tipo": "tarea",
             "fecha": 1797112360710,
+            "texto": "Tarea completada: Valoración clínica",
+            "autor": "LuisDamar Martínez Hevia"
+          },
+          {
+            "id": "4f8ce6e0-07f0-4240-b8f8-34a6721a35f1",
+            "tipo": "tarea",
+            "fecha": 1797113382658,
             "texto": "Tarea completada: Valoración clínica",
             "autor": "LuisDamar Martínez Hevia"
           }
@@ -85,5 +92,5 @@
     "recados": [],
     "guardiaInicio": 1797029170865
   },
-  "actualizadoEn": 1797113375144
+  "actualizadoEn": 1797113383360
 }
