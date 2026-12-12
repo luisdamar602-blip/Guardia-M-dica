@@ -124,14 +124,22 @@
         "tipo": "Urgencia",
         "egresado": false,
         "operado": false,
-        "fallecido": false,
+        "fallecido": true,
         "pendienteOperar": false,
         "cirugiaRealizada": null,
         "diagnosticoOperatorio": null,
         "comentariosOperacion": null,
         "tareas": [],
         "comentarios": [],
-        "timeline": [],
+        "timeline": [
+          {
+            "id": "96363375-8c54-428b-b6e4-cfa8daacbb9c",
+            "tipo": "cambio",
+            "fecha": 1797121683192,
+            "texto": "Marcado como fallecido",
+            "autor": "LuisDamar Martínez Hevia"
+          }
+        ],
         "checklists": {
           "dx_policontuso": {}
         },
@@ -169,5 +177,5 @@
     "recados": [],
     "guardiaInicio": 1797120646761
   },
-  "actualizadoEn": 1797121680261
+  "actualizadoEn": 1797121683895
 }
