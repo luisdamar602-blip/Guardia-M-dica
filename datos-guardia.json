@@ -46,10 +46,8 @@
         "timeline": [],
         "checklists": {
           "dx_policontuso": {
-            "0": false,
             "1": false,
             "6": false,
-            "Orden de ingreso": false,
             "Consentimiento informado": false
           },
           "alta": {},
@@ -115,5 +113,5 @@
     "recados": [],
     "guardiaInicio": 1797120646761
   },
-  "actualizadoEn": 1797121354896
+  "actualizadoEn": 1797121359211
 }
