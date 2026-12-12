@@ -1057,10 +1057,30 @@ const OPERACIONES_BASE = [
   'Lavado y drenaje peritoneal'
 ];
 
+const MAX_ELEMENTOS_TERMINOS = 10;
+
+function podarMapaPorFrecuencia(mapa, maxElementos = MAX_ELEMENTOS_TERMINOS){
+  const entries = Object.entries(mapa || {});
+  if(entries.length <= maxElementos) return mapa || {};
+  entries.sort((a, b) => (b[1] || 0) - (a[1] || 0));
+  const podado = {};
+  entries.slice(0, maxElementos).forEach(([k, v]) => {
+    podado[k] = v;
+  });
+  return podado;
+}
+
 function obtenerMapaFrecuencias(key){
   try{
     const raw = localStorage.getItem(key);
-    if(raw) return JSON.parse(raw) || {};
+    if(raw){
+      const parsed = JSON.parse(raw) || {};
+      const podado = podarMapaPorFrecuencia(parsed, MAX_ELEMENTOS_TERMINOS);
+      if(Object.keys(parsed).length > MAX_ELEMENTOS_TERMINOS){
+        localStorage.setItem(key, JSON.stringify(podado));
+      }
+      return podado;
+    }
   }catch(e){}
   return {};
 }
@@ -1069,63 +1089,59 @@ function registrarUsoTermino(key, texto){
   if(!texto) return;
   const limpio = String(texto).trim();
   if(!limpio) return;
-  const mapa = obtenerMapaFrecuencias(key);
+  let mapa = obtenerMapaFrecuencias(key);
   const claveExistente = Object.keys(mapa).find(k => k.toLowerCase() === limpio.toLowerCase());
   const claveFinal = claveExistente || limpio;
   mapa[claveFinal] = (mapa[claveFinal] || 0) + 1;
+  mapa = podarMapaPorFrecuencia(mapa, MAX_ELEMENTOS_TERMINOS);
   try{ localStorage.setItem(key, JSON.stringify(mapa)); }catch(e){}
 }
 
-function obtenerSugerenciasOrdenadas(key, listaBase, limite = 7){
-  const mapa = obtenerMapaFrecuencias(key);
+function obtenerSugerenciasOrdenadas(key, listaBase, limite = MAX_ELEMENTOS_TERMINOS){
+  const mapa = podarMapaPorFrecuencia(obtenerMapaFrecuencias(key), MAX_ELEMENTOS_TERMINOS);
+  const entradasMapa = Object.entries(mapa);
   const combinados = new Map();
 
-  listaBase.forEach(item => {
-    combinados.set(item.toLowerCase(), { texto: item, conteo: 0 });
-  });
-
-  Object.entries(mapa).forEach(([termino, conteo]) => {
-    const k = termino.toLowerCase();
-    if(combinados.has(k)){
-      combinados.get(k).conteo += conteo;
-    } else {
-      combinados.set(k, { texto: termino, conteo });
-    }
-  });
+  if(entradasMapa.length > 0){
+    entradasMapa.forEach(([termino, conteo]) => {
+      combinados.set(termino.toLowerCase(), { texto: termino, conteo: conteo || 0 });
+    });
+  } else {
+    listaBase.slice(0, MAX_ELEMENTOS_TERMINOS).forEach(item => {
+      combinados.set(item.toLowerCase(), { texto: item, conteo: 0 });
+    });
+  }
 
   return Array.from(combinados.values())
     .sort((a, b) => b.conteo - a.conteo)
-    .slice(0, limite);
+    .slice(0, Math.min(limite, MAX_ELEMENTOS_TERMINOS));
 }
 
 function renderizarChipsSugerencias(){
-  const dxs = obtenerSugerenciasOrdenadas(FRECUENCIA_DX_KEY, DIAGNOSTICOS_BASE, 7);
-  const ops = obtenerSugerenciasOrdenadas(FRECUENCIA_OP_KEY, OPERACIONES_BASE, 7);
+  const dxs = obtenerSugerenciasOrdenadas(FRECUENCIA_DX_KEY, DIAGNOSTICOS_BASE, MAX_ELEMENTOS_TERMINOS);
+  const ops = obtenerSugerenciasOrdenadas(FRECUENCIA_OP_KEY, OPERACIONES_BASE, MAX_ELEMENTOS_TERMINOS);
 
   const contPac = document.getElementById('chipsDiagnosticosPaciente');
   if(contPac){
     contPac.innerHTML = dxs.map(d => {
-      const freqTag = d.conteo > 0 ? ` (${d.conteo})` : '';
       const cls = d.conteo > 0 ? 'quick-chip frecuente' : 'quick-chip';
-      return `<button type="button" class="${cls}" onclick="insertarChip('pDiagnostico','${esc(d.texto)}')">${esc(d.texto)}${freqTag}</button>`;
+      return `<button type="button" class="${cls}" onclick="insertarChip('pDiagnostico','${esc(d.texto)}')">${esc(d.texto)}</button>`;
     }).join('');
   }
 
   const contPend = document.getElementById('chipsDiagnosticosPendiente');
   if(contPend){
     contPend.innerHTML = dxs.map(d => {
-      const freqTag = d.conteo > 0 ? ` (${d.conteo})` : '';
       const cls = d.conteo > 0 ? 'quick-chip frecuente' : 'quick-chip';
-      return `<button type="button" class="${cls}" onclick="insertarChip('inputPendienteDiagnostico','${esc(d.texto)}')">${esc(d.texto)}${freqTag}</button>`;
+      return `<button type="button" class="${cls}" onclick="insertarChip('inputPendienteDiagnostico','${esc(d.texto)}')">${esc(d.texto)}</button>`;
     }).join('');
   }
 
   const contOpDx = document.getElementById('chipsDiagnosticosOp');
   if(contOpDx){
     contOpDx.innerHTML = dxs.slice(0, 5).map(d => {
-      const freqTag = d.conteo > 0 ? ` (${d.conteo})` : '';
       const cls = d.conteo > 0 ? 'quick-chip frecuente' : 'quick-chip';
-      return `<button type="button" class="${cls}" onclick="insertarChip('opDiagnostico','${esc(d.texto)}')">${esc(d.texto)}${freqTag}</button>`;
+      return `<button type="button" class="${cls}" onclick="insertarChip('opDiagnostico','${esc(d.texto)}')">${esc(d.texto)}</button>`;
     }).join('');
   }
 
