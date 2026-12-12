@@ -38,7 +38,7 @@ header p{font-size:11px;color:var(--text-light);margin-top:2px}
 .btn-icon.warning{background:var(--warning)}
 
 .more-menu-wrap{position:relative}
-.more-menu-dropdown{display:none;position:absolute;top:110%;right:0;background:#fff;border:1px solid var(--border);border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.15);min-width:190px;z-index:500;padding:6px;flex-direction:column;gap:4px}
+.more-menu-dropdown{display:none;position:absolute;top:110%;right:0;background:#fff;border:1px solid var(--border);border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.15);min-width:190px;max-width:calc(100vw - 24px);z-index:1100;padding:6px;flex-direction:column;gap:4px}
 .more-menu-dropdown.open{display:flex}
 .more-menu-item{background:none;border:none;text-align:left;padding:8px 10px;border-radius:7px;font-size:12px;font-weight:600;color:var(--text);cursor:pointer;display:flex;align-items:center;gap:8px;width:100%}
 .more-menu-item:hover{background:#f1f5f9}
@@ -123,10 +123,6 @@ header p{font-size:11px;color:var(--text-light);margin-top:2px}
 .badge-tipo{background:#e0f2fe;color:#0369a1}
 .badge-nota{background:#dbeafe;color:#1e40af;cursor:pointer}
 .badge-foto{background:#fce7f3;color:#9d174d;cursor:pointer}
-.badge-dosis-vencida{background:#fee2e2;color:#b91c1c;cursor:pointer}
-.badge-dosis-proxima{background:#fef3c7;color:#92400e;cursor:pointer}
-.badge-alarma-vencida{background:#fee2e2;color:#b91c1c;cursor:pointer;animation:pulseBadge 1.5s infinite}
-@keyframes pulseBadge{0%,100%{opacity:1}50%{opacity:.6}}
 
 .actions-right{display:flex;gap:5px;flex-wrap:wrap;margin-top:8px;justify-content:flex-start;align-items:center}
 .btn-action{background:#fff;border:1px solid var(--border);cursor:pointer;font-size:11px;font-weight:600;color:var(--text);padding:5px 8px;border-radius:7px;display:inline-flex;align-items:center;gap:4px;box-shadow:0 1px 2px rgba(0,0,0,.04);transition:all .15s}
@@ -196,12 +192,13 @@ textarea{resize:vertical;min-height:50px;font-family:inherit}
 .btn-main.btn-warning{background:var(--warning)}
 .btn-main.btn-sm{padding:8px 12px;font-size:12px;width:auto}
 
-.floating-container{position:fixed;bottom:calc(20px + var(--safe-bottom));right:16px;display:flex;flex-direction:column-reverse;align-items:flex-end;gap:8px;z-index:999}
+.floating-container{position:fixed;bottom:calc(20px + var(--safe-bottom));right:12px;left:12px;pointer-events:none;display:flex;flex-direction:column-reverse;align-items:flex-end;gap:8px;z-index:999}
+.floating-container > *{pointer-events:auto}
 .btn-floating{width:56px;height:56px;border-radius:50%;background:var(--primary);color:#fff;border:none;font-size:28px;cursor:pointer;box-shadow:0 4px 12px rgba(0,0,0,.3);display:flex;justify-content:center;align-items:center;transition:all .2s}
 .btn-floating:active{transform:scale(.92)}
 .btn-floating.active{transform:rotate(135deg);background:var(--danger)}
-.floating-menu{display:none;flex-direction:column;gap:6px;margin-bottom:4px;width:100%}
-.btn-menu-item{background:#fff;color:var(--text);border:1px solid var(--border);padding:10px 16px;border-radius:20px;font-size:13px;font-weight:600;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.1);display:flex;align-items:center;gap:8px;transition:all .2s;width:100%;white-space:nowrap}
+.floating-menu{display:none;flex-direction:column;align-items:flex-end;gap:6px;margin-bottom:4px;max-width:calc(100vw - 24px)}
+.btn-menu-item{background:#fff;color:var(--text);border:1px solid var(--border);padding:10px 14px;border-radius:20px;font-size:13px;font-weight:600;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.12);display:inline-flex;align-items:center;gap:8px;transition:all .2s;width:auto;max-width:100%;white-space:normal;text-align:left;line-height:1.25}
 .btn-menu-item:active{transform:scale(.97)}
 .btn-menu-report{background-color:var(--whatsapp)!important;color:#fff!important;border-color:#20ba5a!important}
 .btn-menu-pdf{background-color:#dc2626!important;color:#fff!important;border-color:#b91c1c!important}
@@ -288,20 +285,6 @@ textarea{resize:vertical;min-height:50px;font-family:inherit}
 .chk-texto{flex:1;word-break:break-word;line-height:1.3}
 .chk-del-btn{background:#fee2e2;color:#b91c1c;border:none;border-radius:6px;padding:4px 8px;font-size:12px;font-weight:700;cursor:pointer;flex-shrink:0}
 
-/* BANNER DE ALARMA */
-.alarma-banner{background:#fef2f2;border:2px solid #ef4444;border-radius:12px;padding:12px;margin-bottom:12px;box-shadow:0 4px 12px rgba(239,68,68,.2);animation:slideDown .25s ease-out}
-@keyframes slideDown{from{transform:translateY(-10px);opacity:0}to{transform:translateY(0);opacity:1}}
-.alarma-banner h3{color:#b91c1c;font-size:14px;margin-bottom:6px;display:flex;align-items:center;justify-content:space-between}
-.alarma-item-row{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:6px 0;border-top:1px solid #fecaca;font-size:12px}
-.alarma-item-row:first-of-type{border-top:none}
-
-/* DOSIS */
-.dosis-item{background:#f8fafc;border:1px solid var(--border);border-radius:8px;padding:8px;margin-bottom:6px;font-size:12px}
-.dosis-item .d-nombre{font-weight:600;color:var(--text)}
-.dosis-item .d-info{color:var(--text-light);font-size:11px;margin-top:2px}
-.dosis-item .d-proxima{color:var(--danger);font-weight:600;font-size:12px;margin-top:3px}
-.dosis-item .d-proxima.ok{color:var(--success)}
-
 /* PERFIL */
 .perfil-avatar{width:64px;height:64px;border-radius:50%;background:var(--primary);color:#fff;display:flex;align-items:center;justify-content:center;font-size:28px;font-weight:700;margin:0 auto 10px}
 
@@ -312,7 +295,7 @@ textarea{resize:vertical;min-height:50px;font-family:inherit}
 /* PRINT */
 @media print{
   body{padding:20px!important;background:#fff!important}
-  .floating-container,.tabs,.search-container,.btn-icon,.btn-main,.btn-action,.actions-right,.header-actions,.modal-overlay,.perfil-badge,.filtro-toggle,.dash-top-bar,.more-menu-wrap,.ronda-btn,.alarma-banner{display:none!important}
+  .floating-container,.tabs,.search-container,.btn-icon,.btn-main,.btn-action,.actions-right,.header-actions,.modal-overlay,.perfil-badge,.filtro-toggle,.dash-top-bar,.more-menu-wrap,.ronda-btn{display:none!important}
   .salas-container{display:block!important}
   .sala-card{break-inside:avoid;page-break-inside:avoid;margin-bottom:20px!important}
   .dashboard-grid{display:grid!important;grid-template-columns:repeat(3,1fr)!important}
@@ -339,7 +322,6 @@ textarea{resize:vertical;min-height:50px;font-family:inherit}
       <div class="avatar" id="perfilAvatar">?</div>
       <span id="perfilNombre">Perfil</span>
     </div>
-    <button class="btn-icon outline" id="btnNotificaciones" onclick="solicitarPermisoNotificaciones()" title="Activar alarmas y avisos">🔔 Alarmas</button>
     <button class="btn-icon outline" id="btnSyncGitHub" onclick="abrirModalSyncGitHub()">☁️ GitHub</button>
     <button class="btn-icon" onclick="abrirModal('modalGestionSalas')">⚙️ Salas</button>
     <div class="more-menu-wrap">
@@ -354,9 +336,6 @@ textarea{resize:vertical;min-height:50px;font-family:inherit}
   </div>
 </header>
 
-<!-- BANNER DE ALARMAS DE TAREAS Y MEDICACIÓN -->
-<div id="bannerAlarmas" class="alarma-banner" style="display:none;"></div>
-
 <!-- Modal de Guía Rápida para compañeros -->
 <div class="modal-overlay" id="modalGuiaRapida" onclick="cerrarModalAfuera(event,'modalGuiaRapida')">
   <div class="modal-content">
@@ -368,8 +347,8 @@ textarea{resize:vertical;min-height:50px;font-family:inherit}
         Toca el botón azul <strong>+</strong> abajo a la derecha para ingresar un paciente nuevo, apuntar un pendiente quirúrgico o generar el informe por WhatsApp.
       </div>
       <div style="background:#f8fafc;padding:10px;border-radius:8px;border:1px solid var(--border);">
-        <strong>📋 Tareas y 🔔 Alarmas:</strong><br>
-        En cada paciente toca <strong>📋 Tareas</strong>. Puedes ponerle una <strong>hora de alarma</strong>; cuando llegue la hora, la app sonará, vibrará y mostrará un aviso arriba.
+        <strong>📋 Tareas Pendientes:</strong><br>
+        En cada paciente toca <strong>📋 Tareas</strong> para apuntar y marcar los pendientes específicos de ese ingreso.
       </div>
       <div style="background:#f8fafc;padding:10px;border-radius:8px;border:1px solid var(--border);">
         <strong>✅ Checklist por Diagnóstico:</strong><br>
@@ -489,7 +468,6 @@ textarea{resize:vertical;min-height:50px;font-family:inherit}
     <select id="filtroExtra" onchange="filtrarPacientes()">
       <option value="">Extra: ninguno</option>
       <option value="tareas">Solo con tareas pendientes</option>
-      <option value="dosis">Con medicación próxima/vencida</option>
       <option value="fotos">Solo con fotos</option>
       <option value="comentarios">Solo con comentarios</option>
     </select>
@@ -683,13 +661,12 @@ textarea{resize:vertical;min-height:50px;font-family:inherit}
 
       <div class="collapsible-section">
         <div class="collapsible-header" onclick="toggleCollapsible('secTareasBody','secTareasArrow')">
-          <span id="secTareasTitulo">📋 Tareas Pendientes (con alarma opcional)</span>
+          <span id="secTareasTitulo">📋 Tareas Pendientes</span>
           <span id="secTareasArrow">▸</span>
         </div>
         <div class="collapsible-body" id="secTareasBody">
           <div class="add-tarea-row">
             <input type="text" id="pNuevaTarea" placeholder="Escribe una tarea...">
-            <input type="time" id="pNuevaTareaHora" title="Hora de alarma (opcional)">
             <button type="button" class="btn-main btn-sm" onclick="añadirTareaPaciente()">➕ Añadir</button>
           </div>
           <div id="pListaTareas" style="margin-top:8px;"></div>
@@ -813,14 +790,10 @@ textarea{resize:vertical;min-height:50px;font-family:inherit}
   <div class="modal-content">
     <span class="modal-close" onclick="cerrarModal('modalVerTareas')">&times;</span>
     <h2 id="modalTareasTitulo">📋 Tareas Pendientes</h2>
-    <p style="font-size:12px;color:var(--text-light);margin:-10px 0 10px 0;">
-      💡 Opcional: elige una hora para que la app te avise como alarma.
-    </p>
     <input type="hidden" id="modalTareasPacienteId">
     <div id="modalTareasLista" class="modal-tareas-list"></div>
     <div class="add-tarea-row">
       <input type="text" id="modalNuevaTarea" placeholder="Añadir tarea (ej: Revisar drenaje)...">
-      <input type="time" id="modalNuevaTareaHora" title="Hora de alarma">
       <button type="button" class="btn-main btn-sm" onclick="añadirTareaDesdeModal()">➕ Añadir</button>
     </div>
     <button class="btn-main mt-8" onclick="cerrarModal('modalVerTareas')">Cerrar</button>
@@ -902,27 +875,6 @@ textarea{resize:vertical;min-height:50px;font-family:inherit}
       <button type="button" class="btn-task" onclick="restaurarPlantillaChecklist()" style="font-size:11px;color:var(--text-light);">↺ Restaurar lista por defecto</button>
     </div>
     <button class="btn-main mt-8" onclick="cerrarModal('modalChecklist')">Listo / Cerrar</button>
-  </div>
-</div>
-
-<!-- MODAL: DOSIS -->
-<div class="modal-overlay" id="modalDosis" onclick="cerrarModalAfuera(event,'modalDosis')">
-  <div class="modal-content">
-    <span class="modal-close" onclick="cerrarModal('modalDosis')">&times;</span>
-    <h2>💊 Medicación y Próxima Dosis</h2>
-    <input type="hidden" id="dosisPacienteId">
-    <input type="text" id="dosisMedicamento" placeholder="Medicamento (ej: Cefazolina 1g)">
-    <select id="dosisFrecuencia">
-      <option value="6">Cada 6 horas</option>
-      <option value="8">Cada 8 horas</option>
-      <option value="12">Cada 12 horas</option>
-      <option value="24">Cada 24 horas</option>
-    </select>
-    <label style="font-size:12px;color:var(--text-light);display:block;margin-bottom:4px;">Hora de última dosis</label>
-    <input type="datetime-local" id="dosisUltima">
-    <button class="btn-main" onclick="añadirDosis()">Añadir medicación</button>
-    <div id="dosisLista" style="margin-top:12px;"></div>
-    <button class="btn-main mt-8" onclick="cerrarModal('modalDosis')">Cerrar</button>
   </div>
 </div>
 
@@ -1216,210 +1168,6 @@ function toggleExtraActions(pacienteId){
 }
 
 /* ============================================================
-   SISTEMA DE ALARMAS Y NOTIFICACIONES PARA TAREAS Y DOSIS
-============================================================ */
-let alarmasNotificadasSet = new Set();
-
-function actualizarBotonNotificaciones(){
-  const btn = document.getElementById('btnNotificaciones');
-  if(!btn) return;
-  if(!('Notification' in window)){
-    btn.textContent = '🔔 Avisos';
-    return;
-  }
-  if(Notification.permission === 'granted'){
-    btn.textContent = '🔔 Activas';
-    btn.style.background = '#dcfce7';
-    btn.style.color = '#166534';
-    btn.style.borderColor = '#86efac';
-  } else if(Notification.permission === 'denied'){
-    btn.textContent = '🔕 Bloqueadas';
-  } else {
-    btn.textContent = '🔔 Activar';
-  }
-}
-
-async function solicitarPermisoNotificaciones(){
-  if('Notification' in window && Notification.permission !== 'granted'){
-    try{
-      await Notification.requestPermission();
-    }catch(e){}
-  }
-  actualizarBotonNotificaciones();
-  sonarAlarmaSuave();
-  comprobarAlarmasPendientes(true);
-  alert('🔔 Alarmas activadas. La app te avisará con sonido, vibración y alerta visual cuando llegue la hora de una tarea o medicación.');
-}
-
-function sonarAlarmaSuave(){
-  try{
-    if(navigator.vibrate) navigator.vibrate([250, 120, 250, 120, 350]);
-    const AudioCtx = window.AudioContext || window.webkitAudioContext;
-    if(!AudioCtx) return;
-    const ctx = new AudioCtx();
-    const ahora = ctx.currentTime;
-    [880, 1046.5, 1318.5].forEach((freq, idx) => {
-      const osc = ctx.createOscillator();
-      const gain = ctx.createGain();
-      osc.type = 'sine';
-      osc.frequency.setValueAtTime(freq, ahora + idx * 0.16);
-      gain.gain.setValueAtTime(0.18, ahora + idx * 0.16);
-      gain.gain.exponentialRampToValueAtTime(0.001, ahora + idx * 0.16 + 0.15);
-      osc.connect(gain);
-      gain.connect(ctx.destination);
-      osc.start(ahora + idx * 0.16);
-      osc.stop(ahora + idx * 0.16 + 0.16);
-    });
-  }catch(e){}
-}
-
-function calcularTimestampAlarmaHoy(horaStr){
-  if(!horaStr || !horaStr.includes(':')) return null;
-  const [hh, mm] = horaStr.split(':').map(Number);
-  if(isNaN(hh) || isNaN(mm)) return null;
-  const d = new Date();
-  d.setHours(hh, mm, 0, 0);
-  return d.getTime();
-}
-
-function comprobarAlarmasPendientes(forzarAviso = false){
-  const ahora = Date.now();
-  const alertasActivas = [];
-  let hayNuevaAlarma = false;
-
-  data.pacientes.filter(p => !p.egresado).forEach(p => {
-    (p.tareas || []).forEach((t, idx) => {
-      if(t.completado || !t.horaAlarma) return;
-      const tsAlarma = t.alarmaTimestamp || calcularTimestampAlarmaHoy(t.horaAlarma);
-      if(!tsAlarma) return;
-      if(ahora >= tsAlarma){
-        const clave = `tarea_${p.id}_${t.id}`;
-        alertasActivas.push({
-          tipo: 'tarea',
-          clave,
-          pacienteId: p.id,
-          tareaIdx: idx,
-          titulo: `${p.nombre || 'Paciente'} (${p.sala}${p.cama ? ' C' + p.cama : ''})`,
-          detalle: `⏰ ${t.horaAlarma} — ${t.texto}`
-        });
-        if(!alarmasNotificadasSet.has(clave)){
-          alarmasNotificadasSet.add(clave);
-          hayNuevaAlarma = true;
-          dispararNotificacionSistema(`⏰ Tarea pendiente: ${p.nombre || 'Paciente'}`, `${t.horaAlarma} - ${t.texto}`);
-        }
-      }
-    });
-
-    (p.dosis || []).forEach((d, idx) => {
-      const freq = d.frecuenciaHoras || 8;
-      const proxima = (d.ultimaDosis || ahora) + freq * 3600000;
-      if(ahora >= proxima){
-        const clave = `dosis_${p.id}_${d.id || idx}`;
-        alertasActivas.push({
-          tipo: 'dosis',
-          clave,
-          pacienteId: p.id,
-          dosisIdx: idx,
-          titulo: `${p.nombre || 'Paciente'} (${p.sala}${p.cama ? ' C' + p.cama : ''})`,
-          detalle: `💊 Medicación atrasada: ${d.medicamento}`
-        });
-        if(!alarmasNotificadasSet.has(clave)){
-          alarmasNotificadasSet.add(clave);
-          hayNuevaAlarma = true;
-          dispararNotificacionSistema(`💊 Medicación: ${p.nombre || 'Paciente'}`, `Toca administrar ${d.medicamento}`);
-        }
-      }
-    });
-  });
-
-  if(hayNuevaAlarma){
-    sonarAlarmaSuave();
-  }
-
-  renderizarBannerAlarmas(alertasActivas);
-}
-
-function dispararNotificacionSistema(titulo, cuerpo){
-  if('Notification' in window && Notification.permission === 'granted'){
-    try{
-      new Notification(titulo, { body: cuerpo, icon: 'guard.png', tag: titulo + cuerpo });
-    }catch(e){}
-  }
-}
-
-function renderizarBannerAlarmas(alertas){
-  const banner = document.getElementById('bannerAlarmas');
-  if(!banner) return;
-  if(!alertas || alertas.length === 0){
-    banner.style.display = 'none';
-    banner.innerHTML = '';
-    return;
-  }
-  banner.style.display = 'block';
-  banner.innerHTML = `
-    <h3>
-      <span>🔔 Alarmas Activas (${alertas.length})</span>
-      <button type="button" class="btn-task" onclick="sonarAlarmaSuave()" title="Probar sonido">🔊 Sonar</button>
-    </h3>
-    ${alertas.map(a => `
-      <div class="alarma-item-row">
-        <div style="flex:1;">
-          <strong>${esc(a.titulo)}</strong><br>
-          <span style="color:#991b1b;">${esc(a.detalle)}</span>
-        </div>
-        ${a.tipo === 'tarea'
-          ? `<button type="button" class="btn-icon success" onclick="toggleTareaPaciente('${a.pacienteId}', ${a.tareaIdx})">✅ Hecho</button>`
-          : `<button type="button" class="btn-icon success" onclick="marcarDosisAhora('${a.pacienteId}', ${a.dosisIdx})">💊 Dada</button>`
-        }
-      </div>
-    `).join('')}
-  `;
-}
-
-/* ============================================================
-   ALERTAS DE DOSIS EN TARJETA
-============================================================ */
-function getEstadoDosisPaciente(p){
-  const lista = Array.isArray(p.dosis) ? p.dosis : [];
-  if(lista.length === 0) return { vencidas: 0, proximas: 0, textoBadge: '', claseBadge: '' };
-  const ahora = Date.now();
-  let vencidas = 0;
-  let proximas = 0;
-  let minMinutos = Infinity;
-
-  lista.forEach(d => {
-    const freq = d.frecuenciaHoras || 8;
-    const ultima = d.ultimaDosis || ahora;
-    const proxima = ultima + freq * 3600000;
-    const diffMs = proxima - ahora;
-    if(diffMs < 0){
-      vencidas++;
-    } else if(diffMs <= 3600000){
-      proximas++;
-      minMinutos = Math.min(minMinutos, Math.max(1, Math.round(diffMs / 60000)));
-    }
-  });
-
-  if(vencidas > 0){
-    return {
-      vencidas,
-      proximas,
-      textoBadge: `💊 ${vencidas} vencida${vencidas>1?'s':''}`,
-      claseBadge: 'badge-dosis-vencida'
-    };
-  }
-  if(proximas > 0){
-    return {
-      vencidas: 0,
-      proximas,
-      textoBadge: `💊 en ${minMinutos}m`,
-      claseBadge: 'badge-dosis-proxima'
-    };
-  }
-  return { vencidas: 0, proximas: 0, textoBadge: '', claseBadge: '' };
-}
-
-/* ============================================================
    PASE DE VISITA RÁPIDO (MODO RONDA)
 ============================================================ */
 let rondaLista = [];
@@ -1507,7 +1255,7 @@ function renderizarRondaActual(){
         ${tareasPend.length === 0 ? '<div style="font-size:12px;color:var(--text-light);">Ninguna</div>' : tareasPend.map(t=>`
           <div class="tarea-item">
             <input type="checkbox" onchange="completarTareaEnRonda('${p.id}','${t.id}')">
-            <span class="tarea-text">${esc(t.texto)} ${t.horaAlarma ? `<span class="tarea-hora-tag">⏰ ${esc(t.horaAlarma)}</span>` : ''}</span>
+            <span class="tarea-text">${esc(t.texto)}</span>
           </div>
         `).join('')}
       </div>
@@ -1802,7 +1550,6 @@ function migrarDatos(d,v){
     p.comentarios.forEach(c=>{if(!c.id)c.id=uid();if(!c.fecha)c.fecha=p.id;if(!c.autor)c.autor='';});
     if(!Array.isArray(p.tareas))p.tareas=[];
     p.tareas.forEach(t=>{if(!t.id)t.id=uid();if(!t.autor)t.autor='';});
-    if(!Array.isArray(p.dosis))p.dosis=[];
     if(!p.timeline)p.timeline=[];
     if(!p.checklists)p.checklists={};
     if(!p.fotosCount)p.fotosCount=0;
@@ -2303,100 +2050,6 @@ function verFotoGrande(id){
 }
 
 /* ============================================================
-   DOSIS
-============================================================ */
-function abrirModalDosis(pacienteId){
-  const p = data.pacientes.find(x=>String(x.id)===String(pacienteId));
-  if(!p)return;
-  document.getElementById('dosisPacienteId').value = pacienteId;
-  document.getElementById('dosisMedicamento').value='';
-  document.getElementById('dosisUltima').value='';
-  renderizarDosisPaciente(pacienteId);
-  abrirModal('modalDosis');
-}
-function renderizarDosisPaciente(pacienteId){
-  const p = data.pacientes.find(x=>String(x.id)===String(pacienteId));
-  if(!p)return;
-  if(!Array.isArray(p.dosis))p.dosis=[];
-  const cont = document.getElementById('dosisLista');
-  if(p.dosis.length===0){cont.innerHTML='<p class="text-muted text-center">Sin medicación registrada</p>';return;}
-  cont.innerHTML = p.dosis.map((d,i)=>{
-    const freq = d.frecuenciaHoras||8;
-    const ultima = d.ultimaDosis||Date.now();
-    const proxima = ultima + freq*60*60*1000;
-    const ahora = Date.now();
-    const restanteMs = proxima-ahora;
-    const restanteH = restanteMs/3600000;
-    let label, cls;
-    if(restanteMs<0){label='⚠️ ATRASADA';cls='';}
-    else if(restanteH<1){label=`⏱ ${Math.round(restanteMs/60000)} min`;cls='';}
-    else{label=`⏱ ${restanteH.toFixed(1)}h`;cls='ok';}
-    return `
-      <div class="dosis-item">
-        <div class="d-nombre">${esc(d.medicamento)}</div>
-        <div class="d-info">Cada ${freq}h · Última: ${esc(formatHora(ultima))}</div>
-        <div class="d-proxima ${cls}">Próxima: ${esc(formatHora(proxima))} · ${label}</div>
-        <div style="text-align:right;margin-top:4px;display:flex;gap:6px;justify-content:flex-end;">
-          <button class="btn-task" onclick="marcarDosisAhora('${pacienteId}',${i})">✅ Administrada ahora</button>
-          <button class="btn-task" onclick="eliminarDosis('${pacienteId}',${i})" style="color:var(--danger);">🗑️ Quitar</button>
-        </div>
-      </div>
-    `;
-  }).join('');
-}
-function marcarDosisAhora(pacienteId, idx){
-  const p = data.pacientes.find(x=>String(x.id)===String(pacienteId));
-  if(!p || !Array.isArray(p.dosis) || !p.dosis[idx])return;
-  p.dosis[idx].ultimaDosis = Date.now();
-  guardarEnLocalStorage();
-  renderizarDosisPaciente(pacienteId);
-  renderizarSalas();
-  comprobarAlarmasPendientes();
-}
-function eliminarDosis(pacienteId, idx){
-  const p = data.pacientes.find(x=>String(x.id)===String(pacienteId));
-  if(!p || !Array.isArray(p.dosis))return;
-  p.dosis.splice(idx,1);
-  guardarEnLocalStorage();
-  renderizarDosisPaciente(pacienteId);
-  renderizarSalas();
-  comprobarAlarmasPendientes();
-}
-function añadirDosis(){
-  const id = document.getElementById('dosisPacienteId').value;
-  const p = data.pacientes.find(x=>String(x.id)===String(id));
-  if(!p)return;
-  const med = document.getElementById('dosisMedicamento').value.trim();
-  const freq = Number(document.getElementById('dosisFrecuencia').value);
-  const ultimaStr = document.getElementById('dosisUltima').value;
-  
-  if(!med){alert('Indica el medicamento');return;}
-  
-  let ultimaTimestamp = Date.now();
-  if(ultimaStr) {
-    const parsedDate = new Date(ultimaStr).getTime();
-    if(!isNaN(parsedDate)) {
-      ultimaTimestamp = parsedDate;
-    }
-  }
-
-  if(!Array.isArray(p.dosis))p.dosis=[];
-  p.dosis.push({
-    id: uid(),
-    medicamento: med,
-    frecuenciaHoras: freq,
-    ultimaDosis: ultimaTimestamp
-  });
-  
-  guardarEnLocalStorage();
-  document.getElementById('dosisMedicamento').value='';
-  document.getElementById('dosisUltima').value='';
-  renderizarDosisPaciente(id);
-  renderizarSalas();
-  comprobarAlarmasPendientes();
-}
-
-/* ============================================================
    CHECKLIST TÁCTIL Y PERSONALIZABLE POR DIAGNÓSTICO
 ============================================================ */
 const PLANTILLAS_CHECKLIST_DEFAULT = {
@@ -2780,13 +2433,6 @@ async function generarEpicrisis(){
       });
       y+=3;
     }
-    if(p.dosis && p.dosis.length>0){
-      line('MEDICACIÓN',{size:12,bold:true});
-      p.dosis.forEach(d=>{
-        line(`${d.medicamento} - cada ${d.frecuenciaHoras}h - última: ${formatHora(d.ultimaDosis)}`,{size:9.5,indent:2});
-      });
-      y+=3;
-    }
     if(incluirFotos){
       const fotos = getFotosPaciente(id);
       if(fotos.length>0){
@@ -2877,7 +2523,6 @@ window.addEventListener('DOMContentLoaded', async () => {
   cargarPerfil();
   cargarConfigGitHub();
   cargarEstadoDashboard();
-  actualizarBotonNotificaciones();
 
   const vinoConConfig = comprobarConfigHashGitHub();
   const huboSincronizacion = comprobarSincronizacionURL();
@@ -2896,13 +2541,10 @@ window.addEventListener('DOMContentLoaded', async () => {
   toggleCampoCama();
   aplicarModoSoloLecturaUI();
 
-  comprobarAlarmasPendientes();
-  setInterval(() => comprobarAlarmasPendientes(), 30000);
 });
 
 document.addEventListener('visibilitychange', () => {
   if (document.visibilityState === 'visible') {
-    comprobarAlarmasPendientes();
     if (tieneConfigLecturaGitHub() && !ghSubiendo) {
       descargarDesdeGitHub(false);
     }
@@ -2925,7 +2567,6 @@ function renderizarTodo(){
   if(document.getElementById('tab-estadisticas') && document.getElementById('tab-estadisticas').classList.contains('active'))renderizarStats();
   actualizarTimestampUI();
   aplicarModoSoloLecturaUI();
-  comprobarAlarmasPendientes();
 }
 
 function actualizarContadores(){
@@ -2973,18 +2614,13 @@ function renderizarTareasGlobales(){
     return;
   }
 
-  const ahora = Date.now();
   cont.innerHTML = items.map(({paciente, tarea, idx})=>{
     const ubic = paciente.cama ? `${paciente.sala} C${paciente.cama}` : paciente.sala;
-    const vencida = tarea.horaAlarma && (tarea.alarmaTimestamp || calcularTimestampAlarmaHoy(tarea.horaAlarma)) <= ahora;
-    const tagAlarma = tarea.horaAlarma
-      ? `<span class="tarea-hora-tag ${vencida?'vencida':''}">⏰ ${esc(tarea.horaAlarma)}</span>`
-      : '';
     return `
       <div class="tarea-item" style="padding:8px 4px;border-bottom:1px solid var(--border);">
         <input type="checkbox" onchange="toggleTareaPaciente('${paciente.id}',${idx})">
         <span class="tarea-text" onclick="toggleTareaPaciente('${paciente.id}',${idx})">
-          <strong>${esc(paciente.nombre||'Anónimo')}</strong> <span style="font-size:11px;color:var(--primary-dark);">(${esc(ubic)})</span>: ${esc(tarea.texto)} ${tagAlarma}
+          <strong>${esc(paciente.nombre||'Anónimo')}</strong> <span style="font-size:11px;color:var(--primary-dark);">(${esc(ubic)})</span>: ${esc(tarea.texto)}
         </span>
       </div>
     `;
@@ -3062,15 +2698,6 @@ function filtrarPacientes(){
         const pac = data.pacientes.find(x=>String(x.id)===String(pid));
         if(!pac || !(pac.tareas||[]).some(t=>!t.completado))match=false;
       }
-      if(fx==='dosis'){
-        const pid = item.getAttribute('data-paciente-id');
-        const pac = data.pacientes.find(x=>String(x.id)===String(pid));
-        if(!pac)match=false;
-        else{
-          const est = getEstadoDosisPaciente(pac);
-          if(est.vencidas===0 && est.proximas===0)match=false;
-        }
-      }
       if(fx==='fotos'){
         const pid = item.getAttribute('data-paciente-id');
         const pac = data.pacientes.find(x=>String(x.id)===String(pid));
@@ -3092,7 +2719,6 @@ function renderizarSalas(){
   const contenedor = document.getElementById('salasContenedor');
   if(!contenedor)return;
   const orden = document.getElementById('ordenSalasSelect')?.value || 'cama';
-  const ahora = Date.now();
   contenedor.innerHTML = '';
   if(!listadoSalas.includes('Cuerpo de Guardia')){listadoSalas.push('Cuerpo de Guardia');guardarSalas();}
   listadoSalas.forEach(sala=>{
@@ -3128,11 +2754,9 @@ function renderizarSalas(){
         const estadoClass = getEstadoItemClasses(p);
         const tareasPend = (p.tareas||[]).filter(t=>!t.completado);
         const tareasPendientes = tareasPend.length;
-        const tieneAlarmaVencida = tareasPend.some(t => t.horaAlarma && (t.alarmaTimestamp || calcularTimestampAlarmaHoy(t.horaAlarma)) <= ahora);
         const numComentarios = (p.comentarios||[]).length;
         const fotos = getFotosPaciente(p.id);
         const numFotos = fotos.length;
-        const dosisInfo = getEstadoDosisPaciente(p);
         const ubicacionCompleta = p.cama ? `C${p.cama}` : '';
         const dxMostrar = getDiagnosticoMostrar(p);
         const dxLabel = p.operado && p.diagnosticoOperatorio
@@ -3151,12 +2775,6 @@ function renderizarSalas(){
         const fotosBadge = numFotos>0
           ? `<span class="badge badge-foto" onclick="abrirModalFotos('${p.id}')">📸 ${numFotos}</span>`
           : '';
-        const dosisBadge = dosisInfo.textoBadge
-          ? `<span class="badge ${dosisInfo.claseBadge}" onclick="abrirModalDosis('${p.id}')">${esc(dosisInfo.textoBadge)}</span>`
-          : '';
-        const alarmaBadge = tieneAlarmaVencida
-          ? `<span class="badge badge-alarma-vencida" onclick="abrirModalTareas('${p.id}')">⏰ ALARMA</span>`
-          : '';
         const fotosMiniHtml = numFotos>0
           ? `<div class="fotos-mini">${fotos.slice(0,4).map(f=>`<img class="foto-mini" src="${f.dataUrl}" onclick="abrirModalFotos('${p.id}')">`).join('')}</div>`
           : '';
@@ -3167,10 +2785,8 @@ function renderizarSalas(){
               ${p.operado?'✅':''}
               ${p.pendienteOperar?'⚡':''}
               ${p.fallecido?'💔':''}
-              ${alarmaBadge}
               ${comentariosBadge}
               ${fotosBadge}
-              ${dosisBadge}
               ${tareasPendientes>0?`<span class="badge badge-tipo" style="cursor:pointer;" onclick="abrirModalTareas('${p.id}')">📋 ${tareasPendientes}</span>`:''}
             </div>
             ${hcHtml}
@@ -3199,7 +2815,6 @@ function renderizarSalas(){
             <div class="extra-actions-panel" id="extra-actions-${p.id}">
               <button type="button" class="btn-action" onclick="abrirModalFotos('${p.id}')" title="Fotos">📸 Fotos</button>
               <button type="button" class="btn-action" onclick="abrirTimeline('${p.id}')" title="Timeline">🕐 Evolución</button>
-              <button type="button" class="btn-action" onclick="abrirModalDosis('${p.id}')" title="Medicación">💊 Medicación</button>
               <button type="button" class="btn-action" onclick="abrirEpicrisis('${p.id}')" title="Epicrisis">🖨️ Epicrisis</button>
               ${!p.egresado && !p.fallecido?`<button type="button" class="btn-action danger-soft" onclick="marcarFallecido('${p.id}')" title="Marcar fallecido">💔 Fallecido</button>`:''}
               <button type="button" class="btn-action" onclick="alternarEgreso('${p.id}')" title="${p.egresado?'Restaurar':'Egresar'}">${p.egresado?'↩️ Restaurar':'🚪 Egresar'}</button>
@@ -3363,7 +2978,6 @@ function guardarPaciente(e){
     comentariosOperacion:null,
     tareas:[...tareasTemporales],
     comentarios:[...comentariosTemporales],
-    dosis:[],
     timeline:[],
     checklists:{},
     fotosCount:0
@@ -3405,7 +3019,6 @@ function prepararEdicion(id){
   renderizarComentariosEnModalPaciente(p.id);
   document.getElementById('pNuevoComentario').value = '';
   document.getElementById('pNuevaTarea').value = '';
-  document.getElementById('pNuevaTareaHora').value = '';
   setCollapsibleState('secComentariosBody','secComentariosArrow',(p.comentarios||[]).length>0);
   setCollapsibleState('secTareasBody','secTareasArrow',(p.tareas||[]).length>0);
   toggleCampoCama();
@@ -3467,7 +3080,6 @@ function resetFormulario(){
   comentariosTemporales = [];
   document.getElementById('pListaTareas').innerHTML = '';
   document.getElementById('pNuevaTarea').value = '';
-  document.getElementById('pNuevaTareaHora').value = '';
   document.getElementById('pNuevoComentario').value = '';
   document.getElementById('pComentariosHistorial').innerHTML = '<div class="comentario-vacio">Sin comentarios previos</div>';
   document.getElementById('pNombre').value = '';
@@ -3640,7 +3252,7 @@ function eliminarComentarioDesdeModal(pid,cid){
 }
 
 /* ============================================================
-   TAREAS (CON SOPORTE DE HORA DE ALARMA)
+   TAREAS
 ============================================================ */
 function getTareasPaciente(pid){
   const p = data.pacientes.find(p=>String(p.id)===String(pid));
@@ -3654,17 +3266,13 @@ function guardarTareasPaciente(pid,tareas){
 }
 function añadirTareaPaciente(){
   const input = document.getElementById('pNuevaTarea');
-  const inputHora = document.getElementById('pNuevaTareaHora');
   const txt = input.value.trim();
-  const horaAlarma = inputHora ? inputHora.value : '';
   if(!txt)return;
   const nuevaTareaObj = {
     id: uid(),
     texto: txt,
     completado: false,
-    autor: perfil.nombre || 'Anónimo',
-    horaAlarma: horaAlarma || null,
-    alarmaTimestamp: horaAlarma ? calcularTimestampAlarmaHoy(horaAlarma) : null
+    autor: perfil.nombre || 'Anónimo'
   };
   const editId = document.getElementById('editPacienteId').value;
   if(editId){
@@ -3673,12 +3281,10 @@ function añadirTareaPaciente(){
     tareas.push(nuevaTareaObj);
     guardarTareasPaciente(pid,tareas);
     input.value = '';
-    if(inputHora) inputHora.value = '';
     renderizarTareasEnModalPaciente(pid);
   } else {
     tareasTemporales.push(nuevaTareaObj);
     input.value = '';
-    if(inputHora) inputHora.value = '';
     renderizarTareasTemporales();
   }
 }
@@ -3687,7 +3293,7 @@ function renderizarTareasTemporales(){
   if(tareasTemporales.length===0){c.innerHTML='<p style="font-size:12px;color:var(--text-light);">No hay tareas añadidas.</p>';return;}
   c.innerHTML = tareasTemporales.map((t,i)=>`
     <div class="tarea-item" style="padding:4px 0;border-bottom:1px solid var(--border);">
-      <span class="tarea-text">${esc(t.texto)} ${t.horaAlarma ? `<span class="tarea-hora-tag">⏰ ${esc(t.horaAlarma)}</span>` : ''}</span>
+      <span class="tarea-text">${esc(t.texto)}</span>
       <button class="btn-task" type="button" onclick="eliminarTareaTemporal(${i})" style="color:var(--danger);">🗑️</button>
     </div>
   `).join('');
@@ -3705,7 +3311,7 @@ function renderizarTareasEnModalPaciente(pid){
   if(tareas.length===0){c.innerHTML='<p style="font-size:12px;color:var(--text-light);">No hay tareas añadidas.</p>';return;}
   c.innerHTML = tareas.map((t,i)=>`
     <div class="tarea-item" style="padding:4px 0;border-bottom:1px solid var(--border);">
-      <span class="tarea-text">${esc(t.texto)} ${t.horaAlarma ? `<span class="tarea-hora-tag">⏰ ${esc(t.horaAlarma)}</span>` : ''}</span>
+      <span class="tarea-text">${esc(t.texto)}</span>
       <button class="btn-task" type="button" onclick="eliminarTareaExistente('${pid}',${i})" style="color:var(--danger);">🗑️</button>
     </div>
   `).join('');
@@ -3716,7 +3322,6 @@ function abrirModalTareas(pid){
   document.getElementById('modalTareasTitulo').textContent = `📋 Tareas - ${p.nombre||'Paciente'}`;
   document.getElementById('modalTareasPacienteId').value = pid;
   document.getElementById('modalNuevaTarea').value = '';
-  document.getElementById('modalNuevaTareaHora').value = '';
   renderizarModalTareas(pid);
   abrirModal('modalVerTareas');
 }
@@ -3724,24 +3329,17 @@ function renderizarModalTareas(pid){
   const tareas = getTareasPaciente(pid);
   const c = document.getElementById('modalTareasLista');
   if(tareas.length===0){c.innerHTML='<p style="text-align:center;color:var(--text-light);padding:12px;">Sin tareas pendientes</p>';return;}
-  const ahora = Date.now();
-  c.innerHTML = tareas.map((t,i)=>{
-    const vencida = !t.completado && t.horaAlarma && (t.alarmaTimestamp || calcularTimestampAlarmaHoy(t.horaAlarma)) <= ahora;
-    const tagAlarma = t.horaAlarma ? `<span class="tarea-hora-tag ${vencida?'vencida':''}">⏰ ${esc(t.horaAlarma)}</span>` : '';
-    return `
+  c.innerHTML = tareas.map((t,i)=>`
       <div class="tarea-item ${t.completado?'completada':''}">
         <input type="checkbox" ${t.completado?'checked':''} onchange="toggleTareaPaciente('${pid}',${i})">
-        <span class="tarea-text" onclick="toggleTareaPaciente('${pid}',${i})">${esc(t.texto)} ${tagAlarma}</span>
+        <span class="tarea-text" onclick="toggleTareaPaciente('${pid}',${i})">${esc(t.texto)}</span>
         <button class="btn-task" type="button" onclick="eliminarTareaExistenteDesdeModal('${pid}',${i})" style="color:var(--danger);">🗑️</button>
       </div>
-    `;
-  }).join('');
+    `).join('');
 }
 function añadirTareaDesdeModal(){
   const input = document.getElementById('modalNuevaTarea');
-  const inputHora = document.getElementById('modalNuevaTareaHora');
   const txt = input.value.trim();
-  const horaAlarma = inputHora ? inputHora.value : '';
   if(!txt)return;
   const pid = document.getElementById('modalTareasPacienteId').value;
   const tareas = getTareasPaciente(pid);
@@ -3749,13 +3347,10 @@ function añadirTareaDesdeModal(){
     id: uid(),
     texto: txt,
     completado: false,
-    autor: perfil.nombre || 'Anónimo',
-    horaAlarma: horaAlarma || null,
-    alarmaTimestamp: horaAlarma ? calcularTimestampAlarmaHoy(horaAlarma) : null
+    autor: perfil.nombre || 'Anónimo'
   });
   guardarTareasPaciente(pid,tareas);
   input.value = '';
-  if(inputHora) inputHora.value = '';
   renderizarModalTareas(pid);
 }
 function toggleTareaPaciente(pid,i){
@@ -3891,7 +3486,7 @@ function agregarPendiente(e){
     estado:'ingreso_anterior', reporte:'de cuidado', tipo:'Urgencia',
     egresado:false, operado:false, fallecido:false, pendienteOperar:true,
     cirugiaRealizada:null, diagnosticoOperatorio:null, comentariosOperacion:null,
-    tareas:[], comentarios:[], dosis:[], timeline:[], checklists:{}, fotosCount:0
+    tareas:[], comentarios:[], timeline:[], checklists:{}, fotosCount:0
   };
   data.pacientes.push(nuevoPaciente);
   let texto = nombre;
@@ -4387,49 +3982,73 @@ function generarPDFInforme(){
     line('PENDIENTES A OPERAR:',{size:12,bold:true,color:[0,95,138]});
     const pend = data.pendientes.filter(i=>!i.completado);
     if(pend.length===0)line('- Sin pendientes.',{size:10,indent:3,color:[100,116,139]});
-    else pend.forEach((i,n)=>{line(`${n+1}. ${i.texto}`,{size:10,indent:3});});
+    else pend.forEach((i,n)=>line(`${n+1}. ${i.texto}`,{size:10,indent:3}));
     y += 3;
 
     line('RECADOS:',{size:12,bold:true,color:[0,95,138]});
     if(data.recados.length===0)line('- Sin recados.',{size:10,indent:3,color:[100,116,139]});
     else data.recados.forEach((i,n)=>{
-      const est = i.completado ? '[Resuelto]' : '[Pendiente]';
+      const est = i.completado ? '[RESUELTO]' : '[PENDIENTE]';
       const cond = i.conducta ? ` - Conducta: ${i.conducta}` : '';
       line(`${n+1}. ${est} ${i.texto}${cond}`,{size:10,indent:3});
     });
+    y += 3;
 
-    doc.save(`Informe_Guardia_${new Date().toISOString().slice(0,10)}.pdf`);
-    const menu = document.getElementById('fabMenu');
-    if(menu && menu.style.display==='flex')toggleFabMenu();
-  }catch(e){console.error(e);alert('Error generando PDF: '+e.message);}
+    line('FALLECIDOS:',{size:12,bold:true,color:[0,95,138]});
+    const fal = data.pacientes.filter(p=>p.fallecido===true);
+    if(fal.length===0)line('- Sin fallecidos.',{size:10,indent:3,color:[100,116,139]});
+    else fal.forEach((p,i)=>line(`${i+1}. ${p.nombre||'Anónimo'} (${p.sala}) - ${getDiagnosticoMostrar(p)}`,{size:10,indent:3}));
+
+    const fechaArchivo = new Date().toISOString().slice(0,10);
+    doc.save(`Informe_Guardia_${fechaArchivo}.pdf`);
+  }catch(err){console.error(err);alert('Error generando PDF: '+err.message);}
+  const menu = document.getElementById('fabMenu');
+  if(menu && menu.style.display==='flex')toggleFabMenu();
 }
 
 /* ============================================================
-   DRAG & DROP
+   DRAG & DROP SALAS
 ============================================================ */
-let dragSrcIndex = null;
 function initDragDrop(){
   const items = document.querySelectorAll('.sala-item-drag');
+  let dragSrc = null;
   items.forEach(item=>{
-    item.addEventListener('dragstart',function(e){dragSrcIndex=Number(this.dataset.index);this.classList.add('dragging');e.dataTransfer.effectAllowed='move';});
-    item.addEventListener('dragend',function(){this.classList.remove('dragging');items.forEach(i=>i.classList.remove('drag-over'));});
-    item.addEventListener('dragover',function(e){e.preventDefault();return false;});
+    item.addEventListener('dragstart',function(e){dragSrc=this;this.classList.add('dragging');e.dataTransfer.effectAllowed='move';e.dataTransfer.setData('text/html',this.innerHTML);});
+    item.addEventListener('dragover',function(e){e.preventDefault();e.dataTransfer.dropEffect='move';});
     item.addEventListener('drop',function(e){
-      e.stopPropagation();
-      const targetIndex = Number(this.dataset.index);
-      if(dragSrcIndex!==null && dragSrcIndex!==targetIndex){
-        const moved = listadoSalas.splice(dragSrcIndex,1)[0];
-        listadoSalas.splice(targetIndex,0,moved);
+      e.preventDefault();
+      if(dragSrc!==this){
+        const srcIdx = Number(dragSrc.dataset.index);
+        const tgtIdx = Number(this.dataset.index);
+        const [moved] = listadoSalas.splice(srcIdx,1);
+        listadoSalas.splice(tgtIdx,0,moved);
         guardarSalas();
         renderizarTodo();
       }
-      return false;
     });
+    item.addEventListener('dragend',function(){this.classList.remove('dragging');});
   });
 }
-if('serviceWorker' in navigator){
-  window.addEventListener('load',()=>{navigator.serviceWorker.register('./sw.js').catch(e=>console.log('SW:',e));});
-}
+
+/* ============================================================
+   TECLADO MÓVIL EN MODALES
+============================================================ */
+document.addEventListener('focusin', e=>{
+  if(e.target.closest('.modal-content') && (e.target.tagName==='INPUT'||e.target.tagName==='TEXTAREA'||e.target.tagName==='SELECT')){
+    document.body.classList.add('keyboard-open');
+    setTimeout(()=>e.target.scrollIntoView({behavior:'smooth',block:'center'}),300);
+  }
+});
+document.addEventListener('focusout', e=>{
+  if(e.target.closest('.modal-content')){
+    setTimeout(()=>{
+      const active = document.activeElement;
+      if(!active || !active.closest('.modal-content') || (active.tagName!=='INPUT' && active.tagName!=='TEXTAREA' && active.tagName!=='SELECT')){
+        document.body.classList.remove('keyboard-open');
+      }
+    },150);
+  }
+});
 </script>
 </body>
 </html>
