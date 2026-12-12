@@ -65,14 +65,14 @@
         ],
         "checklists": {
           "dx_policontuso": {
-            "0": true,
-            "1": true,
-            "2": true,
-            "3": true,
-            "NPO (ayuno)": true,
-            "Consentimiento firmado": true,
-            "Laboratorio pre-op": true,
-            "Reserva de sangre": true
+            "0": false,
+            "1": false,
+            "2": false,
+            "3": false,
+            "NPO (ayuno)": false,
+            "Consentimiento firmado": false,
+            "Laboratorio pre-op": false,
+            "Reserva de sangre": false
           }
         },
         "fotosCount": 0
@@ -82,5 +82,5 @@
     "recados": [],
     "guardiaInicio": 1797029170865
   },
-  "actualizadoEn": 1797113347561
+  "actualizadoEn": 1797113353443
 }
