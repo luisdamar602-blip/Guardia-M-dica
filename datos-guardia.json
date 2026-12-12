@@ -48,8 +48,10 @@
           "dx_policontuso": {
             "0": true,
             "1": true,
+            "2": true,
             "NPO (ayuno)": true,
-            "Consentimiento firmado": true
+            "Consentimiento firmado": true,
+            "Laboratorio pre-op": true
           }
         },
         "fotosCount": 0
@@ -59,5 +61,5 @@
     "recados": [],
     "guardiaInicio": 1797120646761
   },
-  "actualizadoEn": 1797120701910
+  "actualizadoEn": 1797120705310
 }
