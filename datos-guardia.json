@@ -89,14 +89,22 @@
         "tipo": "Urgencia",
         "egresado": false,
         "operado": false,
-        "fallecido": false,
+        "fallecido": true,
         "pendienteOperar": false,
         "cirugiaRealizada": null,
         "diagnosticoOperatorio": null,
         "comentariosOperacion": null,
         "tareas": [],
         "comentarios": [],
-        "timeline": [],
+        "timeline": [
+          {
+            "id": "4a8cc1ab-69e3-40a1-b9ef-b7360fc8caca",
+            "tipo": "cambio",
+            "fecha": 1797121679559,
+            "texto": "Marcado como fallecido",
+            "autor": "LuisDamar Martínez Hevia"
+          }
+        ],
         "checklists": {
           "dx_apendicitis_aguda": {}
         },
@@ -161,5 +169,5 @@
     "recados": [],
     "guardiaInicio": 1797120646761
   },
-  "actualizadoEn": 1797121676761
+  "actualizadoEn": 1797121680261
 }
