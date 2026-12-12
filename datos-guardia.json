@@ -47,8 +47,7 @@
         "checklists": {
           "dx_policontuso": {
             "1": false,
-            "6": false,
-            "Consentimiento informado": false
+            "6": false
           },
           "alta": {},
           "preop": {},
@@ -113,5 +112,5 @@
     "recados": [],
     "guardiaInicio": 1797120646761
   },
-  "actualizadoEn": 1797121359211
+  "actualizadoEn": 1797121361945
 }
