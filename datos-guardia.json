@@ -24,7 +24,7 @@
         "cama": null,
         "diagnostico": "Policontuso",
         "sala": "Polivalente",
-        "estado": "ingresado",
+        "estado": "observacion",
         "reporte": "de cuidado",
         "tipo": "Urgencia",
         "egresado": false,
@@ -45,5 +45,5 @@
     "recados": [],
     "guardiaInicio": 1797122218794
   },
-  "actualizadoEn": 1797123381398
+  "actualizadoEn": 1797123394176
 }
