@@ -22,9 +22,9 @@
         "edad": null,
         "sexo": null,
         "cama": null,
-        "diagnostico": "Policontuso",
+        "diagnostico": "OIM x Bridas",
         "sala": "Polivalente",
-        "estado": "observacion",
+        "estado": "ingresado",
         "reporte": "de cuidado",
         "tipo": "Urgencia",
         "egresado": false,
@@ -36,7 +36,15 @@
         "comentariosOperacion": null,
         "tareas": [],
         "comentarios": [],
-        "timeline": [],
+        "timeline": [
+          {
+            "id": "b6acad20-f117-4f5c-8cb2-a848c390da7c",
+            "tipo": "cambio",
+            "fecha": 1797123441758,
+            "texto": "Ingresado desde Observación (Dx: OIM x Bridas; Gravedad: de cuidado) · Dx previo: Policontuso",
+            "autor": "LuisDamar Martínez Hevia"
+          }
+        ],
         "checklists": {},
         "fotosCount": 0
       }
@@ -45,5 +53,5 @@
     "recados": [],
     "guardiaInicio": 1797122218794
   },
-  "actualizadoEn": 1797123394176
+  "actualizadoEn": 1797123442461
 }
