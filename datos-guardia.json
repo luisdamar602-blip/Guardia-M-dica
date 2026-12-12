@@ -43,6 +43,14 @@
             "horaAlarma": "16:51",
             "alarmaTimestamp": 1797108660000,
             "completadoFecha": 1797113382658
+          },
+          {
+            "id": "7346389a-9b25-4eb0-b057-991599b6c36d",
+            "texto": "Jrkrkt",
+            "completado": false,
+            "autor": "LuisDamar Martínez Hevia",
+            "horaAlarma": "17:11",
+            "alarmaTimestamp": 1797109860000
           }
         ],
         "comentarios": [],
@@ -92,5 +100,5 @@
     "recados": [],
     "guardiaInicio": 1797029170865
   },
-  "actualizadoEn": 1797113383360
+  "actualizadoEn": 1797113400652
 }
