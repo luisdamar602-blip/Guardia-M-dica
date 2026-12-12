@@ -30,7 +30,7 @@
         "egresado": false,
         "operado": false,
         "fallecido": false,
-        "pendienteOperar": false,
+        "pendienteOperar": true,
         "cirugiaRealizada": null,
         "diagnosticoOperatorio": null,
         "comentariosOperacion": null,
@@ -43,15 +43,31 @@
             "fecha": 1797123441758,
             "texto": "Ingresado desde Observación (Dx: OIM x Bridas; Gravedad: de cuidado) · Dx previo: Policontuso",
             "autor": "LuisDamar Martínez Hevia"
+          },
+          {
+            "id": "01d25856-0c0a-43a7-b5e3-e7a076f9eb69",
+            "tipo": "cambio",
+            "fecha": 1797123449858,
+            "texto": "Marcado para operar",
+            "autor": "LuisDamar Martínez Hevia"
           }
         ],
         "checklists": {},
         "fotosCount": 0
       }
     ],
-    "pendientes": [],
+    "pendientes": [
+      {
+        "id": "6c9ce497-3d78-4905-a0b7-23d8bd461ec7",
+        "texto": "Anónimo - Polivalente (Sin cama): OIM x Bridas",
+        "sala": "Polivalente",
+        "cama": null,
+        "completado": false,
+        "pacienteId": "1797123380695"
+      }
+    ],
     "recados": [],
     "guardiaInicio": 1797122218794
   },
-  "actualizadoEn": 1797123442461
+  "actualizadoEn": 1797123450561
 }
