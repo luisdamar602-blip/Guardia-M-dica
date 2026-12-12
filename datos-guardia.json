@@ -104,6 +104,33 @@
         "tareas": [],
         "comentarios": [],
         "timeline": [],
+        "checklists": {
+          "dx_policontuso": {}
+        },
+        "fotosCount": 0
+      },
+      {
+        "id": "1797121566945",
+        "nombre": "Anónimo",
+        "historiaClinica": null,
+        "edad": null,
+        "sexo": null,
+        "cama": null,
+        "diagnostico": "Colecistitis aguda",
+        "sala": "UCI-E",
+        "estado": "ingresado",
+        "reporte": "de cuidado",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": false,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [],
+        "comentarios": [],
+        "timeline": [],
         "checklists": {},
         "fotosCount": 0
       }
@@ -112,5 +139,5 @@
     "recados": [],
     "guardiaInicio": 1797120646761
   },
-  "actualizadoEn": 1797121373079
+  "actualizadoEn": 1797121567647
 }
