@@ -38,7 +38,7 @@
           {
             "id": "7579e7c3-dad3-4f6e-98fa-4e8b9e06e784",
             "texto": "Valoración clínica",
-            "completado": true,
+            "completado": false,
             "autor": "LuisDamar Martínez Hevia",
             "horaAlarma": "16:51",
             "alarmaTimestamp": 1797108660000,
@@ -73,7 +73,10 @@
             "Consentimiento firmado": false,
             "Laboratorio pre-op": false,
             "Reserva de sangre": false
-          }
+          },
+          "preop": {},
+          "postop": {},
+          "alta": {}
         },
         "fotosCount": 0
       }
@@ -82,5 +85,5 @@
     "recados": [],
     "guardiaInicio": 1797029170865
   },
-  "actualizadoEn": 1797113353443
+  "actualizadoEn": 1797113375144
 }
