@@ -14,10 +14,43 @@
   ],
   "data": {
     "_v": 9,
-    "pacientes": [],
+    "pacientes": [
+      {
+        "id": "1797120677660",
+        "nombre": "Anónimo",
+        "historiaClinica": null,
+        "edad": null,
+        "sexo": null,
+        "cama": null,
+        "diagnostico": "Policontuso",
+        "sala": "Cuerpo de Guardia",
+        "estado": "ingresado",
+        "reporte": "de cuidado",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": false,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [
+          {
+            "id": "14b41f2d-1b69-41d9-bc39-f44305e0eecb",
+            "texto": "Hhkk",
+            "completado": false,
+            "autor": "LuisDamar Martínez Hevia"
+          }
+        ],
+        "comentarios": [],
+        "timeline": [],
+        "checklists": {},
+        "fotosCount": 0
+      }
+    ],
     "pendientes": [],
     "recados": [],
     "guardiaInicio": 1797120646761
   },
-  "actualizadoEn": 1797120647594
+  "actualizadoEn": 1797120678368
 }
