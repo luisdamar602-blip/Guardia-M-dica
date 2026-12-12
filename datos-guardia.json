@@ -45,7 +45,8 @@
         "comentarios": [],
         "timeline": [],
         "checklists": {
-          "dx_policontuso": {}
+          "dx_policontuso": {},
+          "alta": {}
         },
         "fotosCount": 0
       }
@@ -54,5 +55,5 @@
     "recados": [],
     "guardiaInicio": 1797120646761
   },
-  "actualizadoEn": 1797120730692
+  "actualizadoEn": 1797120739732
 }
