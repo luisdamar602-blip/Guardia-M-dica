@@ -46,8 +46,20 @@
         "timeline": [],
         "checklists": {
           "dx_policontuso": {
-            "1": false,
-            "6": false
+            "0": true,
+            "1": true,
+            "2": true,
+            "3": true,
+            "4": true,
+            "5": true,
+            "6": true,
+            "Hto": true,
+            "Parcial de orina": true,
+            "Rx de Tórax PA": true,
+            "U/S FAST": true,
+            "Analgesia": true,
+            "Hoja de Observación": true,
+            "Evolutivos": true
           },
           "alta": {},
           "preop": {},
@@ -131,7 +143,9 @@
         "tareas": [],
         "comentarios": [],
         "timeline": [],
-        "checklists": {},
+        "checklists": {
+          "dx_colecistitis_aguda": {}
+        },
         "fotosCount": 0
       }
     ],
@@ -139,5 +153,5 @@
     "recados": [],
     "guardiaInicio": 1797120646761
   },
-  "actualizadoEn": 1797121567647
+  "actualizadoEn": 1797121602080
 }
