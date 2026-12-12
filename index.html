@@ -341,10 +341,14 @@ textarea{resize:vertical;min-height:50px;font-family:inherit}
   <div class="modal-content">
     <span class="modal-close" onclick="cerrarModal('modalGuiaRapida')">&times;</span>
     <h2>❓ Guía Rápida de Herramientas</h2>
-    <div style="font-size:13px;line-height:1.5;color:var(--text);display:flex;flex-direction:column;gap:10px;">
+    <div style="font-size:13px;line-height:1.5;color:var(--text);display:flex;flex-direction:column;gap:10px;max-height:65vh;overflow-y:auto;padding-right:4px;">
       <div style="background:#f8fafc;padding:10px;border-radius:8px;border:1px solid var(--border);">
         <strong>📥 Añadir Paciente / Pendiente / Recado:</strong><br>
-        Toca el botón azul <strong>+</strong> abajo a la derecha para ingresar un paciente nuevo, apuntar un pendiente quirúrgico o generar el informe por WhatsApp.
+        Toca el botón azul <strong>+</strong> abajo a la derecha para ingresar un paciente nuevo, apuntar un pendiente quirúrgico, registrar un recado de guardia o generar el informe por WhatsApp.
+      </div>
+      <div style="background:#f8fafc;padding:10px;border-radius:8px;border:1px solid var(--border);">
+        <strong>🔍 Ingresar desde Observación (en 🧰 Más):</strong><br>
+        En pacientes en <strong>Observación</strong>, abre <strong>🧰 Más → 🏥 Ingresar</strong> para pasarlos a ingresado manteniendo o cambiando su diagnóstico, modificando su gravedad (reporte) y ajustando sala o cama.
       </div>
       <div style="background:#f8fafc;padding:10px;border-radius:8px;border:1px solid var(--border);">
         <strong>📋 Tareas Pendientes:</strong><br>
@@ -357,6 +361,18 @@ textarea{resize:vertical;min-height:50px;font-family:inherit}
       <div style="background:#f8fafc;padding:10px;border-radius:8px;border:1px solid var(--border);">
         <strong>🩺 Pase de Visita (Ronda):</strong><br>
         Usa el botón <strong>🩺 Ronda</strong> en la pantalla principal para pasar visita cama por cama viendo notas y tareas pendientes.
+      </div>
+      <div style="background:#f8fafc;padding:10px;border-radius:8px;border:1px solid var(--border);">
+        <strong>🩸 Cirugía y Post-operatorio:</strong><br>
+        Usa <strong>🩸 Operar</strong> en el paciente (o marca un pendiente quirúrgico) para registrar cirugía realizada, diagnóstico operatorio, cambios de gravedad o ubicación y notas post-operatorias.
+      </div>
+      <div style="background:#f8fafc;padding:10px;border-radius:8px;border:1px solid var(--border);">
+        <strong>🖨️ Epicrisis, Fotos y Evolución (en 🧰 Más):</strong><br>
+        Desde <strong>🧰 Más</strong> puedes abrir <strong>📸 Fotos</strong>, <strong>🕐 Evolución</strong> (historial cronológico), <strong>🖨️ Epicrisis</strong> (exportar PDF clínico con evolución, checklists y fotos), marcar fallecido, egresar o borrar.
+      </div>
+      <div style="background:#f8fafc;padding:10px;border-radius:8px;border:1px solid var(--border);">
+        <strong>☁️ Sincronización GitHub y 🔐 Backup Cifrado:</strong><br>
+        En la barra superior usa <strong>☁️ GitHub</strong> para descargar/subir datos de la guardia, <strong>⚙️ Salas</strong> para administrar salas, y <strong>⋯ Más</strong> para exportar/restaurar backups cifrados o generar informes PDF.
       </div>
     </div>
     <button class="btn-main mt-8" onclick="cerrarModal('modalGuiaRapida')">Entendido</button>
@@ -854,11 +870,17 @@ textarea{resize:vertical;min-height:50px;font-family:inherit}
 <div class="modal-overlay" id="modalChecklist" onclick="cerrarModalAfuera(event,'modalChecklist')">
   <div class="modal-content">
     <span class="modal-close" onclick="cerrarModal('modalChecklist')">&times;</span>
-    <h2 id="modalChecklistTitulo">📋 Checklist Personalizable</h2>
+    <h2 id="modalChecklistTitulo">📋 Checklist</h2>
     <input type="hidden" id="checklistPacienteId">
     <div id="checklistDxBanner" style="font-size:12px;background:#e0f2fe;color:#0369a1;padding:8px 10px;border-radius:8px;margin-bottom:10px;font-weight:600;"></div>
-    <p style="font-size:11px;color:var(--text-light);margin:0 0 8px 0;">
-      👆 Toca cualquier punto para marcarlo como completado. Los puntos que añadas o quites se guardarán automáticamente para futuros pacientes con este diagnóstico.
+    <select id="checklistPlantilla" onchange="renderizarChecklist()">
+      <option value="diagnostico">🩺 Checklist según Diagnóstico (Personalizable)</option>
+      <option value="preop">🏥 Pre-operatorio</option>
+      <option value="postop">🩸 Post-operatorio</option>
+      <option value="alta">🚪 Alta médica</option>
+    </select>
+    <p style="font-size:11px;color:var(--text-light);margin:-4px 0 8px 0;">
+      👆 Toca cualquier punto para marcarlo como completado. Los cambios que hagas en la lista se guardarán para futuros pacientes con este diagnóstico.
     </p>
     <div id="checklistContenido" style="border:1px solid var(--border);border-radius:8px;padding:4px 8px;background:#fff;margin-bottom:10px;"></div>
     <div class="add-tarea-row">
@@ -866,7 +888,7 @@ textarea{resize:vertical;min-height:50px;font-family:inherit}
       <button type="button" class="btn-main btn-sm" onclick="añadirItemChecklist()">➕ Añadir</button>
     </div>
     <div style="display:flex;justify-content:space-between;align-items:center;margin-top:8px;">
-      <button type="button" class="btn-task" onclick="restaurarPlantillaChecklist()" style="font-size:11px;color:var(--text-light);">↺ Restaurar lista sugerida</button>
+      <button type="button" class="btn-task" onclick="restaurarPlantillaChecklist()" style="font-size:11px;color:var(--text-light);">↺ Restaurar lista por defecto</button>
     </div>
     <button class="btn-main mt-8" onclick="cerrarModal('modalChecklist')">Listo / Cerrar</button>
   </div>
@@ -912,6 +934,43 @@ textarea{resize:vertical;min-height:50px;font-family:inherit}
     <input type="password" id="restorePassword" placeholder="Contraseña del backup">
     <button class="btn-main btn-warning" onclick="importarCifrado()">📥 Seleccionar archivo</button>
     <input type="file" id="fileInputCifrado" accept=".json" style="display:none" onchange="procesarImportacionCifrada(event)">
+  </div>
+</div>
+
+<!-- MODAL: INGRESAR DESDE OBSERVACIÓN -->
+<div class="modal-overlay" id="modalIngresarObservacion" onclick="cerrarModalAfuera(event,'modalIngresarObservacion')">
+  <div class="modal-content">
+    <span class="modal-close" onclick="cerrarModal('modalIngresarObservacion')">&times;</span>
+    <h2>🏥 Ingresar desde Observación</h2>
+    <input type="hidden" id="obsIngresarPacienteId">
+    <p id="obsIngresarPacienteInfo" style="font-size:12px;color:var(--text-light);margin-bottom:10px;"></p>
+
+    <label style="font-size:12px;font-weight:600;color:var(--text);display:block;margin-bottom:4px;">Diagnóstico de ingreso (mantener o cambiar)</label>
+    <input type="text" id="obsNuevoDiagnostico" placeholder="Diagnóstico del paciente" required>
+
+    <label style="font-size:12px;font-weight:600;color:var(--text);display:block;margin-bottom:4px;">Gravedad / Reporte</label>
+    <select id="obsNuevaGravedad">
+      <option value="de cuidado">De cuidado</option>
+      <option value="grave estable">Grave estable</option>
+      <option value="grave">Grave</option>
+      <option value="critico">Crítico</option>
+    </select>
+
+    <div class="form-row">
+      <div>
+        <label style="font-size:12px;font-weight:600;color:var(--text);display:block;margin-bottom:4px;">Sala</label>
+        <select id="obsNuevaSala" onchange="toggleCampoCamaObservacion()" style="margin-bottom:0;"></select>
+      </div>
+      <div id="obsCamaWrapper">
+        <label style="font-size:12px;font-weight:600;color:var(--text);display:block;margin-bottom:4px;">Cama</label>
+        <input type="number" id="obsNuevaCama" placeholder="Nº cama" min="1" style="margin-bottom:0;">
+      </div>
+    </div>
+
+    <div class="form-row" style="margin-top:12px;">
+      <button type="button" class="btn-main" onclick="confirmarIngresoObservacion()">✅ Confirmar Ingreso</button>
+      <button type="button" class="btn-main btn-danger" onclick="cerrarModal('modalIngresarObservacion')">Cancelar</button>
+    </div>
   </div>
 </div>
 
@@ -2046,8 +2105,14 @@ function verFotoGrande(id){
 /* ============================================================
    CHECKLIST TÁCTIL Y PERSONALIZABLE POR DIAGNÓSTICO
 ============================================================ */
+const PLANTILLAS_CHECKLIST_DEFAULT = {
+  preop: ['NPO (ayuno)','Consentimiento firmado','Laboratorio pre-op','Reserva de sangre','Valoración anestesia','Marcado quirúrgico'],
+  postop: ['Control del dolor','Revisión herida','Drenajes funcionando','Movilización precoz','Tolerancia oral','Signos de infección'],
+  alta: ['Receta médica','Cita control','Informe entregado','Curas indicadas','Signos de alarma explicados']
+};
+
 const PLANTILLAS_POR_DIAGNOSTICO_BASE = {
-  'apendicitis': ['NPO (ayuno)','Hidratación IV','Antibiótico profiláctico','Hemograma y coagulación','Consentimiento informado firmado','Valoración por Anestesia'],
+  'apendicitis': ['NPO (ayuno)','Hidratación IV','Antibiótico profiláctico pre-op','Hemograma y coagulación','Consentimiento informado firmado','Valoración por Anestesia'],
   'colecistitis': ['NPO (ayuno)','Analgesia y antiespasmódico','Antibioticoterapia IV','Perfil hepático y amilasa','Ecografía abdominal revisada','Consentimiento informado firmado'],
   'obstruccion': ['NPO (ayuno)','Sonda nasogástrica (SNG) a caída libre','Sonda vesical + control de diuresis','Reposición hidroelectrolítica IV','Ionograma y gasometría','Rx abdomen / TAC revisado'],
   'hernia': ['NPO (ayuno)','Intentar reducción suave (si no hay estrangulación)','Analgesia IV','Analítica + Coagulación + ECG','Consentimiento informado firmado','Valoración por Anestesia'],
@@ -2079,7 +2144,7 @@ function normalizarClaveDiagnostico(dx){
 function obtenerItemsPorDiagnostico(dx){
   const clave = 'dx_' + normalizarClaveDiagnostico(dx);
   const guardadas = obtenerPlantillasGuardadas();
-  if(Array.isArray(guardadas[clave])){
+  if(Array.isArray(guardadas[clave]) && guardadas[clave].length > 0){
     return [...guardadas[clave]];
   }
   const dxNorm = normalizarClaveDiagnostico(dx);
@@ -2088,7 +2153,18 @@ function obtenerItemsPorDiagnostico(dx){
       return [...lista];
     }
   }
-  return [];
+  return [...PLANTILLAS_CHECKLIST_DEFAULT.preop];
+}
+
+function obtenerItemsChecklistActual(p, tipo){
+  if(tipo === 'diagnostico'){
+    return obtenerItemsPorDiagnostico(getDiagnosticoMostrar(p));
+  }
+  const guardadas = obtenerPlantillasGuardadas();
+  if(Array.isArray(guardadas[tipo]) && guardadas[tipo].length > 0){
+    return [...guardadas[tipo]];
+  }
+  return [...(PLANTILLAS_CHECKLIST_DEFAULT[tipo] || [])];
 }
 
 function abrirChecklist(pacienteId){
@@ -2096,6 +2172,7 @@ function abrirChecklist(pacienteId){
   if(!p)return;
   document.getElementById('checklistPacienteId').value = pacienteId;
   document.getElementById('modalChecklistTitulo').textContent = '📋 Checklist - '+(p.nombre||'Paciente');
+  document.getElementById('checklistPlantilla').value = 'diagnostico';
   renderizarChecklist();
   abrirModal('modalChecklist');
 }
@@ -2105,21 +2182,26 @@ function renderizarChecklist(){
   const p = data.pacientes.find(x=>String(x.id)===String(id));
   if(!p)return;
   if(!p.checklists)p.checklists={};
+  const tipo = document.getElementById('checklistPlantilla').value;
   const dxActual = getDiagnosticoMostrar(p);
-  const claveStorage = 'dx_' + normalizarClaveDiagnostico(dxActual);
+  const claveStorage = tipo === 'diagnostico' ? ('dx_' + normalizarClaveDiagnostico(dxActual)) : tipo;
 
   const bannerDx = document.getElementById('checklistDxBanner');
   if(bannerDx){
-    bannerDx.style.display = 'block';
-    bannerDx.textContent = `🩺 Diagnóstico activo: ${dxActual}`;
+    if(tipo === 'diagnostico'){
+      bannerDx.style.display = 'block';
+      bannerDx.textContent = `🩺 Diagnóstico activo: ${dxActual}`;
+    } else {
+      bannerDx.style.display = 'none';
+    }
   }
 
   if(!p.checklists[claveStorage]) p.checklists[claveStorage] = {};
-  const items = obtenerItemsPorDiagnostico(dxActual);
+  const items = obtenerItemsChecklistActual(p, tipo);
   const cont = document.getElementById('checklistContenido');
 
   if(items.length === 0){
-    cont.innerHTML = '<p class="text-center text-muted" style="padding:14px;font-size:13px;">Lista vacía para este diagnóstico. Añade tus puntos personalizados abajo.</p>';
+    cont.innerHTML = '<p class="text-center text-muted" style="padding:14px;font-size:13px;">Lista vacía. Añade un punto abajo.</p>';
     return;
   }
 
@@ -2133,7 +2215,7 @@ function renderizarChecklist(){
           <div class="chk-box-visual">${checkChar}</div>
           <span class="chk-texto">${esc(it)}</span>
         </div>
-        <button type="button" class="chk-del-btn" onclick="eliminarItemChecklist('${id}', ${i})" title="Quitar de esta plantilla">✕</button>
+        <button type="button" class="chk-del-btn" onclick="eliminarItemChecklist('${id}', '${tipo}', ${i})" title="Quitar de esta plantilla">✕</button>
       </div>
     `;
   }).join('');
@@ -2163,10 +2245,11 @@ function añadirItemChecklist(){
   const p = data.pacientes.find(x=>String(x.id)===String(id));
   if(!p) return;
 
+  const tipo = document.getElementById('checklistPlantilla').value;
   const dxActual = getDiagnosticoMostrar(p);
-  const claveStorage = 'dx_' + normalizarClaveDiagnostico(dxActual);
+  const claveStorage = tipo === 'diagnostico' ? ('dx_' + normalizarClaveDiagnostico(dxActual)) : tipo;
 
-  const itemsActuales = obtenerItemsPorDiagnostico(dxActual);
+  const itemsActuales = obtenerItemsChecklistActual(p, tipo);
   if(!itemsActuales.some(x => x.toLowerCase() === texto.toLowerCase())){
     itemsActuales.push(texto);
     guardarPlantillaPersonalizada(claveStorage, itemsActuales);
@@ -2175,13 +2258,13 @@ function añadirItemChecklist(){
   renderizarChecklist();
 }
 
-function eliminarItemChecklist(pacienteId, idx){
+function eliminarItemChecklist(pacienteId, tipo, idx){
   const p = data.pacientes.find(x=>String(x.id)===String(pacienteId));
   if(!p) return;
   const dxActual = getDiagnosticoMostrar(p);
-  const claveStorage = 'dx_' + normalizarClaveDiagnostico(dxActual);
+  const claveStorage = tipo === 'diagnostico' ? ('dx_' + normalizarClaveDiagnostico(dxActual)) : tipo;
 
-  const itemsActuales = obtenerItemsPorDiagnostico(dxActual);
+  const itemsActuales = obtenerItemsChecklistActual(p, tipo);
   const eliminado = itemsActuales[idx];
   itemsActuales.splice(idx, 1);
   guardarPlantillaPersonalizada(claveStorage, itemsActuales);
@@ -2198,8 +2281,9 @@ function restaurarPlantillaChecklist(){
   const id = document.getElementById('checklistPacienteId').value;
   const p = data.pacientes.find(x=>String(x.id)===String(id));
   if(!p) return;
+  const tipo = document.getElementById('checklistPlantilla').value;
   const dxActual = getDiagnosticoMostrar(p);
-  const claveStorage = 'dx_' + normalizarClaveDiagnostico(dxActual);
+  const claveStorage = tipo === 'diagnostico' ? ('dx_' + normalizarClaveDiagnostico(dxActual)) : tipo;
 
   const mapa = obtenerPlantillasGuardadas();
   delete mapa[claveStorage];
@@ -2339,6 +2423,81 @@ function formatearPacientePDF(p, n){
 }
 
 /* ============================================================
+   INGRESAR PACIENTE DESDE OBSERVACIÓN
+============================================================ */
+function toggleCampoCamaObservacion(){
+  const sala = document.getElementById('obsNuevaSala')?.value || '';
+  const wrap = document.getElementById('obsCamaWrapper');
+  if(!wrap) return;
+  wrap.style.display = SALAS_SIN_CAMA.includes(sala) ? 'none' : 'block';
+}
+
+function abrirModalIngresarObservacion(pacienteId){
+  const p = data.pacientes.find(x=>String(x.id)===String(pacienteId));
+  if(!p) return;
+  document.getElementById('obsIngresarPacienteId').value = p.id;
+  document.getElementById('obsIngresarPacienteInfo').textContent =
+    `Paciente: ${p.nombre||'Anónimo'} · Actual: ${p.sala}${p.cama?' C'+p.cama:''} · Gravedad: ${p.reporte||'de cuidado'}`;
+  document.getElementById('obsNuevoDiagnostico').value = p.diagnostico || '';
+  document.getElementById('obsNuevaGravedad').value = p.reporte || 'de cuidado';
+
+  const selSala = document.getElementById('obsNuevaSala');
+  selSala.innerHTML = '';
+  listadoSalas.forEach(s=>{
+    const opt = document.createElement('option');
+    opt.value = s;
+    opt.textContent = s;
+    selSala.appendChild(opt);
+  });
+  selSala.value = listadoSalas.includes(p.sala) ? p.sala : (listadoSalas[0]||'');
+  document.getElementById('obsNuevaCama').value = p.cama || '';
+  toggleCampoCamaObservacion();
+  abrirModal('modalIngresarObservacion');
+}
+
+function confirmarIngresoObservacion(){
+  const id = document.getElementById('obsIngresarPacienteId').value;
+  const p = data.pacientes.find(x=>String(x.id)===String(id));
+  if(!p) return;
+
+  const nuevoDx = (document.getElementById('obsNuevoDiagnostico').value || '').trim();
+  if(!nuevoDx){ alert('El diagnóstico es obligatorio.'); return; }
+
+  const nuevaGravedad = document.getElementById('obsNuevaGravedad').value || p.reporte || 'de cuidado';
+  const nuevaSala = document.getElementById('obsNuevaSala').value || p.sala;
+  const sinCama = SALAS_SIN_CAMA.includes(nuevaSala);
+  const nuevaCama = sinCama ? null : ((document.getElementById('obsNuevaCama').value || '').trim() || null);
+
+  const dxAnterior = p.diagnostico || '';
+  const gravAnterior = p.reporte || 'de cuidado';
+  const ubAnterior = `${p.sala}${p.cama?' C'+p.cama:''}`;
+  const ubNueva = `${nuevaSala}${nuevaCama?' C'+nuevaCama:''}`;
+
+  p.estado = 'ingresado';
+  p.diagnostico = nuevoDx;
+  p.reporte = nuevaGravedad;
+  p.sala = nuevaSala;
+  p.cama = nuevaCama;
+  registrarUsoTermino(FRECUENCIA_DX_KEY, nuevoDx);
+
+  let detalleCambio = `Ingresado desde Observación (Dx: ${nuevoDx}; Gravedad: ${nuevaGravedad})`;
+  if(dxAnterior && dxAnterior !== nuevoDx){
+    detalleCambio += ` · Dx previo: ${dxAnterior}`;
+  }
+  if(gravAnterior !== nuevaGravedad){
+    detalleCambio += ` · Gravedad previa: ${gravAnterior}`;
+  }
+  if(ubAnterior !== ubNueva){
+    detalleCambio += ` · Ubicación: ${ubAnterior} → ${ubNueva}`;
+  }
+  addTimeline(p, 'cambio', detalleCambio);
+
+  guardarEnLocalStorage();
+  renderizarTodo();
+  cerrarModal('modalIngresarObservacion');
+}
+
+/* ============================================================
    EPICRISIS (PDF)
 ============================================================ */
 async function abrirEpicrisis(pacienteId){
@@ -2395,12 +2554,28 @@ async function generarEpicrisis(){
       y+=3;
     }
     if(p.checklists && Object.keys(p.checklists).length>0){
-      line('CHECKLISTS',{size:12,bold:true});
+      const etiquetasChecklist = {
+        preop: 'Checklist Pre-operatorio',
+        postop: 'Checklist Post-operatorio',
+        alta: 'Checklist de Alta'
+      };
+      const lineasChecklist = [];
       Object.entries(p.checklists).forEach(([clave,items])=>{
-        const hechos = Object.values(items).filter(Boolean).length;
-        line(`${clave.toUpperCase()}: ${hechos} ítems completados`,{size:9.5,indent:2});
+        if(!items || typeof items !== 'object') return;
+        const hechos = Object.entries(items)
+          .filter(([k,v]) => Boolean(v) && isNaN(Number(k)))
+          .map(([k]) => k);
+        const totalMarcados = hechos.length > 0 ? hechos.length : Object.values(items).filter(Boolean).length;
+        if(totalMarcados > 0){
+          const etiqueta = etiquetasChecklist[clave] || (clave.startsWith('dx_') ? `Diagnóstico (${clave.slice(3).replace(/_/g,' ')})` : clave.replace(/_/g,' '));
+          lineasChecklist.push(`${etiqueta}: ${totalMarcados} ítems completados`);
+        }
       });
-      y+=3;
+      if(lineasChecklist.length > 0){
+        line('CHECKLISTS',{size:12,bold:true});
+        lineasChecklist.forEach(txt=>line(txt,{size:9.5,indent:2}));
+        y+=3;
+      }
     }
     if(incluirFotos){
       const fotos = getFotosPaciente(id);
@@ -2782,6 +2957,7 @@ function renderizarSalas(){
               <button type="button" class="btn-action" onclick="toggleExtraActions('${p.id}')" title="Más opciones">🧰 Más</button>
             </div>
             <div class="extra-actions-panel" id="extra-actions-${p.id}">
+              ${p.estado==='observacion' && !p.egresado && !p.fallecido?`<button type="button" class="btn-action primary-soft" onclick="abrirModalIngresarObservacion('${p.id}')" title="Ingresar desde observación">🏥 Ingresar</button>`:''}
               <button type="button" class="btn-action" onclick="abrirModalFotos('${p.id}')" title="Fotos">📸 Fotos</button>
               <button type="button" class="btn-action" onclick="abrirTimeline('${p.id}')" title="Timeline">🕐 Evolución</button>
               <button type="button" class="btn-action" onclick="abrirEpicrisis('${p.id}')" title="Epicrisis">🖨️ Epicrisis</button>
