@@ -14,44 +14,10 @@
   ],
   "data": {
     "_v": 9,
-    "pacientes": [
-      {
-        "id": "1797122154638",
-        "nombre": "Ghn",
-        "historiaClinica": null,
-        "edad": null,
-        "sexo": null,
-        "cama": null,
-        "diagnostico": "Policontuso",
-        "sala": "Polivalente",
-        "estado": "ingresado",
-        "reporte": "de cuidado",
-        "tipo": "Urgencia",
-        "egresado": false,
-        "operado": false,
-        "fallecido": false,
-        "pendienteOperar": false,
-        "cirugiaRealizada": null,
-        "diagnosticoOperatorio": null,
-        "comentariosOperacion": null,
-        "tareas": [],
-        "comentarios": [],
-        "timeline": [
-          {
-            "id": "a2eed0f7-0516-46f8-ba6d-af0324007274",
-            "tipo": "cambio",
-            "fecha": 1797122198049,
-            "texto": "Ingresado desde Observación (Dx: Policontuso; Gravedad: de cuidado)",
-            "autor": "LuisDamar Martínez Hevia"
-          }
-        ],
-        "checklists": {},
-        "fotosCount": 0
-      }
-    ],
+    "pacientes": [],
     "pendientes": [],
     "recados": [],
-    "guardiaInicio": 1797122119944
+    "guardiaInicio": 1797122218794
   },
-  "actualizadoEn": 1797122198752
+  "actualizadoEn": 1797122219587
 }
