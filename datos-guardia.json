@@ -46,7 +46,14 @@
           }
         ],
         "comentarios": [],
-        "dosis": [],
+        "dosis": [
+          {
+            "id": "2fc73ff8-bba8-45ec-9f38-beb0148a18c9",
+            "medicamento": "8tcotxot",
+            "frecuenciaHoras": 6,
+            "ultimaDosis": 1797108780000
+          }
+        ],
         "timeline": [
           {
             "id": "bc42fba7-5c15-42d3-99ee-9282c67a54e2",
@@ -64,5 +71,5 @@
     "recados": [],
     "guardiaInicio": 1797029170865
   },
-  "actualizadoEn": 1797112361414
+  "actualizadoEn": 1797112436177
 }
