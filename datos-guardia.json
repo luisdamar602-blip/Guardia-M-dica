@@ -14,72 +14,10 @@
   ],
   "data": {
     "_v": 9,
-    "pacientes": [
-      {
-        "id": "1797123380695",
-        "nombre": "Anónimo",
-        "historiaClinica": null,
-        "edad": null,
-        "sexo": null,
-        "cama": null,
-        "diagnostico": "OIM x Bridas",
-        "sala": "Polivalente",
-        "estado": "ingresado",
-        "reporte": "de cuidado",
-        "tipo": "Urgencia",
-        "egresado": false,
-        "operado": false,
-        "fallecido": false,
-        "pendienteOperar": true,
-        "cirugiaRealizada": null,
-        "diagnosticoOperatorio": null,
-        "comentariosOperacion": null,
-        "tareas": [],
-        "comentarios": [],
-        "timeline": [
-          {
-            "id": "b6acad20-f117-4f5c-8cb2-a848c390da7c",
-            "tipo": "cambio",
-            "fecha": 1797123441758,
-            "texto": "Ingresado desde Observación (Dx: OIM x Bridas; Gravedad: de cuidado) · Dx previo: Policontuso",
-            "autor": "LuisDamar Martínez Hevia"
-          },
-          {
-            "id": "01d25856-0c0a-43a7-b5e3-e7a076f9eb69",
-            "tipo": "cambio",
-            "fecha": 1797123449858,
-            "texto": "Marcado para operar",
-            "autor": "LuisDamar Martínez Hevia"
-          },
-          {
-            "id": "7f5dcb58-94cb-467a-bd9c-ec45eb3ebaa2",
-            "tipo": "operacion",
-            "fecha": 1797123483112,
-            "texto": "Operado: Apendicectomía — Dx Op: Apendicitis aguda",
-            "autor": "LuisDamar Martínez Hevia"
-          }
-        ],
-        "checklists": {},
-        "fotosCount": 0,
-        "comentariosOperatorio": null,
-        "operadoFecha": 1797123483111
-      }
-    ],
-    "pendientes": [
-      {
-        "id": "6c9ce497-3d78-4905-a0b7-23d8bd461ec7",
-        "texto": "Anónimo - Polivalente (Sin cama): OIM x Bridas",
-        "sala": "Polivalente",
-        "cama": null,
-        "completado": false,
-        "pacienteId": "1797123380695",
-        "cirugiaRealizada": "Apendicectomía",
-        "diagnosticoOperatorio": "Apendicitis aguda",
-        "comentariosOperatorio": null
-      }
-    ],
+    "pacientes": [],
+    "pendientes": [],
     "recados": [],
-    "guardiaInicio": 1797122218794
+    "guardiaInicio": 1797123503501
   },
-  "actualizadoEn": 1797123486439
+  "actualizadoEn": 1797123504252
 }
