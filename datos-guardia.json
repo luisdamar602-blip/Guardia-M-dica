@@ -14,10 +14,45 @@
   ],
   "data": {
     "_v": 9,
-    "pacientes": [],
-    "pendientes": [],
+    "pacientes": [
+      {
+        "id": "b57eca15-28d9-4d48-8af4-385aa8767628",
+        "nombre": "Djfj",
+        "historiaClinica": null,
+        "edad": null,
+        "sexo": null,
+        "cama": null,
+        "diagnostico": "Apendicitis aguda",
+        "sala": "SOP",
+        "estado": "ingreso_anterior",
+        "reporte": "de cuidado",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": true,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [],
+        "comentarios": [],
+        "timeline": [],
+        "checklists": {},
+        "fotosCount": 0
+      }
+    ],
+    "pendientes": [
+      {
+        "id": "b34400dc-1720-4c77-8a02-e59d97d58deb",
+        "texto": "Djfj (SOP): Apendicitis aguda",
+        "sala": "SOP",
+        "cama": null,
+        "completado": false,
+        "pacienteId": "b57eca15-28d9-4d48-8af4-385aa8767628"
+      }
+    ],
     "recados": [],
     "guardiaInicio": 1797123503501
   },
-  "actualizadoEn": 1797123504252
+  "actualizadoEn": 1797123523825
 }
