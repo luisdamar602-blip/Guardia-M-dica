@@ -50,10 +50,12 @@
             "1": true,
             "2": true,
             "3": true,
+            "4": true,
             "NPO (ayuno)": true,
             "Consentimiento firmado": true,
             "Laboratorio pre-op": true,
-            "Reserva de sangre": true
+            "Reserva de sangre": true,
+            "Valoración anestesia": true
           }
         },
         "fotosCount": 0
@@ -63,5 +65,5 @@
     "recados": [],
     "guardiaInicio": 1797120646761
   },
-  "actualizadoEn": 1797120707260
+  "actualizadoEn": 1797120708843
 }
