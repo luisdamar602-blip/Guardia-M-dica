@@ -63,7 +63,12 @@
             "autor": "LuisDamar Martínez Hevia"
           }
         ],
-        "checklists": {},
+        "checklists": {
+          "dx_policontuso": {
+            "0": true,
+            "NPO (ayuno)": true
+          }
+        },
         "fotosCount": 0
       }
     ],
@@ -71,5 +76,5 @@
     "recados": [],
     "guardiaInicio": 1797029170865
   },
-  "actualizadoEn": 1797112436177
+  "actualizadoEn": 1797113345744
 }
