@@ -14,10 +14,46 @@
   ],
   "data": {
     "_v": 9,
-    "pacientes": [],
+    "pacientes": [
+      {
+        "id": "1797112159218",
+        "nombre": "Fkigguf",
+        "historiaClinica": null,
+        "edad": null,
+        "sexo": null,
+        "cama": null,
+        "diagnostico": "Policontuso",
+        "sala": "Cuerpo de Guardia",
+        "estado": "ingresado",
+        "reporte": "de cuidado",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": false,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [
+          {
+            "id": "7579e7c3-dad3-4f6e-98fa-4e8b9e06e784",
+            "texto": "Valoración clínica",
+            "completado": false,
+            "autor": "LuisDamar Martínez Hevia",
+            "horaAlarma": "16:51",
+            "alarmaTimestamp": 1797108660000
+          }
+        ],
+        "comentarios": [],
+        "dosis": [],
+        "timeline": [],
+        "checklists": {},
+        "fotosCount": 0
+      }
+    ],
     "pendientes": [],
     "recados": [],
     "guardiaInicio": 1797029170865
   },
-  "actualizadoEn": 1797112086809
+  "actualizadoEn": 1797112159923
 }
