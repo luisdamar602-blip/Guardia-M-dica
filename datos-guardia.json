@@ -46,12 +46,10 @@
         "timeline": [],
         "checklists": {
           "dx_policontuso": {
-            "0": true,
             "1": true,
             "2": true,
             "3": true,
             "4": true,
-            "NPO (ayuno)": true,
             "Consentimiento firmado": true,
             "Laboratorio pre-op": true,
             "Reserva de sangre": true,
@@ -65,5 +63,5 @@
     "recados": [],
     "guardiaInicio": 1797120646761
   },
-  "actualizadoEn": 1797120708843
+  "actualizadoEn": 1797120713125
 }
