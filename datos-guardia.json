@@ -14,58 +14,10 @@
   ],
   "data": {
     "_v": 9,
-    "pacientes": [
-      {
-        "id": "b57eca15-28d9-4d48-8af4-385aa8767628",
-        "nombre": "Djfj",
-        "historiaClinica": null,
-        "edad": null,
-        "sexo": null,
-        "cama": null,
-        "diagnostico": "Apendicitis aguda",
-        "sala": "SOP",
-        "estado": "ingreso_anterior",
-        "reporte": "de cuidado",
-        "tipo": "Urgencia",
-        "egresado": false,
-        "operado": true,
-        "fallecido": false,
-        "pendienteOperar": false,
-        "cirugiaRealizada": "Apendicectomía",
-        "diagnosticoOperatorio": "Apendicitis Aguda Flegmonosa",
-        "comentariosOperacion": null,
-        "tareas": [],
-        "comentarios": [],
-        "timeline": [
-          {
-            "id": "cb75f680-f856-44da-a343-b2c10ac63d5e",
-            "tipo": "operacion",
-            "fecha": 1797123536642,
-            "texto": "Operado: Apendicectomía — Dx Op: Apendicitis Aguda Flegmonosa",
-            "autor": "LuisDamar Martínez Hevia"
-          }
-        ],
-        "checklists": {},
-        "fotosCount": 0,
-        "comentariosOperatorio": null,
-        "operadoFecha": 1797123536642
-      }
-    ],
-    "pendientes": [
-      {
-        "id": "b34400dc-1720-4c77-8a02-e59d97d58deb",
-        "texto": "Djfj (SOP): Apendicitis aguda",
-        "sala": "SOP",
-        "cama": null,
-        "completado": true,
-        "pacienteId": "b57eca15-28d9-4d48-8af4-385aa8767628",
-        "cirugiaRealizada": "Apendicectomía",
-        "diagnosticoOperatorio": "Apendicitis Aguda Flegmonosa",
-        "comentariosOperatorio": null
-      }
-    ],
+    "pacientes": [],
+    "pendientes": [],
     "recados": [],
-    "guardiaInicio": 1797123503501
+    "guardiaInicio": 1797123559809
   },
-  "actualizadoEn": 1797123537344
+  "actualizadoEn": 1797123560551
 }
