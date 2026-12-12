@@ -24,7 +24,7 @@
         "cama": null,
         "diagnostico": "Policontuso",
         "sala": "Polivalente",
-        "estado": "observacion",
+        "estado": "ingresado",
         "reporte": "de cuidado",
         "tipo": "Urgencia",
         "egresado": false,
@@ -36,7 +36,15 @@
         "comentariosOperacion": null,
         "tareas": [],
         "comentarios": [],
-        "timeline": [],
+        "timeline": [
+          {
+            "id": "a2eed0f7-0516-46f8-ba6d-af0324007274",
+            "tipo": "cambio",
+            "fecha": 1797122198049,
+            "texto": "Ingresado desde Observación (Dx: Policontuso; Gravedad: de cuidado)",
+            "autor": "LuisDamar Martínez Hevia"
+          }
+        ],
         "checklists": {},
         "fotosCount": 0
       }
@@ -45,5 +53,5 @@
     "recados": [],
     "guardiaInicio": 1797122119944
   },
-  "actualizadoEn": 1797122186074
+  "actualizadoEn": 1797122198752
 }
