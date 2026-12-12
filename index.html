@@ -128,7 +128,6 @@ header p{font-size:11px;color:var(--text-light);margin-top:2px}
 .badge-alarma-vencida{background:#fee2e2;color:#b91c1c;cursor:pointer;animation:pulseBadge 1.5s infinite}
 @keyframes pulseBadge{0%,100%{opacity:1}50%{opacity:.6}}
 
-/* BOTONES CON TEXTO CLARO PARA QUE TODOS LOS ENTIENDAN */
 .actions-right{display:flex;gap:5px;flex-wrap:wrap;margin-top:8px;justify-content:flex-start;align-items:center}
 .btn-action{background:#fff;border:1px solid var(--border);cursor:pointer;font-size:11px;font-weight:600;color:var(--text);padding:5px 8px;border-radius:7px;display:inline-flex;align-items:center;gap:4px;box-shadow:0 1px 2px rgba(0,0,0,.04);transition:all .15s}
 .btn-action:active{background:#e2e8f0;transform:scale(.96)}
@@ -346,7 +345,7 @@ textarea{resize:vertical;min-height:50px;font-family:inherit}
     <div class="more-menu-wrap">
       <button class="btn-icon outline" id="btnMoreMenu" onclick="toggleMoreMenu(event)">⋯ Más</button>
       <div class="more-menu-dropdown" id="moreMenuDropdown">
-        <button class="more-menu-item" onclick="closeMoreMenu();abrirGuíaRapida()">❓ Ayuda / Guía rápida</button>
+        <button class="more-menu-item" onclick="closeMoreMenu();abrirGuiaRapida()">❓ Ayuda / Guía rápida</button>
         <button class="more-menu-item" onclick="closeMoreMenu();generarPDFInforme()">📄 PDF Informe</button>
         <button class="more-menu-item" onclick="closeMoreMenu();abrirModal('modalBackupCifrado')">🔐 Backup cifrado</button>
         <button class="more-menu-item danger" onclick="closeMoreMenu();reiniciarGuardia()">🔄 Reiniciar guardia</button>
@@ -374,7 +373,7 @@ textarea{resize:vertical;min-height:50px;font-family:inherit}
       </div>
       <div style="background:#f8fafc;padding:10px;border-radius:8px;border:1px solid var(--border);">
         <strong>✅ Checklist por Diagnóstico:</strong><br>
-        Toca <strong>🧰 Más → ✅ Checklist</strong> en cualquier paciente. Toca cualquier fila para marcarla. Si añades o borras ítems, la app <strong>recuerda esa plantilla para ese diagnóstico</strong> automáticamente.
+        Toca <strong>✅ Checklist</strong> en cualquier paciente. Toca cualquier fila para marcarla. Si añades o borras ítems, la app <strong>recuerda esa plantilla para ese diagnóstico</strong> automáticamente.
       </div>
       <div style="background:#f8fafc;padding:10px;border-radius:8px;border:1px solid var(--border);">
         <strong>🩺 Pase de Visita (Ronda):</strong><br>
@@ -432,7 +431,7 @@ textarea{resize:vertical;min-height:50px;font-family:inherit}
   <button type="button" class="dash-toggle-btn" id="btnToggleDash" onclick="toggleDashboard()">
     <span id="dashToggleIcon">▾</span> Resumen de guardia
   </button>
-  <button type="button" class="dash-toggle-btn" style="color:var(--primary);" onclick="abrirGuíaRapida()">❓ ¿Cómo usar la app?</button>
+  <button type="button" class="dash-toggle-btn" style="color:var(--primary);" onclick="abrirGuiaRapida()">❓ ¿Cómo usar la app?</button>
 </div>
 <div class="dashboard-grid" id="dashboardGrid">
   <div class="dash-card"><div class="number" id="totalIngresos">0</div><div class="label">📥 Ingresos</div></div>
@@ -1066,7 +1065,6 @@ function registrarUsoTermino(key, texto){
   const limpio = String(texto).trim();
   if(!limpio) return;
   const mapa = obtenerMapaFrecuencias(key);
-  // Buscar coincidencia insensible a mayúsculas
   const claveExistente = Object.keys(mapa).find(k => k.toLowerCase() === limpio.toLowerCase());
   const claveFinal = claveExistente || limpio;
   mapa[claveFinal] = (mapa[claveFinal] || 0) + 1;
@@ -1165,7 +1163,7 @@ function insertarChip(inputId, texto){
   el.focus();
 }
 
-function abrirGuíaRapida(){
+function abrirGuiaRapida(){
   abrirModal('modalGuiaRapida');
 }
 
@@ -1290,7 +1288,6 @@ function comprobarAlarmasPendientes(forzarAviso = false){
   let hayNuevaAlarma = false;
 
   data.pacientes.filter(p => !p.egresado).forEach(p => {
-    // 1. Tareas con hora de alarma
     (p.tareas || []).forEach((t, idx) => {
       if(t.completado || !t.horaAlarma) return;
       const tsAlarma = t.alarmaTimestamp || calcularTimestampAlarmaHoy(t.horaAlarma);
@@ -1313,7 +1310,6 @@ function comprobarAlarmasPendientes(forzarAviso = false){
       }
     });
 
-    // 2. Dosis vencidas
     (p.dosis || []).forEach((d, idx) => {
       const freq = d.frecuenciaHoras || 8;
       const proxima = (d.ultimaDosis || ahora) + freq * 3600000;
@@ -1744,9 +1740,7 @@ function comprobarSincronizacionURL() {
       if (paquete && paquete.data && Array.isArray(paquete.salas)) {
         const fechaEnvio = paquete.t ? new Date(paquete.t).toLocaleTimeString('es-ES', {hour:'2-digit', minute:'2-digit'}) : '';
         
-        if (confirm(`📥 Se recibieron datos de guardia por WhatsApp (${fechaEnvio}).
-
-¿Deseas reemplazar los datos actuales con los recibidos?`)) {
+        if (confirm(`📥 Se recibieron datos de guardia por WhatsApp (${fechaEnvio}).\n\n¿Deseas reemplazar los datos actuales con los recibidos?`)) {
           listadoSalas = paquete.salas;
           data = migrarDatos(paquete.data, paquete.data._v || SCHEMA_VERSION);
           guardarSalas();
@@ -2100,8 +2094,7 @@ async function descargarDesdeGitHub(mostrarAlerta = false) {
     ghConfig.sha = json.sha;
     localStorage.setItem(GH_CONFIG_KEY, JSON.stringify(ghConfig));
 
-    const decoded = decodeURIComponent(escape(atob(json.content.replace(/
-/g, ''))));
+    const decoded = decodeURIComponent(escape(atob(json.content.replace(/\n/g, ''))));
     const paquete = JSON.parse(decoded);
 
     if (paquete && paquete.data && Array.isArray(paquete.salas)) {
@@ -2247,8 +2240,7 @@ async function procesarFoto(e){
   if(!file)return;
   try{
     const dataUrl = await comprimirImagen(file,1200,0.7);
-    const tipo = prompt('Tipo de foto:
-(evolucion / informe / lab / imagen / otro)','evolucion') || 'otro';
+    const tipo = prompt('Tipo de foto:\n(evolucion / informe / lab / imagen / otro)','evolucion') || 'otro';
     const titulo = prompt('Título de la foto (ej: Herida POD 1):','') || 'Sin título';
     const foto = {
       id: uid(),
@@ -2438,7 +2430,7 @@ function guardarPlantillaPersonalizada(clave, items){
 
 function normalizarClaveDiagnostico(dx){
   return String(dx || 'general').toLowerCase()
-    .normalize('NFD').replace(/[̀-ͯ]/g, '')
+    .normalize('NFD').replace(/[\u0300-\u036f]/g, '')
     .replace(/[^a-z0-9]+/g, '_')
     .replace(/^_|_$/g, '') || 'general';
 }
@@ -2703,9 +2695,8 @@ function limpiarTextoPDF(str){
     .replace(/[“”]/g, '"')
     .replace(/[‘’]/g, "'")
     .replace(/…/g, '...')
-    .replace(/[^	
- -~ -ÿ]/g, '')
-    .replace(/[ 	]+/g, ' ')
+    .replace(/[^\t\n\r -~\u00A0-\u00FF]/g, '')
+    .replace(/[ \t]+/g, ' ')
     .trim();
 }
 
@@ -4237,8 +4228,7 @@ function cambiarTab(tab){
    REINICIAR
 ============================================================ */
 function reiniciarGuardia(){
-  if(!confirm('⚠️ ¿REINICIAR la guardia?
-Se eliminarán TODOS los pacientes, pendientes y recados.'))return;
+  if(!confirm('⚠️ ¿REINICIAR la guardia?\nSe eliminarán TODOS los pacientes, pendientes y recados.'))return;
   if(!confirm('⚠️ Confirmación final: ¿Borrar todo?'))return;
   data = {_v:SCHEMA_VERSION,pacientes:[],pendientes:[],recados:[],guardiaInicio:Date.now()};
   guardarEnLocalStorage();
@@ -4272,118 +4262,73 @@ function abrirWhatsApp(texto){
 }
 function enviarInformeEntrante(){
   const fecha = new Date().toLocaleDateString('es-ES',{weekday:'long',year:'numeric',month:'long',day:'numeric'});
-  let t = `📋 *INFORME PARA GUARDIA ENTRANTE*
-📅 ${fecha}
-
-`;
+  let t = `📋 *INFORME PARA GUARDIA ENTRANTE*\n📅 ${fecha}\n\n`;
   const secciones = [
     {titulo:'POLIVALENTE',filtro:p=>!p.egresado&&p.sala==='Polivalente'},
     {titulo:'SOP',filtro:p=>!p.egresado&&p.sala==='SOP'},
     {titulo:'UCI-E',filtro:p=>!p.egresado&&p.sala==='UCI-E'}
   ];
   secciones.forEach(({titulo,filtro})=>{
-    t += `🏥 *${titulo}:*
-`;
+    t += `🏥 *${titulo}:*\n`;
     const lista = data.pacientes.filter(filtro);
-    if(lista.length===0)t += `• Sin pacientes.
-`;
-    else lista.forEach((p,i)=>t += formatearPacienteInline(p,i+1)+'
-');
-    t += `
-`;
+    if(lista.length===0)t += `• Sin pacientes.\n`;
+    else lista.forEach((p,i)=>t += formatearPacienteInline(p,i+1)+'\n');
+    t += `\n`;
   });
-  t += `⚡ *PENDIENTES A OPERAR:*
-`;
+  t += `⚡ *PENDIENTES A OPERAR:*\n`;
   const pend = data.pendientes.filter(i=>!i.completado);
-  if(pend.length===0)t += `• Sin pendientes.
-`;
-  else pend.forEach((i,n)=>{t += `${n+1}. ${i.texto}
-`;});
-  t += `
-📝 *RECADOS:*
-`;
-  if(data.recados.length===0)t += `• Sin recados.
-`;
+  if(pend.length===0)t += `• Sin pendientes.\n`;
+  else pend.forEach((i,n)=>{t += `${n+1}. ${i.texto}\n`;});
+  t += `\n📝 *RECADOS:*\n`;
+  if(data.recados.length===0)t += `• Sin recados.\n`;
   else data.recados.forEach((i,n)=>{
     const est = i.completado ? '✅' : '⏳';
     const cond = i.conducta ? ` — Conducta: ${i.conducta}` : '';
-    t += `${n+1}. ${est} ${i.texto}${cond}
-`;
+    t += `${n+1}. ${est} ${i.texto}${cond}\n`;
   });
-  t += `
---- FIN DEL INFORME ---`;
+  t += `\n--- FIN DEL INFORME ---`;
   abrirWhatsApp(t);
 }
 function enviarInformeGuardia(){
   const fecha = new Date().toLocaleDateString('es-ES',{weekday:'long',year:'numeric',month:'long',day:'numeric'});
-  let t = `🏥 *INFORME DE GUARDIA - CIRUGÍA GENERAL*
-📅 ${fecha}
-
-`;
-  t += `📥 *INGRESOS:*
-`;
+  let t = `🏥 *INFORME DE GUARDIA - CIRUGÍA GENERAL*\n📅 ${fecha}\n\n`;
+  t += `📥 *INGRESOS:*\n`;
   const ing = data.pacientes.filter(p=>!p.egresado&&p.estado==='ingresado');
-  if(ing.length===0)t += `• Sin ingresos.
-`;
-  else ing.forEach((p,i)=>t += formatearPacienteInline(p,i+1)+'
-');
-  t += `
-🩸 *OPERADOS:*
-`;
+  if(ing.length===0)t += `• Sin ingresos.\n`;
+  else ing.forEach((p,i)=>t += formatearPacienteInline(p,i+1)+'\n');
+  t += `\n🩸 *OPERADOS:*\n`;
   const ops = data.pacientes.filter(p=>p.operado&&!p.egresado);
-  if(ops.length===0)t += `• Sin pacientes operados.
-`;
+  if(ops.length===0)t += `• Sin pacientes operados.\n`;
   else ops.forEach((p,i)=>{
     const ub = p.cama?`${p.sala}, C${p.cama}`:p.sala;
-    t += `${i+1}. *${p.nombre||'Anónimo'}*
-   Cirugía: ${p.cirugiaRealizada||'N/A'}
-   Dx Op: ${p.diagnosticoOperatorio||'N/A'}
-   Ubicación: ${ub}
-`;
-    if(p.comentariosOperacion)t += `   Comentarios: ${p.comentariosOperacion}
-`;
+    t += `${i+1}. *${p.nombre||'Anónimo'}*\n   Cirugía: ${p.cirugiaRealizada||'N/A'}\n   Dx Op: ${p.diagnosticoOperatorio||'N/A'}\n   Ubicación: ${ub}\n`;
+    if(p.comentariosOperacion)t += `   Comentarios: ${p.comentariosOperacion}\n`;
   });
-  t += `
-`;
+  t += `\n`;
   ['Polivalente','SOP'].forEach(sala=>{
-    t += `🏥 *${sala.toUpperCase()}:*
-`;
+    t += `🏥 *${sala.toUpperCase()}:*\n`;
     const lista = data.pacientes.filter(p=>!p.egresado&&p.sala===sala);
-    if(lista.length===0)t += `• Sin pacientes.
-`;
-    else lista.forEach((p,i)=>t += formatearPacienteInline(p,i+1)+'
-');
-    t += `
-`;
+    if(lista.length===0)t += `• Sin pacientes.\n`;
+    else lista.forEach((p,i)=>t += formatearPacienteInline(p,i+1)+'\n');
+    t += `\n`;
   });
-  t += `⚡ *PENDIENTES A OPERAR:*
-`;
+  t += `⚡ *PENDIENTES A OPERAR:*\n`;
   const pend = data.pendientes.filter(i=>!i.completado);
-  if(pend.length===0)t += `• Sin pendientes.
-`;
-  else pend.forEach((i,n)=>t += `${n+1}. ${i.texto}
-`);
-  t += `
-📝 *RECADOS:*
-`;
-  if(data.recados.length===0)t += `• Sin recados.
-`;
+  if(pend.length===0)t += `• Sin pendientes.\n`;
+  else pend.forEach((i,n)=>t += `${n+1}. ${i.texto}\n`);
+  t += `\n📝 *RECADOS:*\n`;
+  if(data.recados.length===0)t += `• Sin recados.\n`;
   else data.recados.forEach((i,n)=>{
     const est = i.completado ? '✅' : '⏳';
     const cond = i.conducta ? ` — Conducta: ${i.conducta}` : '';
-    t += `${n+1}. ${est} ${i.texto}${cond}
-`;
+    t += `${n+1}. ${est} ${i.texto}${cond}\n`;
   });
-  t += `
-💔 *FALLECIDOS:*
-`;
+  t += `\n💔 *FALLECIDOS:*\n`;
   const fal = data.pacientes.filter(p=>p.fallecido===true);
-  if(fal.length===0)t += `• Sin fallecidos.
-`;
+  if(fal.length===0)t += `• Sin fallecidos.\n`;
   else fal.forEach((p,i)=>{
     const ub = p.cama?`${p.sala}, C${p.cama}`:p.sala;
-    t += `${i+1}. ${p.nombre||'Anónimo'} (${ub}) - ${getDiagnosticoMostrar(p)}
-`;
+    t += `${i+1}. ${p.nombre||'Anónimo'} (${ub}) - ${getDiagnosticoMostrar(p)}\n`;
   });
   abrirWhatsApp(t);
 }
@@ -4448,7 +4393,7 @@ function generarPDFInforme(){
     line('RECADOS:',{size:12,bold:true,color:[0,95,138]});
     if(data.recados.length===0)line('- Sin recados.',{size:10,indent:3,color:[100,116,139]});
     else data.recados.forEach((i,n)=>{
-      const est = i.completado ? '[RESUELTO]' : '[PENDIENTE]';
+      const est = i.completado ? '[Resuelto]' : '[Pendiente]';
       const cond = i.conducta ? ` - Conducta: ${i.conducta}` : '';
       line(`${n+1}. ${est} ${i.texto}${cond}`,{size:10,indent:3});
     });
@@ -4456,58 +4401,34 @@ function generarPDFInforme(){
     doc.save(`Informe_Guardia_${new Date().toISOString().slice(0,10)}.pdf`);
     const menu = document.getElementById('fabMenu');
     if(menu && menu.style.display==='flex')toggleFabMenu();
-  }catch(err){console.error(err);alert('Error generando PDF: '+err.message);}
+  }catch(e){console.error(e);alert('Error generando PDF: '+e.message);}
 }
 
 /* ============================================================
-   DRAG & DROP SALAS
+   DRAG & DROP
 ============================================================ */
+let dragSrcIndex = null;
 function initDragDrop(){
-  const cont = document.getElementById('listaSalasGestion');
-  if(!cont)return;
-  const items = cont.querySelectorAll('.sala-item-drag');
-  let dragged = null;
+  const items = document.querySelectorAll('.sala-item-drag');
   items.forEach(item=>{
-    item.addEventListener('dragstart',e=>{dragged=item;item.classList.add('dragging');e.dataTransfer.effectAllowed='move';});
-    item.addEventListener('dragend',()=>{item.classList.remove('dragging');dragged=null;});
-    item.addEventListener('dragover',e=>e.preventDefault());
-    item.addEventListener('drop',e=>{
-      e.preventDefault();
-      if(dragged && dragged!==item){
-        const from = parseInt(dragged.dataset.index);
-        const to = parseInt(item.dataset.index);
-        const mov = listadoSalas.splice(from,1)[0];
-        listadoSalas.splice(to,0,mov);
+    item.addEventListener('dragstart',function(e){dragSrcIndex=Number(this.dataset.index);this.classList.add('dragging');e.dataTransfer.effectAllowed='move';});
+    item.addEventListener('dragend',function(){this.classList.remove('dragging');items.forEach(i=>i.classList.remove('drag-over'));});
+    item.addEventListener('dragover',function(e){e.preventDefault();return false;});
+    item.addEventListener('drop',function(e){
+      e.stopPropagation();
+      const targetIndex = Number(this.dataset.index);
+      if(dragSrcIndex!==null && dragSrcIndex!==targetIndex){
+        const moved = listadoSalas.splice(dragSrcIndex,1)[0];
+        listadoSalas.splice(targetIndex,0,moved);
         guardarSalas();
         renderizarTodo();
       }
+      return false;
     });
   });
 }
-
-/* ============================================================
-   TECLADO MÓVIL
-============================================================ */
-(function(){
-  if(!window.visualViewport)return;
-  const vp = window.visualViewport;
-  const hInit = vp.height;
-  function check(){
-    const dif = hInit - vp.height;
-    if(dif>150)document.body.classList.add('keyboard-open');
-    else document.body.classList.remove('keyboard-open');
-  }
-  vp.addEventListener('resize',check);
-  vp.addEventListener('scroll',check);
-  document.addEventListener('focusin',e=>{
-    if(e.target.matches('.modal-content input,.modal-content textarea,.modal-content select')){
-      setTimeout(()=>e.target.scrollIntoView({behavior:'smooth',block:'center'}),300);
-    }
-  });
-})();
-
 if('serviceWorker' in navigator){
-  window.addEventListener('load',()=>{navigator.serviceWorker.register('./sw.js').catch(()=>{});});
+  window.addEventListener('load',()=>{navigator.serviceWorker.register('./sw.js').catch(e=>console.log('SW:',e));});
 }
 </script>
 </body>
