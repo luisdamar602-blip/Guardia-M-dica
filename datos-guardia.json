@@ -14,99 +14,10 @@
   ],
   "data": {
     "_v": 9,
-    "pacientes": [
-      {
-        "id": "1797112159218",
-        "nombre": "Fkigguf",
-        "historiaClinica": null,
-        "edad": null,
-        "sexo": null,
-        "cama": null,
-        "diagnostico": "Policontuso",
-        "sala": "Cuerpo de Guardia",
-        "estado": "ingresado",
-        "reporte": "de cuidado",
-        "tipo": "Urgencia",
-        "egresado": false,
-        "operado": false,
-        "fallecido": false,
-        "pendienteOperar": false,
-        "cirugiaRealizada": null,
-        "diagnosticoOperatorio": null,
-        "comentariosOperacion": null,
-        "tareas": [
-          {
-            "id": "7579e7c3-dad3-4f6e-98fa-4e8b9e06e784",
-            "texto": "Valoración clínica",
-            "completado": true,
-            "autor": "LuisDamar Martínez Hevia",
-            "horaAlarma": "16:51",
-            "alarmaTimestamp": 1797108660000,
-            "completadoFecha": 1797113382658
-          },
-          {
-            "id": "7346389a-9b25-4eb0-b057-991599b6c36d",
-            "texto": "Jrkrkt",
-            "completado": true,
-            "autor": "LuisDamar Martínez Hevia",
-            "horaAlarma": "17:11",
-            "alarmaTimestamp": 1797109860000,
-            "completadoFecha": 1797113480891
-          }
-        ],
-        "comentarios": [],
-        "dosis": [
-          {
-            "id": "2fc73ff8-bba8-45ec-9f38-beb0148a18c9",
-            "medicamento": "8tcotxot",
-            "frecuenciaHoras": 6,
-            "ultimaDosis": 1797108780000
-          }
-        ],
-        "timeline": [
-          {
-            "id": "bc42fba7-5c15-42d3-99ee-9282c67a54e2",
-            "tipo": "tarea",
-            "fecha": 1797112360710,
-            "texto": "Tarea completada: Valoración clínica",
-            "autor": "LuisDamar Martínez Hevia"
-          },
-          {
-            "id": "4f8ce6e0-07f0-4240-b8f8-34a6721a35f1",
-            "tipo": "tarea",
-            "fecha": 1797113382658,
-            "texto": "Tarea completada: Valoración clínica",
-            "autor": "LuisDamar Martínez Hevia"
-          },
-          {
-            "id": "c5b26a30-6a6b-4509-9217-049a5fec3740",
-            "tipo": "tarea",
-            "fecha": 1797113480891,
-            "texto": "Tarea completada: Jrkrkt",
-            "autor": "LuisDamar Martínez Hevia"
-          }
-        ],
-        "checklists": {
-          "dx_policontuso": {
-            "0": false,
-            "1": false,
-            "2": false,
-            "3": false,
-            "NPO (ayuno)": false,
-            "Consentimiento firmado": false,
-            "Laboratorio pre-op": false,
-            "Reserva de sangre": false
-          },
-          "preop": {},
-          "postop": {},
-          "alta": {}
-        },
-        "fotosCount": 0
-      }
-    ],
+    "pacientes": [],
     "pendientes": [],
     "recados": [],
-    "guardiaInicio": 1797029170865
+    "guardiaInicio": 1797120646761
   },
-  "actualizadoEn": 1797113481594
+  "actualizadoEn": 1797120647594
 }
