@@ -80,6 +80,33 @@
         "tareas": [],
         "comentarios": [],
         "timeline": [],
+        "checklists": {
+          "dx_apendicitis_aguda": {}
+        },
+        "fotosCount": 0
+      },
+      {
+        "id": "1797121075880",
+        "nombre": "Anónimo",
+        "historiaClinica": null,
+        "edad": null,
+        "sexo": null,
+        "cama": null,
+        "diagnostico": "Policontuso",
+        "sala": "Cuerpo de Guardia",
+        "estado": "ingresado",
+        "reporte": "de cuidado",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": false,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [],
+        "comentarios": [],
+        "timeline": [],
         "checklists": {},
         "fotosCount": 0
       }
@@ -88,5 +115,5 @@
     "recados": [],
     "guardiaInicio": 1797120646761
   },
-  "actualizadoEn": 1797121045538
+  "actualizadoEn": 1797121076583
 }
