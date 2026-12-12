@@ -854,17 +854,11 @@ textarea{resize:vertical;min-height:50px;font-family:inherit}
 <div class="modal-overlay" id="modalChecklist" onclick="cerrarModalAfuera(event,'modalChecklist')">
   <div class="modal-content">
     <span class="modal-close" onclick="cerrarModal('modalChecklist')">&times;</span>
-    <h2 id="modalChecklistTitulo">📋 Checklist</h2>
+    <h2 id="modalChecklistTitulo">📋 Checklist Personalizable</h2>
     <input type="hidden" id="checklistPacienteId">
     <div id="checklistDxBanner" style="font-size:12px;background:#e0f2fe;color:#0369a1;padding:8px 10px;border-radius:8px;margin-bottom:10px;font-weight:600;"></div>
-    <select id="checklistPlantilla" onchange="renderizarChecklist()">
-      <option value="diagnostico">🩺 Checklist según Diagnóstico (Personalizable)</option>
-      <option value="preop">🏥 Pre-operatorio</option>
-      <option value="postop">🩸 Post-operatorio</option>
-      <option value="alta">🚪 Alta médica</option>
-    </select>
-    <p style="font-size:11px;color:var(--text-light);margin:-4px 0 8px 0;">
-      👆 Toca cualquier punto para marcarlo como completado. Los cambios que hagas en la lista se guardarán para futuros pacientes con este diagnóstico.
+    <p style="font-size:11px;color:var(--text-light);margin:0 0 8px 0;">
+      👆 Toca cualquier punto para marcarlo como completado. Los puntos que añadas o quites se guardarán automáticamente para futuros pacientes con este diagnóstico.
     </p>
     <div id="checklistContenido" style="border:1px solid var(--border);border-radius:8px;padding:4px 8px;background:#fff;margin-bottom:10px;"></div>
     <div class="add-tarea-row">
@@ -872,7 +866,7 @@ textarea{resize:vertical;min-height:50px;font-family:inherit}
       <button type="button" class="btn-main btn-sm" onclick="añadirItemChecklist()">➕ Añadir</button>
     </div>
     <div style="display:flex;justify-content:space-between;align-items:center;margin-top:8px;">
-      <button type="button" class="btn-task" onclick="restaurarPlantillaChecklist()" style="font-size:11px;color:var(--text-light);">↺ Restaurar lista por defecto</button>
+      <button type="button" class="btn-task" onclick="restaurarPlantillaChecklist()" style="font-size:11px;color:var(--text-light);">↺ Restaurar lista sugerida</button>
     </div>
     <button class="btn-main mt-8" onclick="cerrarModal('modalChecklist')">Listo / Cerrar</button>
   </div>
@@ -2052,14 +2046,8 @@ function verFotoGrande(id){
 /* ============================================================
    CHECKLIST TÁCTIL Y PERSONALIZABLE POR DIAGNÓSTICO
 ============================================================ */
-const PLANTILLAS_CHECKLIST_DEFAULT = {
-  preop: ['NPO (ayuno)','Consentimiento firmado','Laboratorio pre-op','Reserva de sangre','Valoración anestesia','Marcado quirúrgico'],
-  postop: ['Control del dolor','Revisión herida','Drenajes funcionando','Movilización precoz','Tolerancia oral','Signos de infección'],
-  alta: ['Receta médica','Cita control','Informe entregado','Curas indicadas','Signos de alarma explicados']
-};
-
 const PLANTILLAS_POR_DIAGNOSTICO_BASE = {
-  'apendicitis': ['NPO (ayuno)','Hidratación IV','Antibiótico profiláctico pre-op','Hemograma y coagulación','Consentimiento informado firmado','Valoración por Anestesia'],
+  'apendicitis': ['NPO (ayuno)','Hidratación IV','Antibiótico profiláctico','Hemograma y coagulación','Consentimiento informado firmado','Valoración por Anestesia'],
   'colecistitis': ['NPO (ayuno)','Analgesia y antiespasmódico','Antibioticoterapia IV','Perfil hepático y amilasa','Ecografía abdominal revisada','Consentimiento informado firmado'],
   'obstruccion': ['NPO (ayuno)','Sonda nasogástrica (SNG) a caída libre','Sonda vesical + control de diuresis','Reposición hidroelectrolítica IV','Ionograma y gasometría','Rx abdomen / TAC revisado'],
   'hernia': ['NPO (ayuno)','Intentar reducción suave (si no hay estrangulación)','Analgesia IV','Analítica + Coagulación + ECG','Consentimiento informado firmado','Valoración por Anestesia'],
@@ -2091,7 +2079,7 @@ function normalizarClaveDiagnostico(dx){
 function obtenerItemsPorDiagnostico(dx){
   const clave = 'dx_' + normalizarClaveDiagnostico(dx);
   const guardadas = obtenerPlantillasGuardadas();
-  if(Array.isArray(guardadas[clave]) && guardadas[clave].length > 0){
+  if(Array.isArray(guardadas[clave])){
     return [...guardadas[clave]];
   }
   const dxNorm = normalizarClaveDiagnostico(dx);
@@ -2100,18 +2088,7 @@ function obtenerItemsPorDiagnostico(dx){
       return [...lista];
     }
   }
-  return [...PLANTILLAS_CHECKLIST_DEFAULT.preop];
-}
-
-function obtenerItemsChecklistActual(p, tipo){
-  if(tipo === 'diagnostico'){
-    return obtenerItemsPorDiagnostico(getDiagnosticoMostrar(p));
-  }
-  const guardadas = obtenerPlantillasGuardadas();
-  if(Array.isArray(guardadas[tipo]) && guardadas[tipo].length > 0){
-    return [...guardadas[tipo]];
-  }
-  return [...(PLANTILLAS_CHECKLIST_DEFAULT[tipo] || [])];
+  return [];
 }
 
 function abrirChecklist(pacienteId){
@@ -2119,7 +2096,6 @@ function abrirChecklist(pacienteId){
   if(!p)return;
   document.getElementById('checklistPacienteId').value = pacienteId;
   document.getElementById('modalChecklistTitulo').textContent = '📋 Checklist - '+(p.nombre||'Paciente');
-  document.getElementById('checklistPlantilla').value = 'diagnostico';
   renderizarChecklist();
   abrirModal('modalChecklist');
 }
@@ -2129,26 +2105,21 @@ function renderizarChecklist(){
   const p = data.pacientes.find(x=>String(x.id)===String(id));
   if(!p)return;
   if(!p.checklists)p.checklists={};
-  const tipo = document.getElementById('checklistPlantilla').value;
   const dxActual = getDiagnosticoMostrar(p);
-  const claveStorage = tipo === 'diagnostico' ? ('dx_' + normalizarClaveDiagnostico(dxActual)) : tipo;
+  const claveStorage = 'dx_' + normalizarClaveDiagnostico(dxActual);
 
   const bannerDx = document.getElementById('checklistDxBanner');
   if(bannerDx){
-    if(tipo === 'diagnostico'){
-      bannerDx.style.display = 'block';
-      bannerDx.textContent = `🩺 Diagnóstico activo: ${dxActual}`;
-    } else {
-      bannerDx.style.display = 'none';
-    }
+    bannerDx.style.display = 'block';
+    bannerDx.textContent = `🩺 Diagnóstico activo: ${dxActual}`;
   }
 
   if(!p.checklists[claveStorage]) p.checklists[claveStorage] = {};
-  const items = obtenerItemsChecklistActual(p, tipo);
+  const items = obtenerItemsPorDiagnostico(dxActual);
   const cont = document.getElementById('checklistContenido');
 
   if(items.length === 0){
-    cont.innerHTML = '<p class="text-center text-muted" style="padding:14px;font-size:13px;">Lista vacía. Añade un punto abajo.</p>';
+    cont.innerHTML = '<p class="text-center text-muted" style="padding:14px;font-size:13px;">Lista vacía para este diagnóstico. Añade tus puntos personalizados abajo.</p>';
     return;
   }
 
@@ -2162,7 +2133,7 @@ function renderizarChecklist(){
           <div class="chk-box-visual">${checkChar}</div>
           <span class="chk-texto">${esc(it)}</span>
         </div>
-        <button type="button" class="chk-del-btn" onclick="eliminarItemChecklist('${id}', '${tipo}', ${i})" title="Quitar de esta plantilla">✕</button>
+        <button type="button" class="chk-del-btn" onclick="eliminarItemChecklist('${id}', ${i})" title="Quitar de esta plantilla">✕</button>
       </div>
     `;
   }).join('');
@@ -2192,11 +2163,10 @@ function añadirItemChecklist(){
   const p = data.pacientes.find(x=>String(x.id)===String(id));
   if(!p) return;
 
-  const tipo = document.getElementById('checklistPlantilla').value;
   const dxActual = getDiagnosticoMostrar(p);
-  const claveStorage = tipo === 'diagnostico' ? ('dx_' + normalizarClaveDiagnostico(dxActual)) : tipo;
+  const claveStorage = 'dx_' + normalizarClaveDiagnostico(dxActual);
 
-  const itemsActuales = obtenerItemsChecklistActual(p, tipo);
+  const itemsActuales = obtenerItemsPorDiagnostico(dxActual);
   if(!itemsActuales.some(x => x.toLowerCase() === texto.toLowerCase())){
     itemsActuales.push(texto);
     guardarPlantillaPersonalizada(claveStorage, itemsActuales);
@@ -2205,13 +2175,13 @@ function añadirItemChecklist(){
   renderizarChecklist();
 }
 
-function eliminarItemChecklist(pacienteId, tipo, idx){
+function eliminarItemChecklist(pacienteId, idx){
   const p = data.pacientes.find(x=>String(x.id)===String(pacienteId));
   if(!p) return;
   const dxActual = getDiagnosticoMostrar(p);
-  const claveStorage = tipo === 'diagnostico' ? ('dx_' + normalizarClaveDiagnostico(dxActual)) : tipo;
+  const claveStorage = 'dx_' + normalizarClaveDiagnostico(dxActual);
 
-  const itemsActuales = obtenerItemsChecklistActual(p, tipo);
+  const itemsActuales = obtenerItemsPorDiagnostico(dxActual);
   const eliminado = itemsActuales[idx];
   itemsActuales.splice(idx, 1);
   guardarPlantillaPersonalizada(claveStorage, itemsActuales);
@@ -2228,9 +2198,8 @@ function restaurarPlantillaChecklist(){
   const id = document.getElementById('checklistPacienteId').value;
   const p = data.pacientes.find(x=>String(x.id)===String(id));
   if(!p) return;
-  const tipo = document.getElementById('checklistPlantilla').value;
   const dxActual = getDiagnosticoMostrar(p);
-  const claveStorage = tipo === 'diagnostico' ? ('dx_' + normalizarClaveDiagnostico(dxActual)) : tipo;
+  const claveStorage = 'dx_' + normalizarClaveDiagnostico(dxActual);
 
   const mapa = obtenerPlantillasGuardadas();
   delete mapa[claveStorage];
