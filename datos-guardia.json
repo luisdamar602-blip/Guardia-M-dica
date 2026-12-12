@@ -28,11 +28,11 @@
         "reporte": "de cuidado",
         "tipo": "Urgencia",
         "egresado": false,
-        "operado": true,
+        "operado": false,
         "fallecido": false,
-        "pendienteOperar": false,
-        "cirugiaRealizada": "Apendicectomía",
-        "diagnosticoOperatorio": "Apendicitis aguda",
+        "pendienteOperar": true,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
         "comentariosOperacion": null,
         "tareas": [],
         "comentarios": [],
@@ -71,7 +71,7 @@
         "texto": "Anónimo - Polivalente (Sin cama): OIM x Bridas",
         "sala": "Polivalente",
         "cama": null,
-        "completado": true,
+        "completado": false,
         "pacienteId": "1797123380695",
         "cirugiaRealizada": "Apendicectomía",
         "diagnosticoOperatorio": "Apendicitis aguda",
@@ -81,5 +81,5 @@
     "recados": [],
     "guardiaInicio": 1797122218794
   },
-  "actualizadoEn": 1797123483815
+  "actualizadoEn": 1797123486439
 }
