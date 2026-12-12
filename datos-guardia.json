@@ -49,9 +49,11 @@
             "0": true,
             "1": true,
             "2": true,
+            "3": true,
             "NPO (ayuno)": true,
             "Consentimiento firmado": true,
-            "Laboratorio pre-op": true
+            "Laboratorio pre-op": true,
+            "Reserva de sangre": true
           }
         },
         "fotosCount": 0
@@ -61,5 +63,5 @@
     "recados": [],
     "guardiaInicio": 1797120646761
   },
-  "actualizadoEn": 1797120705310
+  "actualizadoEn": 1797120707260
 }
