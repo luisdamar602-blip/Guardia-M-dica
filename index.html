@@ -1147,10 +1147,9 @@ function renderizarChipsSugerencias(){
 
   const contOp = document.getElementById('chipsOperaciones');
   if(contOp){
-    contOp.innerHTML = ops.map(o => {
-      const freqTag = o.conteo > 0 ? ` (${o.conteo})` : '';
+    contOp.innerHTML = ops.slice(0, 10).map(o => {
       const cls = o.conteo > 0 ? 'quick-chip frecuente' : 'quick-chip';
-      return `<button type="button" class="${cls}" onclick="insertarChip('opCirugia','${esc(o.texto)}')">${esc(o.texto)}${freqTag}</button>`;
+      return `<button type="button" class="${cls}" onclick="insertarChip('opCirugia','${esc(o.texto)}')">${esc(o.texto)}</button>`;
     }).join('');
   }
 }
@@ -2160,7 +2159,7 @@ function normalizarClaveDiagnostico(dx){
 function obtenerItemsPorDiagnostico(dx){
   const clave = 'dx_' + normalizarClaveDiagnostico(dx);
   const guardadas = obtenerPlantillasGuardadas();
-  if(Array.isArray(guardadas[clave]) && guardadas[clave].length > 0){
+  if(Array.isArray(guardadas[clave])){
     return [...guardadas[clave]];
   }
   const dxNorm = normalizarClaveDiagnostico(dx);
@@ -2177,7 +2176,7 @@ function obtenerItemsChecklistActual(p, tipo){
     return obtenerItemsPorDiagnostico(getDiagnosticoMostrar(p));
   }
   const guardadas = obtenerPlantillasGuardadas();
-  if(Array.isArray(guardadas[tipo]) && guardadas[tipo].length > 0){
+  if(Array.isArray(guardadas[tipo])){
     return [...guardadas[tipo]];
   }
   return [...(PLANTILLAS_CHECKLIST_DEFAULT[tipo] || [])];
@@ -3748,7 +3747,6 @@ function registrarOperacion(){
   if(!cir || !dx){alert('Completa la cirugía y el diagnóstico operatorio.');return;}
 
   registrarUsoTermino(FRECUENCIA_OP_KEY, cir);
-  registrarUsoTermino(FRECUENCIA_DX_KEY, dx);
 
   const item = data.pendientes.find(i=>i.id===pendId);
   if(item){
