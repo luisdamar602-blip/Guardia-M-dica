@@ -14,58 +14,10 @@
   ],
   "data": {
     "_v": 9,
-    "pacientes": [
-      {
-        "id": "9642f01c-ccf0-4865-8295-cdd6b6a148ce",
-        "nombre": "Kirit",
-        "historiaClinica": null,
-        "edad": null,
-        "sexo": null,
-        "cama": null,
-        "diagnostico": "Escara sacra séptica",
-        "sala": "Cuerpo de Guardia",
-        "estado": "ingreso_anterior",
-        "reporte": "de cuidado",
-        "tipo": "Urgencia",
-        "egresado": false,
-        "operado": false,
-        "fallecido": false,
-        "pendienteOperar": true,
-        "cirugiaRealizada": null,
-        "diagnosticoOperatorio": null,
-        "comentariosOperacion": null,
-        "tareas": [],
-        "comentarios": [],
-        "timeline": [
-          {
-            "id": "a7b45393-0127-4179-8d5f-996ee12e958d",
-            "tipo": "operacion",
-            "fecha": 1797162083739,
-            "texto": "Operado: Apendicectomía — Dx Op: Policontuso",
-            "autor": "LuisDamar Martínez Hevia"
-          }
-        ],
-        "checklists": {},
-        "fotosCount": 0,
-        "comentariosOperatorio": null,
-        "operadoFecha": 1797162083739
-      }
-    ],
-    "pendientes": [
-      {
-        "id": "7bbfdaf7-5779-49d6-934e-4092f0cb13a8",
-        "texto": "Kirit (Cuerpo de Guardia): Escara sacra séptica",
-        "sala": "Cuerpo de Guardia",
-        "cama": null,
-        "completado": false,
-        "pacienteId": "9642f01c-ccf0-4865-8295-cdd6b6a148ce",
-        "cirugiaRealizada": "Apendicectomía",
-        "diagnosticoOperatorio": "Policontuso",
-        "comentariosOperatorio": null
-      }
-    ],
+    "pacientes": [],
+    "pendientes": [],
     "recados": [],
-    "guardiaInicio": 1797123559809
+    "guardiaInicio": 1797186193761
   },
-  "actualizadoEn": 1797162085970
+  "actualizadoEn": 1797186194538
 }
