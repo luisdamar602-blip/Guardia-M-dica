@@ -28,11 +28,11 @@
         "reporte": "de cuidado",
         "tipo": "Urgencia",
         "egresado": false,
-        "operado": true,
+        "operado": false,
         "fallecido": false,
-        "pendienteOperar": false,
-        "cirugiaRealizada": "Apendicectomía",
-        "diagnosticoOperatorio": "Policontuso",
+        "pendienteOperar": true,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
         "comentariosOperacion": null,
         "tareas": [],
         "comentarios": [],
@@ -57,7 +57,7 @@
         "texto": "Kirit (Cuerpo de Guardia): Escara sacra séptica",
         "sala": "Cuerpo de Guardia",
         "cama": null,
-        "completado": true,
+        "completado": false,
         "pacienteId": "9642f01c-ccf0-4865-8295-cdd6b6a148ce",
         "cirugiaRealizada": "Apendicectomía",
         "diagnosticoOperatorio": "Policontuso",
@@ -67,5 +67,5 @@
     "recados": [],
     "guardiaInicio": 1797123559809
   },
-  "actualizadoEn": 1797162084441
+  "actualizadoEn": 1797162085970
 }
