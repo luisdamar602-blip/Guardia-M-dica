@@ -98,7 +98,7 @@
         "cama": null,
         "diagnostico": "Apendicitis aguda",
         "sala": "Polivalente",
-        "estado": "observacion",
+        "estado": "ingreso_anterior",
         "reporte": "critico",
         "tipo": "Electivo",
         "egresado": false,
@@ -161,5 +161,5 @@
     "recados": [],
     "guardiaInicio": 1797186193761
   },
-  "actualizadoEn": 1797261666812
+  "actualizadoEn": 1797261672595
 }
