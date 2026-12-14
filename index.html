@@ -137,7 +137,8 @@ header p{font-size:11px;color:var(--text-light);margin-top:2px}
 .extra-actions-panel.open{display:flex}
 
 .collapsible-section{border:1px solid var(--border);border-radius:8px;padding:8px 10px;background:#f8fafc;margin-bottom:10px}
-.collapsible-header{display:flex;justify-content:space-between;align-items:center;cursor:pointer;font-weight:600;font-size:13px;color:var(--text);user-select:none}
+.collapsible-header{display:flex;justify-content:space-between;align-items:center;cursor:pointer;font-weight:600;font-size:13px;color:var(--text);user-select:none;gap:8px}
+.collapsible-summary{font-size:11px;font-weight:700;color:var(--primary-dark);background:var(--primary-light);padding:2px 8px;border-radius:12px;white-space:nowrap}
 .collapsible-body{display:none;margin-top:8px}
 .collapsible-body.open{display:block}
 
@@ -362,7 +363,7 @@ textarea{resize:vertical;min-height:50px;font-family:inherit}
     <div style="font-size:13px;line-height:1.5;color:var(--text);display:flex;flex-direction:column;gap:10px;max-height:65vh;overflow-y:auto;padding-right:4px;">
       <div style="background:#f8fafc;padding:10px;border-radius:8px;border:1px solid var(--border);">
         <strong>📥 Añadir Paciente (Ingresado, Observación o Ingreso Anterior):</strong><br>
-        Toca el botón azul <strong>+</strong> abajo a la derecha y elige directamente <strong>📥 Añadir Ingresado</strong>, <strong>🔍 Añadir en Observación</strong> o <strong>📋 Añadir Ingreso Anterior</strong>. Dentro del formulario usa los botones táctiles rápidos para estado, gravedad y tipo.
+        Toca el botón azul <strong>+</strong> abajo a la derecha y elige directamente <strong>📥 Añadir Ingresado</strong>, <strong>🔍 Añadir en Observación</strong> o <strong>📋 Añadir Ingreso Anterior</strong>. Dentro del formulario puedes desplegar las secciones colapsables de situación, reporte/gravedad y tipo de atención si deseas modificarlas.
       </div>
       <div style="background:#f8fafc;padding:10px;border-radius:8px;border:1px solid var(--border);">
         <strong>🔍 Ingresar desde Observación (en 🧰 Más):</strong><br>
@@ -612,7 +613,7 @@ textarea{resize:vertical;min-height:50px;font-family:inherit}
   </div>
 </div>
 
-<!-- MODAL: PACIENTE (CON BOTONES TÁCTILES SIN DESPLEGABLES PARA ESTADOS) -->
+<!-- MODAL: PACIENTE (CON SECCIONES COLAPSABLES PARA SITUACIÓN, REPORTE Y TIPO DE ATENCIÓN) -->
 <div class="modal-overlay" id="modalPaciente" onclick="cerrarModalAfuera(event,'modalPaciente')">
   <div class="modal-content">
     <span class="modal-close" onclick="cerrarModal('modalPaciente')">&times;</span>
@@ -620,14 +621,26 @@ textarea{resize:vertical;min-height:50px;font-family:inherit}
     <form id="pacienteForm" onsubmit="guardarPaciente(event)">
       <input type="hidden" id="editPacienteId">
 
-      <div class="selector-group-label">📌 Situación del paciente</div>
-      <input type="hidden" id="pEstado" value="ingresado">
-      <div class="chip-selector-grid" id="grupoEstadoPaciente">
-        <button type="button" class="chip-opt selected" data-val="ingresado" onclick="seleccionarOpcionChip('pEstado','grupoEstadoPaciente','ingresado')">🏥 Ingresado</button>
-        <button type="button" class="chip-opt opt-obs" data-val="observacion" onclick="seleccionarOpcionChip('pEstado','grupoEstadoPaciente','observacion')">🔍 Observación</button>
-        <button type="button" class="chip-opt opt-ant" data-val="ingreso_anterior" onclick="seleccionarOpcionChip('pEstado','grupoEstadoPaciente','ingreso_anterior')">📋 Ing. Anterior</button>
+      <!-- SECCIÓN COLAPSABLE: SITUACIÓN DEL PACIENTE -->
+      <div class="collapsible-section">
+        <div class="collapsible-header" onclick="toggleCollapsible('secSituacionBody','secSituacionArrow')">
+          <span>📌 Situación del paciente</span>
+          <div style="display:flex;align-items:center;gap:6px;">
+            <span class="collapsible-summary" id="secSituacionResumen">🏥 Ingresado</span>
+            <span id="secSituacionArrow">▸</span>
+          </div>
+        </div>
+        <div class="collapsible-body" id="secSituacionBody">
+          <input type="hidden" id="pEstado" value="ingresado">
+          <div class="chip-selector-grid" id="grupoEstadoPaciente" style="margin-bottom:0;">
+            <button type="button" class="chip-opt selected" data-val="ingresado" onclick="seleccionarOpcionChip('pEstado','grupoEstadoPaciente','ingresado')">🏥 Ingresado</button>
+            <button type="button" class="chip-opt opt-obs" data-val="observacion" onclick="seleccionarOpcionChip('pEstado','grupoEstadoPaciente','observacion')">🔍 Observación</button>
+            <button type="button" class="chip-opt opt-ant" data-val="ingreso_anterior" onclick="seleccionarOpcionChip('pEstado','grupoEstadoPaciente','ingreso_anterior')">📋 Ing. Anterior</button>
+          </div>
+        </div>
       </div>
 
+      <!-- SECCIÓN COLAPSABLE: DATOS DEL PACIENTE -->
       <div class="collapsible-section">
         <div class="collapsible-header" onclick="toggleCollapsible('secDatosPacienteBody','secDatosPacienteArrow')">
           <span id="secDatosPacienteTitulo">👤 Datos del paciente (opcional)</span>
@@ -670,21 +683,43 @@ textarea{resize:vertical;min-height:50px;font-family:inherit}
         <label for="pPendienteOperar">⚡ Pendiente a Operar</label>
       </div>
 
-      <div class="selector-group-label">⚠️ Reporte / Gravedad</div>
-      <input type="hidden" id="pReporte" value="de cuidado">
-      <div class="chip-selector-grid" id="grupoReportePaciente">
-        <button type="button" class="chip-opt opt-cuidado selected" data-val="de cuidado" onclick="seleccionarOpcionChip('pReporte','grupoReportePaciente','de cuidado')">🟢 De cuidado</button>
-        <button type="button" class="chip-opt opt-grave-est" data-val="grave estable" onclick="seleccionarOpcionChip('pReporte','grupoReportePaciente','grave estable')">🟣 Grave estable</button>
-        <button type="button" class="chip-opt opt-grave" data-val="grave" onclick="seleccionarOpcionChip('pReporte','grupoReportePaciente','grave')">🟠 Grave</button>
-        <button type="button" class="chip-opt opt-critico" data-val="critico" onclick="seleccionarOpcionChip('pReporte','grupoReportePaciente','critico')">🔴 Crítico</button>
+      <!-- SECCIÓN COLAPSABLE: REPORTE / GRAVEDAD -->
+      <div class="collapsible-section">
+        <div class="collapsible-header" onclick="toggleCollapsible('secReporteBody','secReporteArrow')">
+          <span>⚠️ Reporte / Gravedad</span>
+          <div style="display:flex;align-items:center;gap:6px;">
+            <span class="collapsible-summary" id="secReporteResumen">🟢 De cuidado</span>
+            <span id="secReporteArrow">▸</span>
+          </div>
+        </div>
+        <div class="collapsible-body" id="secReporteBody">
+          <input type="hidden" id="pReporte" value="de cuidado">
+          <div class="chip-selector-grid" id="grupoReportePaciente" style="margin-bottom:0;">
+            <button type="button" class="chip-opt opt-cuidado selected" data-val="de cuidado" onclick="seleccionarOpcionChip('pReporte','grupoReportePaciente','de cuidado')">🟢 De cuidado</button>
+            <button type="button" class="chip-opt opt-grave-est" data-val="grave estable" onclick="seleccionarOpcionChip('pReporte','grupoReportePaciente','grave estable')">🟣 Grave estable</button>
+            <button type="button" class="chip-opt opt-grave" data-val="grave" onclick="seleccionarOpcionChip('pReporte','grupoReportePaciente','grave')">🟠 Grave</button>
+            <button type="button" class="chip-opt opt-critico" data-val="critico" onclick="seleccionarOpcionChip('pReporte','grupoReportePaciente','critico')">🔴 Crítico</button>
+          </div>
+        </div>
       </div>
 
-      <div class="selector-group-label">🚑 Tipo de atención</div>
-      <input type="hidden" id="pTipo" value="Urgencia">
-      <div class="chip-selector-grid" id="grupoTipoPaciente">
-        <button type="button" class="chip-opt opt-urg selected" data-val="Urgencia" onclick="seleccionarOpcionChip('pTipo','grupoTipoPaciente','Urgencia')">⚡ Urgencia</button>
-        <button type="button" class="chip-opt opt-emerg" data-val="Emergencia" onclick="seleccionarOpcionChip('pTipo','grupoTipoPaciente','Emergencia')">🚨 Emergencia</button>
-        <button type="button" class="chip-opt opt-elec" data-val="Electivo" onclick="seleccionarOpcionChip('pTipo','grupoTipoPaciente','Electivo')">🗓️ Electivo</button>
+      <!-- SECCIÓN COLAPSABLE: TIPO DE ATENCIÓN -->
+      <div class="collapsible-section">
+        <div class="collapsible-header" onclick="toggleCollapsible('secTipoBody','secTipoArrow')">
+          <span>🚑 Tipo de atención</span>
+          <div style="display:flex;align-items:center;gap:6px;">
+            <span class="collapsible-summary" id="secTipoResumen">⚡ Urgencia</span>
+            <span id="secTipoArrow">▸</span>
+          </div>
+        </div>
+        <div class="collapsible-body" id="secTipoBody">
+          <input type="hidden" id="pTipo" value="Urgencia">
+          <div class="chip-selector-grid" id="grupoTipoPaciente" style="margin-bottom:0;">
+            <button type="button" class="chip-opt opt-urg selected" data-val="Urgencia" onclick="seleccionarOpcionChip('pTipo','grupoTipoPaciente','Urgencia')">⚡ Urgencia</button>
+            <button type="button" class="chip-opt opt-emerg" data-val="Emergencia" onclick="seleccionarOpcionChip('pTipo','grupoTipoPaciente','Emergencia')">🚨 Emergencia</button>
+            <button type="button" class="chip-opt opt-elec" data-val="Electivo" onclick="seleccionarOpcionChip('pTipo','grupoTipoPaciente','Electivo')">🗓️ Electivo</button>
+          </div>
+        </div>
       </div>
 
       <div class="collapsible-section">
@@ -1066,16 +1101,49 @@ const SALAS_SIN_CAMA = ['Cuerpo de Guardia','Sala de Espera','Quirófano','Reani
 const PESO_GRAVEDAD = { 'critico': 4, 'grave': 3, 'grave estable': 2, 'de cuidado': 1 };
 
 /* ============================================================
-   BOTONES DE SELECCIÓN TÁCTIL (SIN DESPLEGABLES)
+   BOTONES DE SELECCIÓN TÁCTIL Y RESUMEN DE COLAPSABLES
 ============================================================ */
+const ETIQUETAS_CHIP_RESUMEN = {
+  pEstado: {
+    'ingresado': '🏥 Ingresado',
+    'observacion': '🔍 Observación',
+    'ingreso_anterior': '📋 Ing. Anterior'
+  },
+  pReporte: {
+    'de cuidado': '🟢 De cuidado',
+    'grave estable': '🟣 Grave estable',
+    'grave': '🟠 Grave',
+    'critico': '🔴 Crítico'
+  },
+  pTipo: {
+    'Urgencia': '⚡ Urgencia',
+    'Emergencia': '🚨 Emergencia',
+    'Electivo': '🗓️ Electivo'
+  }
+};
+
+function actualizarResumenChipColapsable(inputId, val){
+  const mapaResumenId = {
+    pEstado: 'secSituacionResumen',
+    pReporte: 'secReporteResumen',
+    pTipo: 'secTipoResumen'
+  };
+  const resumenEl = document.getElementById(mapaResumenId[inputId]);
+  if(resumenEl && ETIQUETAS_CHIP_RESUMEN[inputId]){
+    resumenEl.textContent = ETIQUETAS_CHIP_RESUMEN[inputId][val] || val;
+  }
+}
+
 function seleccionarOpcionChip(inputId, groupId, val){
   const inp = document.getElementById(inputId);
   if(inp) inp.value = val;
   const grp = document.getElementById(groupId);
-  if(!grp) return;
-  grp.querySelectorAll('.chip-opt').forEach(btn=>{
-    btn.classList.toggle('selected', btn.getAttribute('data-val') === String(val));
-  });
+  if(grp){
+    grp.querySelectorAll('.chip-opt').forEach(btn=>{
+      btn.classList.toggle('selected', btn.getAttribute('data-val') === String(val));
+    });
+  }
+  actualizarResumenChipColapsable(inputId, val);
 }
 
 function abrirNuevoPacienteConEstado(estadoInicial = 'ingresado'){
@@ -3252,6 +3320,9 @@ function prepararEdicion(id){
   document.getElementById('pNuevoComentario').value = '';
   document.getElementById('pNuevaTarea').value = '';
   const tieneDatosPaciente = Boolean((p.nombre && p.nombre !== 'Anónimo') || p.historiaClinica || p.edad || p.sexo);
+  setCollapsibleState('secSituacionBody','secSituacionArrow',false);
+  setCollapsibleState('secReporteBody','secReporteArrow',false);
+  setCollapsibleState('secTipoBody','secTipoArrow',false);
   setCollapsibleState('secDatosPacienteBody','secDatosPacienteArrow',tieneDatosPaciente);
   setCollapsibleState('secComentariosBody','secComentariosArrow',(p.comentarios||[]).length>0);
   setCollapsibleState('secTareasBody','secTareasArrow',(p.tareas||[]).length>0);
@@ -3327,6 +3398,9 @@ function resetFormulario(){
   document.getElementById('pHistoriaClinica').value = '';
   document.getElementById('pEdad').value = '';
   document.getElementById('pCama').value = '';
+  setCollapsibleState('secSituacionBody','secSituacionArrow',false);
+  setCollapsibleState('secReporteBody','secReporteArrow',false);
+  setCollapsibleState('secTipoBody','secTipoArrow',false);
   setCollapsibleState('secDatosPacienteBody','secDatosPacienteArrow',false);
   setCollapsibleState('secComentariosBody','secComentariosArrow',false);
   setCollapsibleState('secTareasBody','secTareasArrow',false);
@@ -4225,221 +4299,162 @@ async function generarPDFInforme(){
       {titulo:'INGRESOS',filtro:p=>!p.egresado&&p.estado==='ingresado'},
       {titulo:'POLIVALENTE',filtro:p=>!p.egresado&&p.sala==='Polivalente'},
       {titulo:'SOP',filtro:p=>!p.egresado&&p.sala==='SOP'},
+      {titulo:'UCI-E',filtro:p=>!p.egresado&&p.sala==='UCI-E'},
+      {titulo:'FALLECIDOS',filtro:p=>p.fallecido===true}
     ];
-    seccionesResumen.forEach(({titulo,filtro})=>{
-      line(titulo+':',{size:12,bold:true,color:[0,95,138]});
+    for(const {titulo,filtro} of seccionesResumen){
+      line(titulo,{size:12.5,bold:true,color:[0,119,182],lineHeight:6});
       const lista = data.pacientes.filter(filtro);
-      if(lista.length===0)line('- Sin pacientes.',{size:10,indent:3,color:[100,116,139]});
-      else lista.forEach((p,i)=>line(formatearPacientePDF(p,i+1),{size:10,indent:3}));
-      y += 3;
-    });
+      if(lista.length===0){
+        line('- Sin pacientes.',{size:10,indent:4,color:[100,116,139]});
+      } else {
+        for(let i=0; i<lista.length; i++){
+          const p = lista[i];
+          line(formatearPacientePDF(p,i+1),{size:10,indent:4});
+          const coms = p.comentarios||[];
+          if(coms.length > 0){
+            coms.forEach(c=>{
+              line(`Nota (${formatHora(c.fecha)}): ${c.texto}`,{size:8.8,indent:8,color:[71,85,105],lineHeight:4.5});
+            });
+          }
+          await renderizarFotosPacienteEnPDF(p, 8);
+        }
+      }
+      y+=3;
+    }
 
-    line('OPERADOS:',{size:12,bold:true,color:[0,95,138]});
+    // 2. OPERADOS
+    line('OPERADOS',{size:12.5,bold:true,color:[0,119,182],lineHeight:6});
     const ops = data.pacientes.filter(p=>p.operado&&!p.egresado);
-    if(ops.length===0)line('- Sin pacientes operados.',{size:10,indent:3,color:[100,116,139]});
-    else ops.forEach((p,i)=>{
-      line(`${i+1}. ${p.nombre||'Anónimo'}`,{size:10,indent:3,bold:true});
-      line(`Cirugía: ${p.cirugiaRealizada||'N/A'}`,{indent:8,size:9.5});
-      line(`Dx Op: ${p.diagnosticoOperatorio||'N/A'}`,{indent:8,size:9.5});
-      if(p.comentariosOperacion)line(`Comentarios: ${p.comentariosOperacion}`,{indent:8,size:9.5});
-    });
-    y += 3;
-
-    line('PENDIENTES A OPERAR:',{size:12,bold:true,color:[0,95,138]});
-    const pend = data.pendientes.filter(i=>!i.completado);
-    if(pend.length===0)line('- Sin pendientes.',{size:10,indent:3,color:[100,116,139]});
-    else pend.forEach((i,n)=>line(`${n+1}. ${i.texto}`,{size:10,indent:3}));
-    y += 3;
-
-    line('RECADOS Y RESOLUCIÓN:',{size:12,bold:true,color:[0,95,138]});
-    if(data.recados.length===0)line('- Sin recados.',{size:10,indent:3,color:[100,116,139]});
-    else data.recados.forEach((i,n)=>{
-      const est = i.completado ? '[RESUELTO]' : '[PENDIENTE]';
-      const cond = i.conducta ? ` - Conducta: ${i.conducta}` : '';
-      line(`${n+1}. ${est} ${i.texto}${cond}`,{size:10,indent:3});
-    });
-    y += 3;
-
-    line('FALLECIDOS:',{size:12,bold:true,color:[0,95,138]});
-    const fal = data.pacientes.filter(p=>p.fallecido===true);
-    if(fal.length===0)line('- Sin fallecidos.',{size:10,indent:3,color:[100,116,139]});
-    else fal.forEach((p,i)=>{
-      const ub = p.cama?`${p.sala}, C${p.cama}`:p.sala;
-      line(`${i+1}. ${p.nombre||'Anónimo'} (${ub}) - ${getDiagnosticoMostrar(p)}`,{size:10,indent:3});
-    });
-
-    // 2. EPICRISIS DE PACIENTES POR LOCALIZACIÓN (CON FOTOS DE CADA PACIENTE)
-    const pacientesActivos = data.pacientes.filter(p => !p.egresado);
-    if(pacientesActivos.length > 0){
-      doc.addPage();
-      y = margin;
-      doc.setFontSize(14);doc.setFont('helvetica','bold');doc.setTextColor(0,119,182);
-      doc.text('EPICRISIS DE PACIENTES POR LOCALIZACIÓN',margin,y);
-      y += 8;
-
-      const salasOrdenadas = [...listadoSalas];
-      pacientesActivos.forEach(p => {
-        if(p.sala && !salasOrdenadas.includes(p.sala)) salasOrdenadas.push(p.sala);
-      });
-
-      for(const sala of salasOrdenadas){
-        const pacsSala = pacientesActivos
-          .filter(p => p.sala === sala)
-          .sort((a,b) => (parseInt(a.cama)||9999) - (parseInt(b.cama)||9999));
-        if(pacsSala.length === 0) continue;
-
-        if(y > 260){ doc.addPage(); y = margin; }
-        line(`LOCALIZACIÓN: ${sala.toUpperCase()} (${pacsSala.length})`,{size:11.5,bold:true,color:[0,95,138]});
-        y += 1;
-
-        for(let i = 0; i < pacsSala.length; i++){
-          const p = pacsSala[i];
-          if(y > 250){ doc.addPage(); y = margin; }
-          const camaTxt = p.cama ? `(Cama ${p.cama})` : '(Sin cama)';
-          line(`${i+1}. ${p.nombre||'Anónimo'} ${camaTxt}`,{size:10.5,bold:true,indent:3});
-
-          const meta = [
-            p.historiaClinica ? `HC: ${p.historiaClinica}` : '',
-            p.edad ? `${p.edad} años` : '',
-            p.sexo ? `Sexo: ${p.sexo}` : ''
-          ].filter(Boolean).join(' - ');
-          if(meta) line(meta,{size:9.5,indent:6,color:[71,85,105]});
-
-          const estadoTxt = p.fallecido ? 'Fallecido' : (p.pendienteOperar ? 'Pendiente a operar' : (p.operado ? 'Operado' : (p.estado||'ingresado')));
-          line(`Estado: ${estadoTxt} - Gravedad: ${(p.reporte||'de cuidado').toUpperCase()} - Tipo: ${p.tipo||'Urgencia'}`,{size:9.5,indent:6});
-          line(`Diagnóstico: ${p.diagnostico||'Sin diagnóstico'}`,{size:9.5,indent:6});
-
-          if(p.operado){
-            line(`Cirugía realizada: ${p.cirugiaRealizada||'N/A'}`,{size:9.5,indent:6,color:[109,40,217]});
-            line(`Diagnóstico operatorio: ${p.diagnosticoOperatorio||'N/A'}`,{size:9.5,indent:6,color:[109,40,217]});
-          }
-
-          // Evolución cronológica del paciente
-          const eventos = [];
-          eventos.push({fecha: Number(p.id)||0, texto: `Ingreso en ${p.sala}${p.cama?' C'+p.cama:''} - ${p.diagnostico||''}`});
-          getTimeline(p).forEach(t => eventos.push({fecha: Number(t.fecha)||0, texto: t.texto}));
-          (p.comentarios||[]).forEach(c => eventos.push({fecha: Number(c.fecha)||0, texto: `Nota${c.autor?' ('+c.autor+')':''}: ${c.texto}`}));
-          (p.tareas||[]).filter(t => t.completado).forEach(t => eventos.push({fecha: Number(t.completadoFecha||p.id)||0, texto: `Tarea completada: ${t.texto}`}));
-          if(p.operado){
-            eventos.push({fecha: Number(p.operadoFecha||p.id)||0, texto: `Operado: ${p.cirugiaRealizada||''} - Dx Op: ${p.diagnosticoOperatorio||''}`});
-          }
-          eventos.sort((a,b) => a.fecha - b.fecha);
-
-          line('Evolución:',{size:9.5,bold:true,indent:6,color:[51,65,85]});
-          eventos.forEach(ev => {
-            line(`- ${formatHora(ev.fecha)} - ${ev.texto}`,{size:9,indent:9,color:[51,65,85],lineHeight:4.6});
-          });
-
-          // Fotos individuales del paciente justo debajo de su epicrisis
-          await renderizarFotosPacienteEnPDF(p, 6);
-          y += 2.5;
-        }
-        y += 3;
-      }
-    }
-
-    // 3. EGRESADOS AL FINAL DEL DOCUMENTO (CON SUS DATOS, EVOLUCIÓN Y FOTOS)
-    const egresados = data.pacientes.filter(p => p.egresado === true);
-    if(y > 240){ doc.addPage(); y = margin; }
-    else { y += 4; }
-
-    doc.setFontSize(14);doc.setFont('helvetica','bold');doc.setTextColor(22,101,52);
-    doc.text(`PACIENTES EGRESADOS (DADOS DE ALTA) (${egresados.length})`,margin,y);
-    y += 7;
-
-    if(egresados.length === 0){
-      line('- Sin pacientes egresados en esta guardia.',{size:10,indent:3,color:[100,116,139]});
+    if(ops.length===0){
+      line('- Sin pacientes operados.',{size:10,indent:4,color:[100,116,139]});
     } else {
-      for(let i = 0; i < egresados.length; i++){
+      for(let i=0; i<ops.length; i++){
+        const p = ops[i];
+        const ub = p.cama?`${p.sala}, C${p.cama}`:p.sala;
+        line(`${i+1}. ${p.nombre||'Anónimo'} (${ub})`,{size:10,bold:true,indent:4});
+        line(`Cirugía: ${p.cirugiaRealizada||'N/A'}`,{size:9.5,indent:8});
+        line(`Dx Op: ${p.diagnosticoOperatorio||'N/A'}`,{size:9.5,indent:8});
+        if(p.comentariosOperacion)line(`Comentarios: ${p.comentariosOperacion}`,{size:9.5,indent:8});
+        await renderizarFotosPacienteEnPDF(p, 8);
+      }
+    }
+    y+=3;
+
+    // 3. PENDIENTES A OPERAR
+    line('PENDIENTES A OPERAR',{size:12.5,bold:true,color:[0,119,182],lineHeight:6});
+    const pend = data.pendientes.filter(i=>!i.completado);
+    if(pend.length===0)line('- Sin pendientes.',{size:10,indent:4,color:[100,116,139]});
+    else pend.forEach((i,n)=>line(`${n+1}. ${i.texto}`,{size:10,indent:4}));
+    y+=3;
+
+    // 4. RECADOS
+    line('RECADOS',{size:12.5,bold:true,color:[0,119,182],lineHeight:6});
+    if(data.recados.length===0)line('- Sin recados.',{size:10,indent:4,color:[100,116,139]});
+    else data.recados.forEach((i,n)=>{
+      const est = i.completado ? '[Resuelto]' : '[Pendiente]';
+      const cond = i.conducta ? ` - Conducta: ${i.conducta}` : '';
+      line(`${n+1}. ${est} ${i.texto}${cond}`,{size:10,indent:4});
+    });
+    y+=3;
+
+    // 5. DADOS DE ALTA (EGRESADOS)
+    line('DADOS DE ALTA (EGRESADOS)',{size:12.5,bold:true,color:[22,101,52],lineHeight:6});
+    const egresados = data.pacientes.filter(p=>p.egresado===true);
+    if(egresados.length===0){
+      line('- Sin pacientes egresados.',{size:10,indent:4,color:[100,116,139]});
+    } else {
+      for(let i=0; i<egresados.length; i++){
         const p = egresados[i];
-        if(y > 245){ doc.addPage(); y = margin; }
-        const ub = p.cama ? `${p.sala}, C${p.cama}` : p.sala;
-        const meta = [
-          p.historiaClinica ? `HC: ${p.historiaClinica}` : '',
-          p.edad ? `${p.edad} años` : '',
-          p.sexo ? `Sexo: ${p.sexo}` : ''
-        ].filter(Boolean).join(' - ');
-
-        line(`${i+1}. ${p.nombre||'Anónimo'} (Sala previa: ${ub})`,{size:10.5,bold:true,indent:3,color:[22,101,52]});
-        if(meta) line(meta,{size:9.5,indent:6,color:[71,85,105]});
-        line(`Diagnóstico: ${getDiagnosticoMostrar(p)}${p.operado && p.cirugiaRealizada ? ` | Cirugía: ${p.cirugiaRealizada}` : ''}`,{size:9.5,indent:6});
-        if(p.fechaEgreso){
-          line(`Fecha/Hora de egreso: ${formatHora(p.fechaEgreso)}`,{size:9,indent:6,color:[100,116,139]});
-        }
-
-        const coms = p.comentarios || [];
+        const fAlta = p.fechaEgreso ? ` [Alta: ${formatHora(p.fechaEgreso)}]` : '';
+        line(formatearPacientePDF(p,i+1) + fAlta,{size:10,indent:4});
+        const coms = p.comentarios||[];
         if(coms.length > 0){
-          line('Notas / Evolución al alta:',{size:9.5,bold:true,indent:6,color:[51,65,85]});
-          coms.forEach(c => {
-            line(`- ${formatHora(c.fecha)}${c.autor?' ('+c.autor+')':''}: ${c.texto}`,{size:9,indent:9,color:[51,65,85],lineHeight:4.6});
+          coms.forEach(c=>{
+            line(`Nota (${formatHora(c.fecha)}): ${c.texto}`,{size:8.8,indent:8,color:[71,85,105],lineHeight:4.5});
           });
         }
+        await renderizarFotosPacienteEnPDF(p, 8);
+      }
+    }
+    y+=3;
 
-        // Fotos del paciente egresado si tuviera
-        await renderizarFotosPacienteEnPDF(p, 6);
-        y += 3;
+    // 6. RESTO DE PACIENTES EN OTRAS SALAS (SI LOS HAY)
+    const salasYaListadas = ['Polivalente','SOP','UCI-E'];
+    const otrosActivos = data.pacientes.filter(p=>!p.egresado && p.estado!=='ingresado' && !p.fallecido && !salasYaListadas.includes(p.sala));
+    if(otrosActivos.length > 0){
+      line('OTROS PACIENTES EN SALAS',{size:12.5,bold:true,color:[0,119,182],lineHeight:6});
+      for(let i=0; i<otrosActivos.length; i++){
+        const p = otrosActivos[i];
+        line(formatearPacientePDF(p,i+1),{size:10,indent:4});
+        await renderizarFotosPacienteEnPDF(p, 8);
       }
     }
 
-    doc.save(`Informe_Guardia_Cirugia_${new Date().toISOString().slice(0,10)}.pdf`);
-  }catch(err){console.error(err);alert('Error generando PDF: '+err.message);}
+    const menu = document.getElementById('fabMenu');
+    if(menu && menu.style.display==='flex')toggleFabMenu();
+    doc.save(`Informe_Guardia_${new Date().toISOString().slice(0,10)}.pdf`);
+  }catch(e){console.error(e);alert('❌ Error al generar PDF: '+e.message);}
 }
-
-/* ============================================================
-   KEYBOARD MOBILE
-============================================================ */
-(function(){
-  const sel = 'input[type="text"],input[type="number"],textarea,select';
-  let timer = null;
-  function handleFocus(e){
-    if(!e.target.matches(sel))return;
-    const modal = e.target.closest('.modal-overlay');
-    if(!modal || modal.style.display!=='flex')return;
-    clearTimeout(timer);
-    document.body.classList.add('keyboard-open');
-    setTimeout(()=>{
-      const mc = modal.querySelector('.modal-content');
-      if(mc && e.target){
-        const r = e.target.getBoundingClientRect();
-        const mr = mc.getBoundingClientRect();
-        if(r.bottom > mr.bottom-20 || r.top < mr.top+20)e.target.scrollIntoView({behavior:'smooth',block:'center'});
-      }
-    },300);
-  }
-  function handleBlur(){
-    clearTimeout(timer);
-    timer = setTimeout(()=>{
-      const a = document.activeElement;
-      if(!a || !a.matches(sel))document.body.classList.remove('keyboard-open');
-    },150);
-  }
-  document.addEventListener('focusin',handleFocus,true);
-  document.addEventListener('focusout',handleBlur,true);
-})();
 
 /* ============================================================
    DRAG & DROP SALAS
 ============================================================ */
-let draggedSalaItem = null;
 function initDragDrop(){
-  const items = document.querySelectorAll('.sala-item-drag');
-  items.forEach(item=>{
-    item.addEventListener('dragstart',e=>{draggedSalaItem=item;item.classList.add('dragging');e.dataTransfer.effectAllowed='move';});
-    item.addEventListener('dragend',()=>{item.classList.remove('dragging');draggedSalaItem=null;});
+  let dragged = null;
+  document.querySelectorAll('.sala-item-drag').forEach(item=>{
+    item.addEventListener('dragstart',()=>{dragged=item;item.classList.add('dragging');});
+    item.addEventListener('dragend',()=>{item.classList.remove('dragging');dragged=null;});
     item.addEventListener('dragover',e=>e.preventDefault());
     item.addEventListener('drop',e=>{
       e.preventDefault();
-      if(draggedSalaItem && draggedSalaItem!==item){
-        const from = parseInt(draggedSalaItem.dataset.index);
-        const to = parseInt(item.dataset.index);
-        const [moved] = listadoSalas.splice(from,1);
+      if(dragged && dragged!==item){
+        const from = Number(dragged.dataset.index);
+        const to = Number(item.dataset.index);
+        const moved = listadoSalas.splice(from,1)[0];
         listadoSalas.splice(to,0,moved);
         guardarSalas();
-        mostrarGestionSalas();
         renderizarTodo();
+        mostrarGestionSalas();
       }
     });
   });
+}
+
+/* ============================================================
+   KEYBOARD VIEWPORT
+============================================================ */
+let viewportRaf=null;
+function handleViewportResize(){
+  if(!window.visualViewport)return;
+  if(viewportRaf)cancelAnimationFrame(viewportRaf);
+  viewportRaf = requestAnimationFrame(()=>{
+    const vv = window.visualViewport;
+    const kbOpen = window.innerHeight - vv.height > 150;
+    document.body.classList.toggle('keyboard-open',kbOpen);
+    document.querySelectorAll('.modal-overlay').forEach(o=>{
+      if(o.style.display==='flex'){
+        const mc = o.querySelector('.modal-content');
+        if(mc)mc.style.maxHeight = kbOpen?(vv.height-16)+'px':'90dvh';
+      }
+    });
+  });
+}
+if(window.visualViewport){
+  window.visualViewport.addEventListener('resize',handleViewportResize);
+  window.visualViewport.addEventListener('scroll',handleViewportResize);
+}
+document.addEventListener('focusin',e=>{
+  if(['INPUT','TEXTAREA','SELECT'].includes(e.target.tagName)){
+    setTimeout(()=>{if(e.target.closest('.modal-content'))e.target.scrollIntoView({behavior:'smooth',block:'center'});},300);
+  }
+});
+
+/* ============================================================
+   SERVICE WORKER
+============================================================ */
+if('serviceWorker' in navigator){
+  window.addEventListener('load',()=>{navigator.serviceWorker.register('./sw.js').catch(e=>console.error('SW error:',e));});
 }
 </script>
 </body>
