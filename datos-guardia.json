@@ -14,10 +14,45 @@
   ],
   "data": {
     "_v": 9,
-    "pacientes": [],
-    "pendientes": [],
+    "pacientes": [
+      {
+        "id": "1797259979024",
+        "nombre": "Ururkt",
+        "historiaClinica": null,
+        "edad": null,
+        "sexo": null,
+        "cama": null,
+        "diagnostico": "Policontuso",
+        "sala": "Cuerpo de Guardia",
+        "estado": "ingresado",
+        "reporte": "de cuidado",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": true,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [],
+        "comentarios": [],
+        "timeline": [],
+        "checklists": {},
+        "fotosCount": 0
+      }
+    ],
+    "pendientes": [
+      {
+        "id": "32fbd3e6-487a-487e-b3f8-ff799e958b0c",
+        "texto": "Ururkt - Cuerpo de Guardia (Sin cama): Policontuso",
+        "sala": "Cuerpo de Guardia",
+        "cama": null,
+        "completado": false,
+        "pacienteId": "1797259979024"
+      }
+    ],
     "recados": [],
     "guardiaInicio": 1797186193761
   },
-  "actualizadoEn": 1797186194538
+  "actualizadoEn": 1797259979730
 }
