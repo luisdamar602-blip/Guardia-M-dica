@@ -36,7 +36,15 @@
         "comentariosOperacion": null,
         "tareas": [],
         "comentarios": [],
-        "timeline": [],
+        "timeline": [
+          {
+            "id": "189c8953-93b4-47a1-a16d-cec8d5f8b2c8",
+            "tipo": "cambio",
+            "fecha": 1797259996216,
+            "texto": "📸 Foto añadida: Sin título",
+            "autor": "LuisDamar Martínez Hevia"
+          }
+        ],
         "checklists": {},
         "fotosCount": 0
       }
@@ -54,5 +62,5 @@
     "recados": [],
     "guardiaInicio": 1797186193761
   },
-  "actualizadoEn": 1797259979730
+  "actualizadoEn": 1797259996921
 }
