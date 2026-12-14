@@ -142,9 +142,25 @@ header p{font-size:11px;color:var(--text-light);margin-top:2px}
 .collapsible-body.open{display:block}
 
 .chips-row{display:flex;gap:5px;flex-wrap:wrap;margin:-4px 0 10px 0}
-.quick-chip{background:#f1f5f9;border:1px solid var(--border);color:var(--text);border-radius:14px;padding:4px 10px;font-size:11px;font-weight:500;cursor:pointer;transition:all .15s}
+.quick-chip{background:#f1f5f9;border:1px solid var(--border);color:var(--text);border-radius:14px;padding:5px 10px;font-size:11px;font-weight:500;cursor:pointer;transition:all .15s}
 .quick-chip:active{background:var(--primary-light);border-color:var(--primary)}
 .quick-chip.frecuente{background:#e0f2fe;border-color:#7dd3fc;color:#0369a1;font-weight:600}
+
+/* BOTONES DE SELECCIÓN TÁCTIL (SIN DESPLEGABLES) */
+.selector-group-label{font-size:11px;font-weight:700;color:var(--text-light);margin:4px 0 6px 0;text-transform:uppercase;letter-spacing:.4px}
+.chip-selector-grid{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+.chip-opt{flex:1 1 auto;min-width:calc(33.33% - 6px);background:#f8fafc;border:1.5px solid var(--border);color:var(--text);border-radius:10px;padding:9px 8px;font-size:12px;font-weight:600;cursor:pointer;text-align:center;transition:all .15s;user-select:none;display:inline-flex;align-items:center;justify-content:center;gap:4px}
+.chip-opt:active{transform:scale(.96)}
+.chip-opt.selected{background:var(--primary);border-color:var(--primary);color:#fff;box-shadow:0 2px 6px rgba(0,119,182,.25)}
+.chip-opt.selected.opt-obs{background:#0891b2;border-color:#0891b2}
+.chip-opt.selected.opt-ant{background:#d97706;border-color:#d97706}
+.chip-opt.selected.opt-cuidado{background:#475569;border-color:#475569}
+.chip-opt.selected.opt-grave-est{background:#9333ea;border-color:#9333ea}
+.chip-opt.selected.opt-grave{background:#d97706;border-color:#d97706}
+.chip-opt.selected.opt-critico{background:#dc2626;border-color:#dc2626}
+.chip-opt.selected.opt-emerg{background:#dc2626;border-color:#dc2626}
+.chip-opt.selected.opt-urg{background:#0284c7;border-color:#0284c7}
+.chip-opt.selected.opt-elec{background:#16a34a;border-color:#16a34a}
 
 .task-list{list-style:none}
 .task-item{display:flex;justify-content:space-between;align-items:center;padding:8px;border-bottom:1px solid var(--border);font-size:13px;gap:8px}
@@ -162,7 +178,7 @@ header p{font-size:11px;color:var(--text-light);margin-top:2px}
 .modal-content{background:#fff;padding:20px;border-radius:var(--radius) var(--radius) 0 0;width:100%;max-width:500px;max-height:90vh;max-height:90dvh;overflow-y:auto;-webkit-overflow-scrolling:touch;animation:slideUp .3s ease-out;margin:0 auto;padding-bottom:calc(20px + env(safe-area-inset-bottom,0px))}
 @keyframes slideUp{from{transform:translateY(100%);opacity:0}to{transform:translateY(0);opacity:1}}
 .modal-close{position:sticky;top:0;float:right;font-size:24px;cursor:pointer;color:#94a3b8;background:#fff;padding:0 4px;z-index:1}
-.modal-content h2{font-size:18px;margin-bottom:16px;color:var(--primary)}
+.modal-content h2{font-size:18px;margin-bottom:14px;color:var(--primary)}
 
 body.keyboard-open{overflow:hidden!important;height:100dvh}
 body.keyboard-open .modal-content{max-height:100dvh!important;overflow-y:auto;-webkit-overflow-scrolling:touch;padding-bottom:200px!important}
@@ -174,7 +190,7 @@ textarea{resize:vertical;min-height:50px;font-family:inherit}
 .campo-cama{transition:all .3s ease;overflow:hidden}
 .campo-cama.oculto{max-height:0!important;opacity:0;margin:0!important;padding:0!important;pointer-events:none}
 
-.checkbox-group{display:flex;align-items:center;gap:12px;margin-bottom:10px;padding:10px 14px;background:#f8fafc;border-radius:8px;cursor:pointer;transition:background .2s;border:1px solid var(--border)}
+.checkbox-group{display:flex;align-items:center;gap:12px;margin-bottom:12px;padding:10px 14px;background:#f8fafc;border-radius:8px;cursor:pointer;transition:background .2s;border:1px solid var(--border)}
 .checkbox-group:hover{background:#e8edf3}
 .checkbox-group input[type=checkbox]{display:none}
 .checkbox-group .checkmark{width:24px;height:24px;min-width:24px;background:#fff;border:2px solid #cbd5e1;border-radius:6px;display:flex;align-items:center;justify-content:center;transition:all .2s;flex-shrink:0}
@@ -203,6 +219,8 @@ textarea{resize:vertical;min-height:50px;font-family:inherit}
 .btn-menu-report{background-color:var(--whatsapp)!important;color:#fff!important;border-color:#20ba5a!important}
 .btn-menu-pdf{background-color:#dc2626!important;color:#fff!important;border-color:#b91c1c!important}
 .btn-menu-entrante{background-color:#2563eb!important;color:#fff!important;border-color:#1d4ed8!important}
+.btn-menu-obs{background-color:#ecfeff!important;color:#0e7490!important;border-color:#67e8f9!important}
+.btn-menu-ant{background-color:#fffbeb!important;color:#b45309!important;border-color:#fcd34d!important}
 
 #listaGeneralContainer{background:var(--card-bg);border-radius:var(--radius);padding:12px;border:1px solid var(--border);overflow-x:auto;-webkit-overflow-scrolling:touch}
 #listaGeneralContainer table{width:100%;border-collapse:collapse;font-size:12px;min-width:400px}
@@ -336,23 +354,23 @@ textarea{resize:vertical;min-height:50px;font-family:inherit}
   </div>
 </header>
 
-<!-- Modal de Guía Rápida para compañeros -->
+<!-- Modal de Guía Rápida -->
 <div class="modal-overlay" id="modalGuiaRapida" onclick="cerrarModalAfuera(event,'modalGuiaRapida')">
   <div class="modal-content">
     <span class="modal-close" onclick="cerrarModal('modalGuiaRapida')">&times;</span>
     <h2>❓ Guía Rápida de Herramientas</h2>
     <div style="font-size:13px;line-height:1.5;color:var(--text);display:flex;flex-direction:column;gap:10px;max-height:65vh;overflow-y:auto;padding-right:4px;">
       <div style="background:#f8fafc;padding:10px;border-radius:8px;border:1px solid var(--border);">
-        <strong>📥 Añadir Paciente / Pendiente / Recado:</strong><br>
-        Toca el botón azul <strong>+</strong> abajo a la derecha para ingresar un paciente nuevo, apuntar un pendiente quirúrgico, registrar un recado de guardia o generar el informe por WhatsApp.
+        <strong>📥 Añadir Paciente (Ingresado, Observación o Ingreso Anterior):</strong><br>
+        Toca el botón azul <strong>+</strong> abajo a la derecha y elige directamente <strong>📥 Añadir Ingresado</strong>, <strong>🔍 Añadir en Observación</strong> o <strong>📋 Añadir Ingreso Anterior</strong>. Dentro del formulario usa los botones táctiles rápidos para estado, gravedad y tipo.
       </div>
       <div style="background:#f8fafc;padding:10px;border-radius:8px;border:1px solid var(--border);">
         <strong>🔍 Ingresar desde Observación (en 🧰 Más):</strong><br>
         En pacientes en <strong>Observación</strong>, abre <strong>🧰 Más → 🏥 Ingresar</strong> para pasarlos a ingresado manteniendo o cambiando su diagnóstico, modificando su gravedad (reporte) y ajustando sala o cama.
       </div>
       <div style="background:#f8fafc;padding:10px;border-radius:8px;border:1px solid var(--border);">
-        <strong>📋 Tareas Pendientes:</strong><br>
-        En cada paciente toca <strong>📋 Tareas</strong> para apuntar y marcar los pendientes específicos de ese ingreso.
+        <strong>📄 Informe PDF Completo:</strong><br>
+        Desde <strong>⋯ Más → 📄 PDF Informe</strong> se genera el documento con ingresos, operados, pendientes, recados, fallecidos, <strong>pacientes dados de alta (egresados)</strong> y el <strong>anexo fotográfico</strong> de cada paciente.
       </div>
       <div style="background:#f8fafc;padding:10px;border-radius:8px;border:1px solid var(--border);">
         <strong>✅ Checklist por Diagnóstico:</strong><br>
@@ -361,18 +379,6 @@ textarea{resize:vertical;min-height:50px;font-family:inherit}
       <div style="background:#f8fafc;padding:10px;border-radius:8px;border:1px solid var(--border);">
         <strong>🩺 Pase de Visita (Ronda):</strong><br>
         Usa el botón <strong>🩺 Ronda</strong> en la pantalla principal para pasar visita cama por cama viendo notas y tareas pendientes.
-      </div>
-      <div style="background:#f8fafc;padding:10px;border-radius:8px;border:1px solid var(--border);">
-        <strong>🩸 Cirugía y Post-operatorio:</strong><br>
-        Usa <strong>🩸 Operar</strong> en el paciente (o marca un pendiente quirúrgico) para registrar cirugía realizada, diagnóstico operatorio, cambios de gravedad o ubicación y notas post-operatorias.
-      </div>
-      <div style="background:#f8fafc;padding:10px;border-radius:8px;border:1px solid var(--border);">
-        <strong>🖨️ Epicrisis, Fotos y Evolución (en 🧰 Más):</strong><br>
-        Desde <strong>🧰 Más</strong> puedes abrir <strong>📸 Fotos</strong>, <strong>🕐 Evolución</strong> (historial cronológico), <strong>🖨️ Epicrisis</strong> (exportar PDF clínico con evolución, checklists y fotos), marcar fallecido, egresar o borrar.
-      </div>
-      <div style="background:#f8fafc;padding:10px;border-radius:8px;border:1px solid var(--border);">
-        <strong>☁️ Sincronización GitHub y 🔐 Backup Cifrado:</strong><br>
-        En la barra superior usa <strong>☁️ GitHub</strong> para descargar/subir datos de la guardia, <strong>⚙️ Salas</strong> para administrar salas, y <strong>⋯ Más</strong> para exportar/restaurar backups cifrados o generar informes PDF.
       </div>
     </div>
     <button class="btn-main mt-8" onclick="cerrarModal('modalGuiaRapida')">Entendido</button>
@@ -539,7 +545,9 @@ textarea{resize:vertical;min-height:50px;font-family:inherit}
   <div class="floating-menu" id="fabMenu">
     <button class="btn-menu-item btn-menu-report" onclick="enviarInformeGuardia()">📋 Informe Guardia (WhatsApp)</button>
     <button class="btn-menu-item btn-menu-entrante" onclick="enviarInformeEntrante()">📋 Informe Entrante (WhatsApp)</button>
-    <button class="btn-menu-item" onclick="abrirModal('modalPaciente')">📥 Añadir Paciente</button>
+    <button class="btn-menu-item" onclick="abrirNuevoPacienteConEstado('ingresado')">📥 Añadir Ingresado</button>
+    <button class="btn-menu-item btn-menu-obs" onclick="abrirNuevoPacienteConEstado('observacion')">🔍 Añadir en Observación</button>
+    <button class="btn-menu-item btn-menu-ant" onclick="abrirNuevoPacienteConEstado('ingreso_anterior')">📋 Añadir Ingreso Anterior</button>
     <button class="btn-menu-item" onclick="abrirModal('modalPendiente')">⚡ Pendiente a Operar</button>
     <button class="btn-menu-item" onclick="abrirModal('modalRecado')">📝 Añadir Recado</button>
   </div>
@@ -604,23 +612,36 @@ textarea{resize:vertical;min-height:50px;font-family:inherit}
   </div>
 </div>
 
-<!-- MODAL: PACIENTE -->
+<!-- MODAL: PACIENTE (CON BOTONES TÁCTILES SIN DESPLEGABLES PARA ESTADOS) -->
 <div class="modal-overlay" id="modalPaciente" onclick="cerrarModalAfuera(event,'modalPaciente')">
   <div class="modal-content">
     <span class="modal-close" onclick="cerrarModal('modalPaciente')">&times;</span>
     <h2 id="modalPacienteTitulo">📥 Añadir Paciente</h2>
     <form id="pacienteForm" onsubmit="guardarPaciente(event)">
       <input type="hidden" id="editPacienteId">
+
+      <div class="selector-group-label">📌 Situación del paciente</div>
+      <input type="hidden" id="pEstado" value="ingresado">
+      <div class="chip-selector-grid" id="grupoEstadoPaciente">
+        <button type="button" class="chip-opt selected" data-val="ingresado" onclick="seleccionarOpcionChip('pEstado','grupoEstadoPaciente','ingresado')">🏥 Ingresado</button>
+        <button type="button" class="chip-opt opt-obs" data-val="observacion" onclick="seleccionarOpcionChip('pEstado','grupoEstadoPaciente','observacion')">🔍 Observación</button>
+        <button type="button" class="chip-opt opt-ant" data-val="ingreso_anterior" onclick="seleccionarOpcionChip('pEstado','grupoEstadoPaciente','ingreso_anterior')">📋 Ing. Anterior</button>
+      </div>
+
       <input type="text" id="pNombre" placeholder="Nombre completo (opcional)">
       <div class="form-row">
         <input type="text" id="pHistoriaClinica" placeholder="Nº HC (opcional)">
         <input type="number" id="pEdad" placeholder="Edad" min="0" max="120">
       </div>
-      <select id="pSexo">
-        <option value="">Sexo (opcional)</option>
-        <option value="M">Masculino</option>
-        <option value="F">Femenino</option>
-      </select>
+
+      <div class="selector-group-label">⚧ Sexo (opcional)</div>
+      <input type="hidden" id="pSexo" value="">
+      <div class="chip-selector-grid" id="grupoSexoPaciente">
+        <button type="button" class="chip-opt selected" data-val="" onclick="seleccionarOpcionChip('pSexo','grupoSexoPaciente','')">— Sin especificar</button>
+        <button type="button" class="chip-opt" data-val="M" onclick="seleccionarOpcionChip('pSexo','grupoSexoPaciente','M')">♂ Masculino</button>
+        <button type="button" class="chip-opt" data-val="F" onclick="seleccionarOpcionChip('pSexo','grupoSexoPaciente','F')">♀ Femenino</button>
+      </div>
+
       <select id="pSala" required onchange="toggleCampoCama()">
         <option value="" disabled selected>Seleccionar Sala</option>
       </select>
@@ -630,30 +651,33 @@ textarea{resize:vertical;min-height:50px;font-family:inherit}
       <div style="font-size:12px;color:var(--text-light);margin:-5px 0 10px 0;">
         <span id="camaLabel">💡 Opcional - solo para referencia</span>
       </div>
+
       <input type="text" id="pDiagnostico" placeholder="Diagnóstico u Operación" required>
       <div style="font-size:11px;color:var(--text-light);margin:-4px 0 6px 0;">⭐ Sugerencias (ordenadas por más usadas):</div>
       <div class="chips-row" id="chipsDiagnosticosPaciente"></div>
+
       <div class="checkbox-group" onclick="toggleCheckbox(event)">
         <input type="checkbox" id="pPendienteOperar">
         <span class="checkmark"></span>
         <label for="pPendienteOperar">⚡ Pendiente a Operar</label>
       </div>
-      <select id="pEstado" required>
-        <option value="ingresado">🏥 Ingresado</option>
-        <option value="observacion">🔍 En Observación</option>
-        <option value="ingreso_anterior">📋 Ingreso Anterior</option>
-      </select>
-      <select id="pReporte" required>
-        <option value="de cuidado">De cuidado</option>
-        <option value="grave estable">Grave estable</option>
-        <option value="grave">Grave</option>
-        <option value="critico">Crítico</option>
-      </select>
-      <select id="pTipo" required>
-        <option value="Urgencia">Urgencia</option>
-        <option value="Electivo">Electivo</option>
-        <option value="Emergencia">Emergencia</option>
-      </select>
+
+      <div class="selector-group-label">⚠️ Reporte / Gravedad</div>
+      <input type="hidden" id="pReporte" value="de cuidado">
+      <div class="chip-selector-grid" id="grupoReportePaciente">
+        <button type="button" class="chip-opt opt-cuidado selected" data-val="de cuidado" onclick="seleccionarOpcionChip('pReporte','grupoReportePaciente','de cuidado')">🟢 De cuidado</button>
+        <button type="button" class="chip-opt opt-grave-est" data-val="grave estable" onclick="seleccionarOpcionChip('pReporte','grupoReportePaciente','grave estable')">🟣 Grave estable</button>
+        <button type="button" class="chip-opt opt-grave" data-val="grave" onclick="seleccionarOpcionChip('pReporte','grupoReportePaciente','grave')">🟠 Grave</button>
+        <button type="button" class="chip-opt opt-critico" data-val="critico" onclick="seleccionarOpcionChip('pReporte','grupoReportePaciente','critico')">🔴 Crítico</button>
+      </div>
+
+      <div class="selector-group-label">🚑 Tipo de atención</div>
+      <input type="hidden" id="pTipo" value="Urgencia">
+      <div class="chip-selector-grid" id="grupoTipoPaciente">
+        <button type="button" class="chip-opt opt-urg selected" data-val="Urgencia" onclick="seleccionarOpcionChip('pTipo','grupoTipoPaciente','Urgencia')">⚡ Urgencia</button>
+        <button type="button" class="chip-opt opt-emerg" data-val="Emergencia" onclick="seleccionarOpcionChip('pTipo','grupoTipoPaciente','Emergencia')">🚨 Emergencia</button>
+        <button type="button" class="chip-opt opt-elec" data-val="Electivo" onclick="seleccionarOpcionChip('pTipo','grupoTipoPaciente','Electivo')">🗓️ Electivo</button>
+      </div>
 
       <div class="collapsible-section">
         <div class="collapsible-header" onclick="toggleCollapsible('secComentariosBody','secComentariosArrow')">
@@ -758,14 +782,15 @@ textarea{resize:vertical;min-height:50px;font-family:inherit}
 
     <div id="opOpcionesPostWrapper" style="display:none;background:#f8fafc;border:1px solid var(--border);border-radius:8px;padding:10px;margin-bottom:10px;">
       <div style="font-size:12px;font-weight:600;color:var(--text);margin-bottom:6px;">🩺 Actualizar tras la operación (opcional)</div>
-      <label style="font-size:11px;color:var(--text-light);display:block;margin-bottom:3px;">Cambiar reporte / gravedad</label>
-      <select id="opNuevoReporte" style="margin-bottom:8px;">
-        <option value="">Mantener gravedad actual</option>
-        <option value="de cuidado">De cuidado</option>
-        <option value="grave estable">Grave estable</option>
-        <option value="grave">Grave</option>
-        <option value="critico">Crítico</option>
-      </select>
+      <div class="selector-group-label">Reporte / Gravedad post-op</div>
+      <input type="hidden" id="opNuevoReporte" value="">
+      <div class="chip-selector-grid" id="grupoReporteOp" style="margin-bottom:8px;">
+        <button type="button" class="chip-opt selected" data-val="" onclick="seleccionarOpcionChip('opNuevoReporte','grupoReporteOp','')">Mantener</button>
+        <button type="button" class="chip-opt opt-cuidado" data-val="de cuidado" onclick="seleccionarOpcionChip('opNuevoReporte','grupoReporteOp','de cuidado')">🟢 Cuidado</button>
+        <button type="button" class="chip-opt opt-grave-est" data-val="grave estable" onclick="seleccionarOpcionChip('opNuevoReporte','grupoReporteOp','grave estable')">🟣 G. Estable</button>
+        <button type="button" class="chip-opt opt-grave" data-val="grave" onclick="seleccionarOpcionChip('opNuevoReporte','grupoReporteOp','grave')">🟠 Grave</button>
+        <button type="button" class="chip-opt opt-critico" data-val="critico" onclick="seleccionarOpcionChip('opNuevoReporte','grupoReporteOp','critico')">🔴 Crítico</button>
+      </div>
       <div class="form-row">
         <div>
           <label style="font-size:11px;color:var(--text-light);display:block;margin-bottom:3px;">Sala</label>
@@ -948,13 +973,14 @@ textarea{resize:vertical;min-height:50px;font-family:inherit}
     <label style="font-size:12px;font-weight:600;color:var(--text);display:block;margin-bottom:4px;">Diagnóstico de ingreso (mantener o cambiar)</label>
     <input type="text" id="obsNuevoDiagnostico" placeholder="Diagnóstico del paciente" required>
 
-    <label style="font-size:12px;font-weight:600;color:var(--text);display:block;margin-bottom:4px;">Gravedad / Reporte</label>
-    <select id="obsNuevaGravedad">
-      <option value="de cuidado">De cuidado</option>
-      <option value="grave estable">Grave estable</option>
-      <option value="grave">Grave</option>
-      <option value="critico">Crítico</option>
-    </select>
+    <div class="selector-group-label">⚠️ Gravedad / Reporte</div>
+    <input type="hidden" id="obsNuevaGravedad" value="de cuidado">
+    <div class="chip-selector-grid" id="grupoGravedadObs">
+      <button type="button" class="chip-opt opt-cuidado selected" data-val="de cuidado" onclick="seleccionarOpcionChip('obsNuevaGravedad','grupoGravedadObs','de cuidado')">🟢 De cuidado</button>
+      <button type="button" class="chip-opt opt-grave-est" data-val="grave estable" onclick="seleccionarOpcionChip('obsNuevaGravedad','grupoGravedadObs','grave estable')">🟣 Grave estable</button>
+      <button type="button" class="chip-opt opt-grave" data-val="grave" onclick="seleccionarOpcionChip('obsNuevaGravedad','grupoGravedadObs','grave')">🟠 Grave</button>
+      <button type="button" class="chip-opt opt-critico" data-val="critico" onclick="seleccionarOpcionChip('obsNuevaGravedad','grupoGravedadObs','critico')">🔴 Crítico</button>
+    </div>
 
     <div class="form-row">
       <div>
@@ -1032,7 +1058,45 @@ const SALAS_SIN_CAMA = ['Cuerpo de Guardia','Sala de Espera','Quirófano','Reani
 const PESO_GRAVEDAD = { 'critico': 4, 'grave': 3, 'grave estable': 2, 'de cuidado': 1 };
 
 /* ============================================================
-   FRECUENCIA DE DIAGNÓSTICOS Y OPERACIONES (RECOMENDACIONES DINÁMICAS)
+   BOTONES DE SELECCIÓN TÁCTIL (SIN DESPLEGABLES)
+============================================================ */
+function seleccionarOpcionChip(inputId, groupId, val){
+  const inp = document.getElementById(inputId);
+  if(inp) inp.value = val;
+  const grp = document.getElementById(groupId);
+  if(!grp) return;
+  grp.querySelectorAll('.chip-opt').forEach(btn=>{
+    btn.classList.toggle('selected', btn.getAttribute('data-val') === String(val));
+  });
+}
+
+function abrirNuevoPacienteConEstado(estadoInicial = 'ingresado'){
+  resetFormulario();
+  seleccionarOpcionChip('pEstado', 'grupoEstadoPaciente', estadoInicial);
+
+  const tituloEl = document.getElementById('modalPacienteTitulo');
+  const btnEl = document.getElementById('btnSubmitPaciente');
+  const selSala = document.getElementById('pSala');
+
+  if(estadoInicial === 'observacion'){
+    if(tituloEl) tituloEl.textContent = '🔍 Añadir en Observación';
+    if(btnEl) btnEl.textContent = 'Guardar en Observación';
+    if(selSala && listadoSalas.includes('Cuerpo de Guardia')){
+      selSala.value = 'Cuerpo de Guardia';
+    }
+  } else if(estadoInicial === 'ingreso_anterior'){
+    if(tituloEl) tituloEl.textContent = '📋 Añadir Ingreso Anterior';
+    if(btnEl) btnEl.textContent = 'Guardar Ingreso Anterior';
+  } else {
+    if(tituloEl) tituloEl.textContent = '📥 Añadir Paciente Ingresado';
+    if(btnEl) btnEl.textContent = 'Admitir Paciente';
+  }
+
+  abrirModal('modalPaciente');
+}
+
+/* ============================================================
+   FRECUENCIA DE DIAGNÓSTICOS Y OPERACIONES
 ============================================================ */
 const DIAGNOSTICOS_BASE = [
   'Apendicitis aguda',
@@ -2454,7 +2518,7 @@ function abrirModalIngresarObservacion(pacienteId){
   document.getElementById('obsIngresarPacienteInfo').textContent =
     `Paciente: ${p.nombre||'Anónimo'} · Actual: ${p.sala}${p.cama?' C'+p.cama:''} · Gravedad: ${p.reporte||'de cuidado'}`;
   document.getElementById('obsNuevoDiagnostico').value = p.diagnostico || '';
-  document.getElementById('obsNuevaGravedad').value = p.reporte || 'de cuidado';
+  seleccionarOpcionChip('obsNuevaGravedad', 'grupoGravedadObs', p.reporte || 'de cuidado');
 
   const selSala = document.getElementById('obsNuevaSala');
   selSala.innerHTML = '';
@@ -3163,13 +3227,13 @@ function prepararEdicion(id){
   document.getElementById('pNombre').value = p.nombre==='Anónimo'?'':p.nombre;
   document.getElementById('pHistoriaClinica').value = p.historiaClinica||'';
   document.getElementById('pEdad').value = p.edad||'';
-  document.getElementById('pSexo').value = p.sexo||'';
+  seleccionarOpcionChip('pSexo', 'grupoSexoPaciente', p.sexo||'');
   document.getElementById('pCama').value = p.cama||'';
   document.getElementById('pDiagnostico').value = p.diagnostico;
   document.getElementById('pSala').value = p.sala;
-  document.getElementById('pEstado').value = p.estado||'ingresado';
-  document.getElementById('pReporte').value = p.reporte||'de cuidado';
-  document.getElementById('pTipo').value = p.tipo||'Urgencia';
+  seleccionarOpcionChip('pEstado', 'grupoEstadoPaciente', p.estado||'ingresado');
+  seleccionarOpcionChip('pReporte', 'grupoReportePaciente', p.reporte||'de cuidado');
+  seleccionarOpcionChip('pTipo', 'grupoTipoPaciente', p.tipo||'Urgencia');
   document.getElementById('pPendienteOperar').checked = p.pendienteOperar||false;
   document.getElementById('modalPacienteTitulo').textContent = "✏️ Editar Paciente";
   document.getElementById('btnSubmitPaciente').textContent = "Actualizar";
@@ -3213,8 +3277,11 @@ function alternarEgreso(id){
   const p = data.pacientes.find(p=>String(p.id)===String(id));
   if(p){
     p.egresado = !p.egresado;
-    if(p.egresado)data.pendientes = data.pendientes.filter(item=>String(item.pacienteId)!==String(p.id));
-    addTimeline(p,'cambio',p.egresado?'Paciente egresado':'Paciente restaurado');
+    if(p.egresado){
+      p.fechaEgreso = Date.now();
+      data.pendientes = data.pendientes.filter(item=>String(item.pacienteId)!==String(p.id));
+    }
+    addTimeline(p,'cambio',p.egresado?'Paciente egresado / dado de alta':'Paciente restaurado');
     guardarEnLocalStorage();
     renderizarTodo();
   }
@@ -3236,6 +3303,10 @@ function resetFormulario(){
   document.getElementById('pPendienteOperar').checked = false;
   document.getElementById('modalPacienteTitulo').textContent = "📥 Añadir Paciente";
   document.getElementById('btnSubmitPaciente').textContent = "Admitir Paciente";
+  seleccionarOpcionChip('pEstado', 'grupoEstadoPaciente', 'ingresado');
+  seleccionarOpcionChip('pSexo', 'grupoSexoPaciente', '');
+  seleccionarOpcionChip('pReporte', 'grupoReportePaciente', 'de cuidado');
+  seleccionarOpcionChip('pTipo', 'grupoTipoPaciente', 'Urgencia');
   tareasTemporales = [];
   comentariosTemporales = [];
   document.getElementById('pListaTareas').innerHTML = '';
@@ -3245,7 +3316,6 @@ function resetFormulario(){
   document.getElementById('pNombre').value = '';
   document.getElementById('pHistoriaClinica').value = '';
   document.getElementById('pEdad').value = '';
-  document.getElementById('pSexo').value = '';
   document.getElementById('pCama').value = '';
   setCollapsibleState('secComentariosBody','secComentariosArrow',false);
   setCollapsibleState('secTareasBody','secTareasArrow',false);
@@ -3705,7 +3775,7 @@ function completarPendiente(id){
     const pac = item.pacienteId ? data.pacientes.find(p=>String(p.id)===String(item.pacienteId)) : null;
     if(pac){
       opWrap.style.display = 'block';
-      document.getElementById('opNuevoReporte').value = '';
+      seleccionarOpcionChip('opNuevoReporte', 'grupoReporteOp', '');
       const selSala = document.getElementById('opNuevaSala');
       selSala.innerHTML = '';
       listadoSalas.forEach(s=>{
@@ -3944,13 +4014,6 @@ function abrirModal(id){
   }
   if(id==='modalPaciente'){
     renderizarChipsSugerencias();
-    if(!document.getElementById('editPacienteId').value){
-      document.getElementById('pNombre').value = '';
-      document.getElementById('pHistoriaClinica').value = '';
-      document.getElementById('pEdad').value = '';
-      document.getElementById('pSexo').value = '';
-      document.getElementById('pPendienteOperar').checked = false;
-    }
     toggleCampoCama();
   }
 }
@@ -3991,7 +4054,7 @@ function reiniciarGuardia(){
 }
 
 /* ============================================================
-   INFORMES
+   INFORMES WHATSAPP
 ============================================================ */
 function formatearPacienteInline(p,n){
   const ubic = p.cama?`${p.sala}, C${p.cama}`:p.sala;
@@ -4077,6 +4140,10 @@ function enviarInformeGuardia(){
     const cond = i.conducta ? ` — Conducta: ${i.conducta}` : '';
     t += `${n+1}. ${est} ${i.texto}${cond}\n`;
   });
+  t += `\n🚪 *DADOS DE ALTA (EGRESADOS):*\n`;
+  const egr = data.pacientes.filter(p=>p.egresado===true);
+  if(egr.length===0)t += `• Sin egresados.\n`;
+  else egr.forEach((p,i)=>t += formatearPacienteInline(p,i+1)+'\n');
   t += `\n💔 *FALLECIDOS:*\n`;
   const fal = data.pacientes.filter(p=>p.fallecido===true);
   if(fal.length===0)t += `• Sin fallecidos.\n`;
@@ -4088,9 +4155,9 @@ function enviarInformeGuardia(){
 }
 
 /* ============================================================
-   PDF GENERAL
+   PDF GENERAL (CON PACIENTES EGRESADOS Y ANEXO FOTOGRÁFICO)
 ============================================================ */
-function generarPDFInforme(){
+async function generarPDFInforme(){
   const fecha = new Date().toLocaleDateString('es-ES',{weekday:'long',year:'numeric',month:'long',day:'numeric'});
   try{
     const {jsPDF} = window.jspdf;
@@ -4117,6 +4184,7 @@ function generarPDFInforme(){
 
     const secciones = [
       {titulo:'INGRESOS',filtro:p=>!p.egresado&&p.estado==='ingresado'},
+      {titulo:'EN OBSERVACIÓN',filtro:p=>!p.egresado&&p.estado==='observacion'},
       {titulo:'POLIVALENTE',filtro:p=>!p.egresado&&p.sala==='Polivalente'},
       {titulo:'SOP',filtro:p=>!p.egresado&&p.sala==='SOP'},
     ];
@@ -4135,6 +4203,7 @@ function generarPDFInforme(){
       line(`${i+1}. ${p.nombre||'Anónimo'}`,{size:10,indent:3,bold:true});
       line(`Cirugía: ${p.cirugiaRealizada||'N/A'}`,{indent:8,size:9.5});
       line(`Dx Op: ${p.diagnosticoOperatorio||'N/A'}`,{indent:8,size:9.5});
+      if(p.comentariosOperacion)line(`Comentarios: ${p.comentariosOperacion}`,{indent:8,size:9.5});
     });
     y += 3;
 
@@ -4153,61 +4222,142 @@ function generarPDFInforme(){
     });
     y += 3;
 
+    // 4. PACIENTES DADOS DE ALTA (EGRESADOS) DESCRITOS EN EL PDF
+    line('PACIENTES DADOS DE ALTA (EGRESADOS):',{size:12,bold:true,color:[22,101,52]});
+    const egresados = data.pacientes.filter(p=>p.egresado===true);
+    if(egresados.length===0){
+      line('- Sin pacientes dados de alta.',{size:10,indent:3,color:[100,116,139]});
+    } else {
+      egresados.forEach((p,i)=>{
+        const ub = p.cama ? `${p.sala}, C${p.cama}` : p.sala;
+        const hc = p.historiaClinica ? ` [HC: ${p.historiaClinica}]` : '';
+        const edadSexo = [p.edad ? `${p.edad}a` : '', p.sexo || ''].filter(Boolean).join(' ');
+        const meta = edadSexo ? ` (${edadSexo})` : '';
+        line(`${i+1}. ${p.nombre||'Anónimo'}${meta}${hc} - Sala previa: ${ub}`,{size:10,indent:3,bold:true});
+        line(`Diagnóstico: ${getDiagnosticoMostrar(p)}${p.operado && p.cirugiaRealizada ? ` | Cirugía: ${p.cirugiaRealizada}` : ''}`,{indent:8,size:9.5});
+        if(p.fechaEgreso){
+          line(`Fecha/Hora de alta: ${formatHora(p.fechaEgreso)}`,{indent:8,size:9,color:[100,116,139]});
+        }
+        const coms = p.comentarios || [];
+        if(coms.length > 0){
+          const ultNota = coms[coms.length - 1];
+          line(`Nota / Evolución al alta: ${ultNota.texto}`,{indent:8,size:9.5,color:[30,41,59]});
+        }
+        y += 1.5;
+      });
+    }
+    y += 3;
+
     line('FALLECIDOS:',{size:12,bold:true,color:[0,95,138]});
     const fal = data.pacientes.filter(p=>p.fallecido===true);
     if(fal.length===0)line('- Sin fallecidos.',{size:10,indent:3,color:[100,116,139]});
-    else fal.forEach((p,i)=>line(`${i+1}. ${p.nombre||'Anónimo'} (${p.sala}) - ${getDiagnosticoMostrar(p)}`,{size:10,indent:3}));
+    else fal.forEach((p,i)=>{
+      const ub = p.cama?`${p.sala}, C${p.cama}`:p.sala;
+      line(`${i+1}. ${p.nombre||'Anónimo'} (${ub}) - ${getDiagnosticoMostrar(p)}`,{size:10,indent:3});
+    });
 
-    const fechaArchivo = new Date().toISOString().slice(0,10);
-    doc.save(`Informe_Guardia_${fechaArchivo}.pdf`);
+    // 3. ANEXO FOTOGRÁFICO DE TODOS LOS PACIENTES CON FOTOS EN EL INFORME DE GUARDIA
+    const pacientesConFotos = data.pacientes
+      .map(p => ({ paciente: p, fotos: getFotosPaciente(p.id) }))
+      .filter(entry => entry.fotos && entry.fotos.length > 0);
+
+    if(pacientesConFotos.length > 0){
+      doc.addPage();
+      y = margin;
+      doc.setFontSize(15);doc.setFont('helvetica','bold');doc.setTextColor(0,119,182);
+      doc.text('ANEXO FOTOGRÁFICO DE LA GUARDIA',margin,y);
+      y += 8;
+
+      for(const {paciente: p, fotos} of pacientesConFotos){
+        if(y > 235){ doc.addPage(); y = margin; }
+        const ub = p.cama ? `${p.sala}, C${p.cama}` : p.sala;
+        const hc = p.historiaClinica ? ` [HC: ${p.historiaClinica}]` : '';
+        const estadoTag = p.egresado ? ' [EGRESADO]' : (p.fallecido ? ' [FALLECIDO]' : '');
+        line(`${p.nombre||'Anónimo'}${hc} (${ub}) - ${getDiagnosticoMostrar(p)}${estadoTag}`,{size:11,bold:true,color:[0,95,138]});
+        y += 2;
+
+        for(const f of fotos){
+          if(y > 220){ doc.addPage(); y = margin; }
+          try{
+            const imgData = f.dataUrl;
+            const img = new Image();
+            await new Promise((res,rej)=>{ img.onload=res; img.onerror=rej; img.src=imgData; });
+            const ratio = img.width / img.height;
+            let w = 85;
+            let h = w / ratio;
+            if(h > 75){ h = 75; w = h * ratio; }
+            doc.addImage(imgData,'JPEG',margin+4,y,w,h);
+            doc.setFontSize(9);doc.setFont('helvetica','normal');doc.setTextColor(60,60,60);
+            doc.text(limpiarTextoPDF(`${f.titulo||'Sin título'} [${f.tipo||'foto'}] - ${formatHora(f.fecha)}`),margin+4,y+h+4);
+            y += h + 11;
+          }catch(errImg){
+            console.error('Error cargando foto en informe PDF:', errImg);
+          }
+        }
+        y += 3;
+      }
+    }
+
+    doc.save(`Informe_Guardia_${new Date().toISOString().slice(0,10)}.pdf`);
   }catch(err){console.error(err);alert('Error generando PDF: '+err.message);}
-  const menu = document.getElementById('fabMenu');
-  if(menu && menu.style.display==='flex')toggleFabMenu();
 }
+
+/* ============================================================
+   KEYBOARD MOBILE
+============================================================ */
+(function(){
+  const sel = 'input[type="text"],input[type="number"],textarea,select';
+  let timer = null;
+  function handleFocus(e){
+    if(!e.target.matches(sel))return;
+    const modal = e.target.closest('.modal-overlay');
+    if(!modal || modal.style.display!=='flex')return;
+    clearTimeout(timer);
+    document.body.classList.add('keyboard-open');
+    setTimeout(()=>{
+      const mc = modal.querySelector('.modal-content');
+      if(mc && e.target){
+        const r = e.target.getBoundingClientRect();
+        const mr = mc.getBoundingClientRect();
+        if(r.bottom > mr.bottom-20 || r.top < mr.top+20)e.target.scrollIntoView({behavior:'smooth',block:'center'});
+      }
+    },300);
+  }
+  function handleBlur(){
+    clearTimeout(timer);
+    timer = setTimeout(()=>{
+      const a = document.activeElement;
+      if(!a || !a.matches(sel))document.body.classList.remove('keyboard-open');
+    },150);
+  }
+  document.addEventListener('focusin',handleFocus,true);
+  document.addEventListener('focusout',handleBlur,true);
+})();
 
 /* ============================================================
    DRAG & DROP SALAS
 ============================================================ */
+let draggedSalaItem = null;
 function initDragDrop(){
   const items = document.querySelectorAll('.sala-item-drag');
-  let dragSrc = null;
   items.forEach(item=>{
-    item.addEventListener('dragstart',function(e){dragSrc=this;this.classList.add('dragging');e.dataTransfer.effectAllowed='move';e.dataTransfer.setData('text/html',this.innerHTML);});
-    item.addEventListener('dragover',function(e){e.preventDefault();e.dataTransfer.dropEffect='move';});
-    item.addEventListener('drop',function(e){
+    item.addEventListener('dragstart',e=>{draggedSalaItem=item;item.classList.add('dragging');e.dataTransfer.effectAllowed='move';});
+    item.addEventListener('dragend',()=>{item.classList.remove('dragging');draggedSalaItem=null;});
+    item.addEventListener('dragover',e=>e.preventDefault());
+    item.addEventListener('drop',e=>{
       e.preventDefault();
-      if(dragSrc!==this){
-        const srcIdx = Number(dragSrc.dataset.index);
-        const tgtIdx = Number(this.dataset.index);
-        const [moved] = listadoSalas.splice(srcIdx,1);
-        listadoSalas.splice(tgtIdx,0,moved);
+      if(draggedSalaItem && draggedSalaItem!==item){
+        const from = parseInt(draggedSalaItem.dataset.index);
+        const to = parseInt(item.dataset.index);
+        const [moved] = listadoSalas.splice(from,1);
+        listadoSalas.splice(to,0,moved);
         guardarSalas();
+        mostrarGestionSalas();
         renderizarTodo();
       }
     });
-    item.addEventListener('dragend',function(){this.classList.remove('dragging');});
   });
 }
-
-/* ============================================================
-   TECLADO MÓVIL EN MODALES
-============================================================ */
-document.addEventListener('focusin', e=>{
-  if(e.target.closest('.modal-content') && (e.target.tagName==='INPUT'||e.target.tagName==='TEXTAREA'||e.target.tagName==='SELECT')){
-    document.body.classList.add('keyboard-open');
-    setTimeout(()=>e.target.scrollIntoView({behavior:'smooth',block:'center'}),300);
-  }
-});
-document.addEventListener('focusout', e=>{
-  if(e.target.closest('.modal-content')){
-    setTimeout(()=>{
-      const active = document.activeElement;
-      if(!active || !active.closest('.modal-content') || (active.tagName!=='INPUT' && active.tagName!=='TEXTAREA' && active.tagName!=='SELECT')){
-        document.body.classList.remove('keyboard-open');
-      }
-    },150);
-  }
-});
 </script>
 </body>
 </html>
