@@ -4177,18 +4177,45 @@ async function generarPDFInforme(){
         doc.text(l,margin+indent,y);y+=lineHeight;
       });
     }
+
+    async function renderizarFotosPacienteEnPDF(p, indentExtra = 8){
+      const fotos = getFotosPaciente(p.id);
+      if(!fotos || fotos.length === 0) return;
+      y += 1.5;
+      line(`Fotos adjuntas (${fotos.length}):`, {size:9, bold:true, indent:indentExtra, color:[157,23,77], lineHeight:4.5});
+      for(const f of fotos){
+        if(y > 225){ doc.addPage(); y = margin; }
+        try{
+          const imgData = f.dataUrl;
+          const img = new Image();
+          await new Promise((res,rej)=>{ img.onload=res; img.onerror=rej; img.src=imgData; });
+          const ratio = img.width / img.height;
+          let w = 68;
+          let h = w / ratio;
+          if(h > 58){ h = 58; w = h * ratio; }
+          doc.addImage(imgData,'JPEG',margin + indentExtra,y,w,h);
+          doc.setFontSize(8.5);doc.setFont('helvetica','normal');doc.setTextColor(80,80,80);
+          doc.text(limpiarTextoPDF(`${f.titulo||'Sin título'} [${f.tipo||'foto'}] - ${formatHora(f.fecha)}`),margin + indentExtra,y+h+3.8);
+          y += h + 8.5;
+        }catch(errImg){
+          console.error('Error cargando foto en informe PDF:', errImg);
+        }
+      }
+      y += 1;
+    }
+
     doc.setFontSize(18);doc.setFont('helvetica','bold');doc.setTextColor(0,119,182);
     doc.text('INFORME DE GUARDIA - CIRUGÍA GENERAL',margin,y);y+=7;
     doc.setFontSize(11);doc.setFont('helvetica','normal');doc.setTextColor(80,80,80);
     doc.text(limpiarTextoPDF(fecha),margin,y);y+=9;
 
-    const secciones = [
+    // 1. RESUMEN DE GUARDIA (IGUAL AL PDF MODELO)
+    const seccionesResumen = [
       {titulo:'INGRESOS',filtro:p=>!p.egresado&&p.estado==='ingresado'},
-      {titulo:'EN OBSERVACIÓN',filtro:p=>!p.egresado&&p.estado==='observacion'},
       {titulo:'POLIVALENTE',filtro:p=>!p.egresado&&p.sala==='Polivalente'},
       {titulo:'SOP',filtro:p=>!p.egresado&&p.sala==='SOP'},
     ];
-    secciones.forEach(({titulo,filtro})=>{
+    seccionesResumen.forEach(({titulo,filtro})=>{
       line(titulo+':',{size:12,bold:true,color:[0,95,138]});
       const lista = data.pacientes.filter(filtro);
       if(lista.length===0)line('- Sin pacientes.',{size:10,indent:3,color:[100,116,139]});
@@ -4213,39 +4240,13 @@ async function generarPDFInforme(){
     else pend.forEach((i,n)=>line(`${n+1}. ${i.texto}`,{size:10,indent:3}));
     y += 3;
 
-    line('RECADOS:',{size:12,bold:true,color:[0,95,138]});
+    line('RECADOS Y RESOLUCIÓN:',{size:12,bold:true,color:[0,95,138]});
     if(data.recados.length===0)line('- Sin recados.',{size:10,indent:3,color:[100,116,139]});
     else data.recados.forEach((i,n)=>{
       const est = i.completado ? '[RESUELTO]' : '[PENDIENTE]';
       const cond = i.conducta ? ` - Conducta: ${i.conducta}` : '';
       line(`${n+1}. ${est} ${i.texto}${cond}`,{size:10,indent:3});
     });
-    y += 3;
-
-    // 4. PACIENTES DADOS DE ALTA (EGRESADOS) DESCRITOS EN EL PDF
-    line('PACIENTES DADOS DE ALTA (EGRESADOS):',{size:12,bold:true,color:[22,101,52]});
-    const egresados = data.pacientes.filter(p=>p.egresado===true);
-    if(egresados.length===0){
-      line('- Sin pacientes dados de alta.',{size:10,indent:3,color:[100,116,139]});
-    } else {
-      egresados.forEach((p,i)=>{
-        const ub = p.cama ? `${p.sala}, C${p.cama}` : p.sala;
-        const hc = p.historiaClinica ? ` [HC: ${p.historiaClinica}]` : '';
-        const edadSexo = [p.edad ? `${p.edad}a` : '', p.sexo || ''].filter(Boolean).join(' ');
-        const meta = edadSexo ? ` (${edadSexo})` : '';
-        line(`${i+1}. ${p.nombre||'Anónimo'}${meta}${hc} - Sala previa: ${ub}`,{size:10,indent:3,bold:true});
-        line(`Diagnóstico: ${getDiagnosticoMostrar(p)}${p.operado && p.cirugiaRealizada ? ` | Cirugía: ${p.cirugiaRealizada}` : ''}`,{indent:8,size:9.5});
-        if(p.fechaEgreso){
-          line(`Fecha/Hora de alta: ${formatHora(p.fechaEgreso)}`,{indent:8,size:9,color:[100,116,139]});
-        }
-        const coms = p.comentarios || [];
-        if(coms.length > 0){
-          const ultNota = coms[coms.length - 1];
-          line(`Nota / Evolución al alta: ${ultNota.texto}`,{indent:8,size:9.5,color:[30,41,59]});
-        }
-        y += 1.5;
-      });
-    }
     y += 3;
 
     line('FALLECIDOS:',{size:12,bold:true,color:[0,95,138]});
@@ -4256,49 +4257,120 @@ async function generarPDFInforme(){
       line(`${i+1}. ${p.nombre||'Anónimo'} (${ub}) - ${getDiagnosticoMostrar(p)}`,{size:10,indent:3});
     });
 
-    // 3. ANEXO FOTOGRÁFICO DE TODOS LOS PACIENTES CON FOTOS EN EL INFORME DE GUARDIA
-    const pacientesConFotos = data.pacientes
-      .map(p => ({ paciente: p, fotos: getFotosPaciente(p.id) }))
-      .filter(entry => entry.fotos && entry.fotos.length > 0);
-
-    if(pacientesConFotos.length > 0){
+    // 2. EPICRISIS DE PACIENTES POR LOCALIZACIÓN (CON FOTOS DE CADA PACIENTE)
+    const pacientesActivos = data.pacientes.filter(p => !p.egresado);
+    if(pacientesActivos.length > 0){
       doc.addPage();
       y = margin;
-      doc.setFontSize(15);doc.setFont('helvetica','bold');doc.setTextColor(0,119,182);
-      doc.text('ANEXO FOTOGRÁFICO DE LA GUARDIA',margin,y);
+      doc.setFontSize(14);doc.setFont('helvetica','bold');doc.setTextColor(0,119,182);
+      doc.text('EPICRISIS DE PACIENTES POR LOCALIZACIÓN',margin,y);
       y += 8;
 
-      for(const {paciente: p, fotos} of pacientesConFotos){
-        if(y > 235){ doc.addPage(); y = margin; }
-        const ub = p.cama ? `${p.sala}, C${p.cama}` : p.sala;
-        const hc = p.historiaClinica ? ` [HC: ${p.historiaClinica}]` : '';
-        const estadoTag = p.egresado ? ' [EGRESADO]' : (p.fallecido ? ' [FALLECIDO]' : '');
-        line(`${p.nombre||'Anónimo'}${hc} (${ub}) - ${getDiagnosticoMostrar(p)}${estadoTag}`,{size:11,bold:true,color:[0,95,138]});
-        y += 2;
+      const salasOrdenadas = [...listadoSalas];
+      pacientesActivos.forEach(p => {
+        if(p.sala && !salasOrdenadas.includes(p.sala)) salasOrdenadas.push(p.sala);
+      });
 
-        for(const f of fotos){
-          if(y > 220){ doc.addPage(); y = margin; }
-          try{
-            const imgData = f.dataUrl;
-            const img = new Image();
-            await new Promise((res,rej)=>{ img.onload=res; img.onerror=rej; img.src=imgData; });
-            const ratio = img.width / img.height;
-            let w = 85;
-            let h = w / ratio;
-            if(h > 75){ h = 75; w = h * ratio; }
-            doc.addImage(imgData,'JPEG',margin+4,y,w,h);
-            doc.setFontSize(9);doc.setFont('helvetica','normal');doc.setTextColor(60,60,60);
-            doc.text(limpiarTextoPDF(`${f.titulo||'Sin título'} [${f.tipo||'foto'}] - ${formatHora(f.fecha)}`),margin+4,y+h+4);
-            y += h + 11;
-          }catch(errImg){
-            console.error('Error cargando foto en informe PDF:', errImg);
+      for(const sala of salasOrdenadas){
+        const pacsSala = pacientesActivos
+          .filter(p => p.sala === sala)
+          .sort((a,b) => (parseInt(a.cama)||9999) - (parseInt(b.cama)||9999));
+        if(pacsSala.length === 0) continue;
+
+        if(y > 260){ doc.addPage(); y = margin; }
+        line(`LOCALIZACIÓN: ${sala.toUpperCase()} (${pacsSala.length})`,{size:11.5,bold:true,color:[0,95,138]});
+        y += 1;
+
+        for(let i = 0; i < pacsSala.length; i++){
+          const p = pacsSala[i];
+          if(y > 250){ doc.addPage(); y = margin; }
+          const camaTxt = p.cama ? `(Cama ${p.cama})` : '(Sin cama)';
+          line(`${i+1}. ${p.nombre||'Anónimo'} ${camaTxt}`,{size:10.5,bold:true,indent:3});
+
+          const meta = [
+            p.historiaClinica ? `HC: ${p.historiaClinica}` : '',
+            p.edad ? `${p.edad} años` : '',
+            p.sexo ? `Sexo: ${p.sexo}` : ''
+          ].filter(Boolean).join(' - ');
+          if(meta) line(meta,{size:9.5,indent:6,color:[71,85,105]});
+
+          const estadoTxt = p.fallecido ? 'Fallecido' : (p.pendienteOperar ? 'Pendiente a operar' : (p.operado ? 'Operado' : (p.estado||'ingresado')));
+          line(`Estado: ${estadoTxt} - Gravedad: ${(p.reporte||'de cuidado').toUpperCase()} - Tipo: ${p.tipo||'Urgencia'}`,{size:9.5,indent:6});
+          line(`Diagnóstico: ${p.diagnostico||'Sin diagnóstico'}`,{size:9.5,indent:6});
+
+          if(p.operado){
+            line(`Cirugía realizada: ${p.cirugiaRealizada||'N/A'}`,{size:9.5,indent:6,color:[109,40,217]});
+            line(`Diagnóstico operatorio: ${p.diagnosticoOperatorio||'N/A'}`,{size:9.5,indent:6,color:[109,40,217]});
           }
+
+          // Evolución cronológica del paciente
+          const eventos = [];
+          eventos.push({fecha: Number(p.id)||0, texto: `Ingreso en ${p.sala}${p.cama?' C'+p.cama:''} - ${p.diagnostico||''}`});
+          getTimeline(p).forEach(t => eventos.push({fecha: Number(t.fecha)||0, texto: t.texto}));
+          (p.comentarios||[]).forEach(c => eventos.push({fecha: Number(c.fecha)||0, texto: `Nota${c.autor?' ('+c.autor+')':''}: ${c.texto}`}));
+          (p.tareas||[]).filter(t => t.completado).forEach(t => eventos.push({fecha: Number(t.completadoFecha||p.id)||0, texto: `Tarea completada: ${t.texto}`}));
+          if(p.operado){
+            eventos.push({fecha: Number(p.operadoFecha||p.id)||0, texto: `Operado: ${p.cirugiaRealizada||''} - Dx Op: ${p.diagnosticoOperatorio||''}`});
+          }
+          eventos.sort((a,b) => a.fecha - b.fecha);
+
+          line('Evolución:',{size:9.5,bold:true,indent:6,color:[51,65,85]});
+          eventos.forEach(ev => {
+            line(`- ${formatHora(ev.fecha)} - ${ev.texto}`,{size:9,indent:9,color:[51,65,85],lineHeight:4.6});
+          });
+
+          // Fotos individuales del paciente justo debajo de su epicrisis
+          await renderizarFotosPacienteEnPDF(p, 6);
+          y += 2.5;
         }
         y += 3;
       }
     }
 
-    doc.save(`Informe_Guardia_${new Date().toISOString().slice(0,10)}.pdf`);
+    // 3. EGRESADOS AL FINAL DEL DOCUMENTO (CON SUS DATOS, EVOLUCIÓN Y FOTOS)
+    const egresados = data.pacientes.filter(p => p.egresado === true);
+    if(y > 240){ doc.addPage(); y = margin; }
+    else { y += 4; }
+
+    doc.setFontSize(14);doc.setFont('helvetica','bold');doc.setTextColor(22,101,52);
+    doc.text(`PACIENTES EGRESADOS (DADOS DE ALTA) (${egresados.length})`,margin,y);
+    y += 7;
+
+    if(egresados.length === 0){
+      line('- Sin pacientes egresados en esta guardia.',{size:10,indent:3,color:[100,116,139]});
+    } else {
+      for(let i = 0; i < egresados.length; i++){
+        const p = egresados[i];
+        if(y > 245){ doc.addPage(); y = margin; }
+        const ub = p.cama ? `${p.sala}, C${p.cama}` : p.sala;
+        const meta = [
+          p.historiaClinica ? `HC: ${p.historiaClinica}` : '',
+          p.edad ? `${p.edad} años` : '',
+          p.sexo ? `Sexo: ${p.sexo}` : ''
+        ].filter(Boolean).join(' - ');
+
+        line(`${i+1}. ${p.nombre||'Anónimo'} (Sala previa: ${ub})`,{size:10.5,bold:true,indent:3,color:[22,101,52]});
+        if(meta) line(meta,{size:9.5,indent:6,color:[71,85,105]});
+        line(`Diagnóstico: ${getDiagnosticoMostrar(p)}${p.operado && p.cirugiaRealizada ? ` | Cirugía: ${p.cirugiaRealizada}` : ''}`,{size:9.5,indent:6});
+        if(p.fechaEgreso){
+          line(`Fecha/Hora de egreso: ${formatHora(p.fechaEgreso)}`,{size:9,indent:6,color:[100,116,139]});
+        }
+
+        const coms = p.comentarios || [];
+        if(coms.length > 0){
+          line('Notas / Evolución al alta:',{size:9.5,bold:true,indent:6,color:[51,65,85]});
+          coms.forEach(c => {
+            line(`- ${formatHora(c.fecha)}${c.autor?' ('+c.autor+')':''}: ${c.texto}`,{size:9,indent:9,color:[51,65,85],lineHeight:4.6});
+          });
+        }
+
+        // Fotos del paciente egresado si tuviera
+        await renderizarFotosPacienteEnPDF(p, 6);
+        y += 3;
+      }
+    }
+
+    doc.save(`Informe_Guardia_Cirugia_${new Date().toISOString().slice(0,10)}.pdf`);
   }catch(err){console.error(err);alert('Error generando PDF: '+err.message);}
 }
 
