@@ -628,18 +628,26 @@ textarea{resize:vertical;min-height:50px;font-family:inherit}
         <button type="button" class="chip-opt opt-ant" data-val="ingreso_anterior" onclick="seleccionarOpcionChip('pEstado','grupoEstadoPaciente','ingreso_anterior')">📋 Ing. Anterior</button>
       </div>
 
-      <input type="text" id="pNombre" placeholder="Nombre completo (opcional)">
-      <div class="form-row">
-        <input type="text" id="pHistoriaClinica" placeholder="Nº HC (opcional)">
-        <input type="number" id="pEdad" placeholder="Edad" min="0" max="120">
-      </div>
+      <div class="collapsible-section">
+        <div class="collapsible-header" onclick="toggleCollapsible('secDatosPacienteBody','secDatosPacienteArrow')">
+          <span id="secDatosPacienteTitulo">👤 Datos del paciente (opcional)</span>
+          <span id="secDatosPacienteArrow">▸</span>
+        </div>
+        <div class="collapsible-body" id="secDatosPacienteBody">
+          <input type="text" id="pNombre" placeholder="Nombre completo (opcional)">
+          <div class="form-row">
+            <input type="text" id="pHistoriaClinica" placeholder="Nº HC (opcional)">
+            <input type="number" id="pEdad" placeholder="Edad" min="0" max="120">
+          </div>
 
-      <div class="selector-group-label">⚧ Sexo (opcional)</div>
-      <input type="hidden" id="pSexo" value="">
-      <div class="chip-selector-grid" id="grupoSexoPaciente">
-        <button type="button" class="chip-opt selected" data-val="" onclick="seleccionarOpcionChip('pSexo','grupoSexoPaciente','')">— Sin especificar</button>
-        <button type="button" class="chip-opt" data-val="M" onclick="seleccionarOpcionChip('pSexo','grupoSexoPaciente','M')">♂ Masculino</button>
-        <button type="button" class="chip-opt" data-val="F" onclick="seleccionarOpcionChip('pSexo','grupoSexoPaciente','F')">♀ Femenino</button>
+          <div class="selector-group-label">⚧ Sexo (opcional)</div>
+          <input type="hidden" id="pSexo" value="">
+          <div class="chip-selector-grid" id="grupoSexoPaciente" style="margin-bottom:0;">
+            <button type="button" class="chip-opt selected" data-val="" onclick="seleccionarOpcionChip('pSexo','grupoSexoPaciente','')">— Sin especificar</button>
+            <button type="button" class="chip-opt" data-val="M" onclick="seleccionarOpcionChip('pSexo','grupoSexoPaciente','M')">♂ Masculino</button>
+            <button type="button" class="chip-opt" data-val="F" onclick="seleccionarOpcionChip('pSexo','grupoSexoPaciente','F')">♀ Femenino</button>
+          </div>
+        </div>
       </div>
 
       <select id="pSala" required onchange="toggleCampoCama()">
@@ -3243,6 +3251,8 @@ function prepararEdicion(id){
   renderizarComentariosEnModalPaciente(p.id);
   document.getElementById('pNuevoComentario').value = '';
   document.getElementById('pNuevaTarea').value = '';
+  const tieneDatosPaciente = Boolean((p.nombre && p.nombre !== 'Anónimo') || p.historiaClinica || p.edad || p.sexo);
+  setCollapsibleState('secDatosPacienteBody','secDatosPacienteArrow',tieneDatosPaciente);
   setCollapsibleState('secComentariosBody','secComentariosArrow',(p.comentarios||[]).length>0);
   setCollapsibleState('secTareasBody','secTareasArrow',(p.tareas||[]).length>0);
   toggleCampoCama();
@@ -3317,6 +3327,7 @@ function resetFormulario(){
   document.getElementById('pHistoriaClinica').value = '';
   document.getElementById('pEdad').value = '';
   document.getElementById('pCama').value = '';
+  setCollapsibleState('secDatosPacienteBody','secDatosPacienteArrow',false);
   setCollapsibleState('secComentariosBody','secComentariosArrow',false);
   setCollapsibleState('secTareasBody','secTareasArrow',false);
   toggleCampoCama();
