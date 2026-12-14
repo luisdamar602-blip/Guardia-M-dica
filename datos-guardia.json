@@ -88,6 +88,31 @@
         ],
         "checklists": {},
         "fotosCount": 0
+      },
+      {
+        "id": "1797261219811",
+        "nombre": "Anónimo",
+        "historiaClinica": null,
+        "edad": null,
+        "sexo": null,
+        "cama": null,
+        "diagnostico": "Apendicitis aguda",
+        "sala": "Polivalente",
+        "estado": "observacion",
+        "reporte": "de cuidado",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": false,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [],
+        "comentarios": [],
+        "timeline": [],
+        "checklists": {},
+        "fotosCount": 0
       }
     ],
     "pendientes": [
@@ -103,5 +128,5 @@
     "recados": [],
     "guardiaInicio": 1797186193761
   },
-  "actualizadoEn": 1797260096076
+  "actualizadoEn": 1797261220520
 }
