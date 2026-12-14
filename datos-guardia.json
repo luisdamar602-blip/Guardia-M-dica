@@ -27,7 +27,7 @@
         "estado": "ingresado",
         "reporte": "de cuidado",
         "tipo": "Urgencia",
-        "egresado": false,
+        "egresado": true,
         "operado": false,
         "fallecido": false,
         "pendienteOperar": true,
@@ -43,24 +43,23 @@
             "fecha": 1797259996216,
             "texto": "📸 Foto añadida: Sin título",
             "autor": "LuisDamar Martínez Hevia"
+          },
+          {
+            "id": "2238f6cc-be68-4ffa-a7df-cf539e36c466",
+            "tipo": "cambio",
+            "fecha": 1797260061984,
+            "texto": "Paciente egresado / dado de alta",
+            "autor": "LuisDamar Martínez Hevia"
           }
         ],
         "checklists": {},
-        "fotosCount": 0
+        "fotosCount": 0,
+        "fechaEgreso": 1797260061984
       }
     ],
-    "pendientes": [
-      {
-        "id": "32fbd3e6-487a-487e-b3f8-ff799e958b0c",
-        "texto": "Ururkt - Cuerpo de Guardia (Sin cama): Policontuso",
-        "sala": "Cuerpo de Guardia",
-        "cama": null,
-        "completado": false,
-        "pacienteId": "1797259979024"
-      }
-    ],
+    "pendientes": [],
     "recados": [],
     "guardiaInicio": 1797186193761
   },
-  "actualizadoEn": 1797259996921
+  "actualizadoEn": 1797260062688
 }
