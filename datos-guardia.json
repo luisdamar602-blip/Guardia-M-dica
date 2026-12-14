@@ -55,11 +55,45 @@
         "checklists": {},
         "fotosCount": 0,
         "fechaEgreso": 1797260061984
+      },
+      {
+        "id": "1797260081939",
+        "nombre": "Jfjfkfkf",
+        "historiaClinica": null,
+        "edad": null,
+        "sexo": null,
+        "cama": "65",
+        "diagnostico": "Apendicitis Aguda Flegmonosa",
+        "sala": "SOP",
+        "estado": "ingresado",
+        "reporte": "de cuidado",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": true,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [],
+        "comentarios": [],
+        "timeline": [],
+        "checklists": {},
+        "fotosCount": 0
       }
     ],
-    "pendientes": [],
+    "pendientes": [
+      {
+        "id": "37e28e01-50d4-4cf0-9302-56627da5967d",
+        "texto": "Jfjfkfkf - SOP (Cama 65): Apendicitis Aguda Flegmonosa",
+        "sala": "SOP",
+        "cama": "65",
+        "completado": false,
+        "pacienteId": "1797260081939"
+      }
+    ],
     "recados": [],
     "guardiaInicio": 1797186193761
   },
-  "actualizadoEn": 1797260062688
+  "actualizadoEn": 1797260082641
 }
