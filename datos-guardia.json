@@ -100,7 +100,7 @@
         "sala": "Polivalente",
         "estado": "observacion",
         "reporte": "critico",
-        "tipo": "Urgencia",
+        "tipo": "Electivo",
         "egresado": false,
         "operado": false,
         "fallecido": false,
@@ -161,5 +161,5 @@
     "recados": [],
     "guardiaInicio": 1797186193761
   },
-  "actualizadoEn": 1797261655941
+  "actualizadoEn": 1797261666812
 }
