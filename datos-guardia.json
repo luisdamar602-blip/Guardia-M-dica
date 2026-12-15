@@ -89,6 +89,31 @@
         "timeline": [],
         "checklists": {},
         "fotosCount": 0
+      },
+      {
+        "id": "1797340936999",
+        "nombre": "Anónimo",
+        "historiaClinica": null,
+        "edad": null,
+        "sexo": null,
+        "cama": "1",
+        "diagnostico": "Escara sacra séptica",
+        "sala": "UCI-B",
+        "estado": "ingreso_anterior",
+        "reporte": "de cuidado",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": true,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [],
+        "comentarios": [],
+        "timeline": [],
+        "checklists": {},
+        "fotosCount": 0
       }
     ],
     "pendientes": [
@@ -99,10 +124,18 @@
         "cama": "14",
         "completado": false,
         "pacienteId": "1797340920283"
+      },
+      {
+        "id": "569b11f9-18ba-4015-9355-512d0221b6cd",
+        "texto": "Anónimo - UCI-B (Cama 1): Escara sacra séptica",
+        "sala": "UCI-B",
+        "cama": "1",
+        "completado": false,
+        "pacienteId": "1797340936999"
       }
     ],
     "recados": [],
     "guardiaInicio": 1797261785278
   },
-  "actualizadoEn": 1797340920988
+  "actualizadoEn": 1797340937700
 }
