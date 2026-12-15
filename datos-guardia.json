@@ -617,13 +617,13 @@
       },
       {
         "id": "1797362726511",
-        "nombre": "Anónimo",
+        "nombre": "Talia Ocaña Tamayo",
         "historiaClinica": null,
-        "edad": null,
-        "sexo": null,
-        "cama": "6",
+        "edad": 20,
+        "sexo": "F",
+        "cama": "18",
         "diagnostico": "Apendicitis Aguda",
-        "sala": "Polivalente",
+        "sala": "1B",
         "estado": "ingresado",
         "reporte": "de cuidado",
         "tipo": "Urgencia",
@@ -649,6 +649,13 @@
             "tipo": "cambio",
             "fecha": 1797363551676,
             "texto": "Marcado para operar",
+            "autor": "LuisDamar Martínez Hevia"
+          },
+          {
+            "id": "9f82d147-7828-4cab-8f9e-a5f84dc01de1",
+            "tipo": "cambio",
+            "fecha": 1797372754614,
+            "texto": "Movido de Polivalente a 1B",
             "autor": "LuisDamar Martínez Hevia"
           }
         ],
@@ -827,9 +834,9 @@
       },
       {
         "id": "7b5488aa-2b6a-42d7-ab2d-6c557c32997b",
-        "texto": "Anónimo - Polivalente (Cama 6): Apendicitis Aguda",
-        "sala": "Polivalente",
-        "cama": "6",
+        "texto": "Talia Ocaña Tamayo - 1B (Cama 18): Apendicitis Aguda",
+        "sala": "1B",
+        "cama": "18",
         "completado": false,
         "pacienteId": "1797362726511"
       },
@@ -872,5 +879,5 @@
     ],
     "guardiaInicio": 1797261785278
   },
-  "actualizadoEn": 1797372315663
+  "actualizadoEn": 1797372755321
 }
