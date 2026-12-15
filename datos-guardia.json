@@ -420,18 +420,18 @@
         "historiaClinica": null,
         "edad": 70,
         "sexo": "F",
-        "cama": "18",
+        "cama": null,
         "diagnostico": "Apendicitis aguda",
-        "sala": "1B",
+        "sala": "SOP",
         "estado": "ingresado",
-        "reporte": "de cuidado",
+        "reporte": "grave",
         "tipo": "Urgencia",
         "egresado": false,
-        "operado": false,
+        "operado": true,
         "fallecido": false,
-        "pendienteOperar": true,
-        "cirugiaRealizada": null,
-        "diagnosticoOperatorio": null,
+        "pendienteOperar": false,
+        "cirugiaRealizada": "Apendicectomía + lavado + drenaje",
+        "diagnosticoOperatorio": "Peritonitis fibrinopurulenta difusa por apendicitis Aguda Gangrenada perforada en tercio medio",
         "comentariosOperacion": null,
         "tareas": [],
         "comentarios": [],
@@ -449,10 +449,33 @@
             "fecha": 1797362667790,
             "texto": "Localización: Polivalente C9 → 1B C18",
             "autor": "LuisDamar Martínez Hevia"
+          },
+          {
+            "id": "20970929-d3ed-4601-a8d4-01117c4e7c38",
+            "tipo": "cambio",
+            "fecha": 1797367470841,
+            "texto": "Reporte cambiado: de cuidado → grave",
+            "autor": "LuisDamar Martínez Hevia"
+          },
+          {
+            "id": "e536ca8a-256c-402b-b603-a5448c2451ac",
+            "tipo": "cambio",
+            "fecha": 1797367470841,
+            "texto": "Ubicación post-op: 1B C18 → SOP",
+            "autor": "LuisDamar Martínez Hevia"
+          },
+          {
+            "id": "78adae7d-de9b-4446-950f-ac8e9e2548fb",
+            "tipo": "operacion",
+            "fecha": 1797367470841,
+            "texto": "Operado: Apendicectomía + lavado + drenaje — Dx Op: Peritonitis fibrinopurulenta difusa por apendicitis Aguda Gangrenada perforada en tercio medio",
+            "autor": "LuisDamar Martínez Hevia"
           }
         ],
         "checklists": {},
-        "fotosCount": 0
+        "fotosCount": 0,
+        "comentariosOperatorio": null,
+        "operadoFecha": 1797367470840
       },
       {
         "id": "1797346492883",
@@ -741,8 +764,11 @@
         "texto": "María Nuñez Hechevarria - 1B (Cama 18): Apendicitis aguda",
         "sala": "1B",
         "cama": "18",
-        "completado": false,
-        "pacienteId": "1797345705879"
+        "completado": true,
+        "pacienteId": "1797345705879",
+        "cirugiaRealizada": "Apendicectomía + lavado + drenaje",
+        "diagnosticoOperatorio": "Peritonitis fibrinopurulenta difusa por apendicitis Aguda Gangrenada perforada en tercio medio",
+        "comentariosOperatorio": null
       },
       {
         "id": "9aafbac8-64f3-49b7-b3c8-c134b7fba513",
@@ -807,5 +833,5 @@
     ],
     "guardiaInicio": 1797261785278
   },
-  "actualizadoEn": 1797363586534
+  "actualizadoEn": 1797367471546
 }
