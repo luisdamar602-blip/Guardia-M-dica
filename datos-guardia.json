@@ -592,7 +592,7 @@
         "egresado": false,
         "operado": false,
         "fallecido": false,
-        "pendienteOperar": false,
+        "pendienteOperar": true,
         "cirugiaRealizada": null,
         "diagnosticoOperatorio": null,
         "comentariosOperacion": null,
@@ -604,6 +604,13 @@
             "tipo": "cambio",
             "fecha": 1797363549112,
             "texto": "Ingresado desde Observación (Dx: Apendicitis Aguda; Gravedad: de cuidado) · Dx previo: Dolor abdominal",
+            "autor": "LuisDamar Martínez Hevia"
+          },
+          {
+            "id": "301ee044-d539-44ec-bafd-34a0c9f94b6f",
+            "tipo": "cambio",
+            "fecha": 1797363551676,
+            "texto": "Marcado para operar",
             "autor": "LuisDamar Martínez Hevia"
           }
         ],
@@ -731,6 +738,14 @@
         "cama": "5",
         "completado": false,
         "pacienteId": "1797353075722"
+      },
+      {
+        "id": "7b5488aa-2b6a-42d7-ab2d-6c557c32997b",
+        "texto": "Anónimo - Polivalente (Cama 6): Apendicitis Aguda",
+        "sala": "Polivalente",
+        "cama": "6",
+        "completado": false,
+        "pacienteId": "1797362726511"
       }
     ],
     "recados": [
@@ -763,5 +778,5 @@
     ],
     "guardiaInicio": 1797261785278
   },
-  "actualizadoEn": 1797363549819
+  "actualizadoEn": 1797363552379
 }
