@@ -40,6 +40,12 @@
             "texto": "Pendiente colocar sonda de levin",
             "completado": false,
             "autor": "LuisDamar Martínez Hevia"
+          },
+          {
+            "id": "51176b8f-8a6e-43bb-8dff-231ccb8a71b2",
+            "texto": "Pendiente evolutivos a 10 am",
+            "completado": false,
+            "autor": "LuisDamar Martínez Hevia"
           }
         ],
         "comentarios": [],
@@ -266,5 +272,5 @@
     "recados": [],
     "guardiaInicio": 1797261785278
   },
-  "actualizadoEn": 1797341462054
+  "actualizadoEn": 1797341478809
 }
