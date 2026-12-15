@@ -304,7 +304,7 @@
         "historiaClinica": null,
         "edad": 67,
         "sexo": "M",
-        "cama": "3",
+        "cama": "4",
         "diagnostico": "Hernia Inguinoescrotal Derecha Atascada",
         "sala": "1A",
         "estado": "ingresado",
@@ -325,6 +325,13 @@
             "tipo": "cambio",
             "fecha": 1797348337335,
             "texto": "Localización: Polivalente C8 → 1A C3",
+            "autor": "LuisDamar Martínez Hevia"
+          },
+          {
+            "id": "9d12c65e-dee0-44ed-8c6d-b999cfd35200",
+            "tipo": "cambio",
+            "fecha": 1797348972042,
+            "texto": "Localización: 1A C3 → 1A C4",
             "autor": "LuisDamar Martínez Hevia"
           }
         ],
@@ -474,9 +481,9 @@
       },
       {
         "id": "710198d9-763d-43f8-ba9e-6097612620ee",
-        "texto": "Daniel García Lozada - 1A (Cama 3): Hernia Inguinoescrotal Derecha Atascada",
+        "texto": "Daniel García Lozada - 1A (Cama 4): Hernia Inguinoescrotal Derecha Atascada",
         "sala": "1A",
-        "cama": "3",
+        "cama": "4",
         "completado": false,
         "pacienteId": "1797345693223"
       },
@@ -509,5 +516,5 @@
     ],
     "guardiaInicio": 1797261785278
   },
-  "actualizadoEn": 1797348967150
+  "actualizadoEn": 1797348972745
 }
