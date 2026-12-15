@@ -34,7 +34,14 @@
         "cirugiaRealizada": null,
         "diagnosticoOperatorio": null,
         "comentariosOperacion": null,
-        "tareas": [],
+        "tareas": [
+          {
+            "id": "0f68a2d7-24d5-4a9b-b1be-d2cc8c9c2730",
+            "texto": "Pendiente colocar sonda de levin",
+            "completado": false,
+            "autor": "LuisDamar Martínez Hevia"
+          }
+        ],
         "comentarios": [],
         "timeline": [
           {
@@ -259,5 +266,5 @@
     "recados": [],
     "guardiaInicio": 1797261785278
   },
-  "actualizadoEn": 1797341381531
+  "actualizadoEn": 1797341462054
 }
