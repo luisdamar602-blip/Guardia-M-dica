@@ -110,7 +110,14 @@
         "diagnosticoOperatorio": null,
         "comentariosOperacion": null,
         "tareas": [],
-        "comentarios": [],
+        "comentarios": [
+          {
+            "id": "6b275198-75f7-4837-b878-bb79405a87ca",
+            "texto": "Hto 0.25",
+            "fecha": 1797341008700,
+            "autor": "LuisDamar Martínez Hevia"
+          }
+        ],
         "timeline": [],
         "checklists": {},
         "fotosCount": 0
@@ -203,5 +210,5 @@
     "recados": [],
     "guardiaInicio": 1797261785278
   },
-  "actualizadoEn": 1797340978085
+  "actualizadoEn": 1797341009406
 }
