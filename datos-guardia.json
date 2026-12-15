@@ -239,6 +239,31 @@
         "timeline": [],
         "checklists": {},
         "fotosCount": 0
+      },
+      {
+        "id": "1797343920178",
+        "nombre": "Anónimo",
+        "historiaClinica": null,
+        "edad": null,
+        "sexo": null,
+        "cama": "17",
+        "diagnostico": "Hidroneumotorax izquierdo",
+        "sala": "UCI-B",
+        "estado": "ingreso_anterior",
+        "reporte": "grave",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": true,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [],
+        "comentarios": [],
+        "timeline": [],
+        "checklists": {},
+        "fotosCount": 0
       }
     ],
     "pendientes": [
@@ -273,6 +298,14 @@
         "cama": "13",
         "completado": false,
         "pacienteId": "1797340977382"
+      },
+      {
+        "id": "2c70ae00-3779-4476-96b1-3ce793626866",
+        "texto": "Anónimo - UCI-B (Cama 17): Hidroneumotorax izquierdo",
+        "sala": "UCI-B",
+        "cama": "17",
+        "completado": false,
+        "pacienteId": "1797343920178"
       }
     ],
     "recados": [
@@ -287,5 +320,5 @@
     ],
     "guardiaInicio": 1797261785278
   },
-  "actualizadoEn": 1797343892826
+  "actualizadoEn": 1797343920882
 }
