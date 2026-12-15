@@ -4374,6 +4374,133 @@ async function generarPDFInforme(){
         await renderizarFotosPacienteEnPDF(p, 8);
       }
     }
+        // ============================================================
+    // SECCIÓN FINAL: ESTADÍSTICAS DE LA GUARDIA
+    // ============================================================
+    doc.addPage();
+    y = margin;
+
+    doc.setFontSize(16);
+    doc.setFont('helvetica', 'bold');
+    doc.setTextColor(0, 119, 182);
+    doc.text('ESTADISTICAS DE LA GUARDIA', margin, y);
+    y += 7;
+
+    doc.setDrawColor(226, 232, 240);
+    doc.line(margin, y, margin + maxW, y);
+    y += 6;
+
+    // Cálculo de indicadores principales
+    const todos = data.pacientes;
+    const activos = todos.filter(p => !p.egresado);
+    const egresados = todos.filter(p => p.egresado);
+    const operados = todos.filter(p => p.operado);
+    const ingresosTurno = todos.filter(p => p.estado === 'ingresado');
+    const observacion = activos.filter(p => p.estado === 'observacion');
+    const ingAnterior = activos.filter(p => p.estado === 'ingreso_anterior');
+    const pendOp = activos.filter(p => p.pendienteOperar && !p.operado);
+    const fallecidos = todos.filter(p => p.fallecido);
+    const tasaQuirurgica = todos.length > 0 ? Math.round((operados.length / todos.length) * 100) : 0;
+
+    // 1. Resumen General (KPIs)
+    line('1. RESUMEN GENERAL', { size: 12, bold: true, color: [0, 119, 182] });
+    y += 1;
+    line(`- Total de pacientes atendidos en guardia: ${todos.length} (Activos: ${activos.length} | Egresados: ${egresados.length} | Fallecidos: ${fallecidos.length})`, { size: 10, indent: 4 });
+    line(`- Ingresos nuevos: ${ingresosTurno.length} | En observacion: ${observacion.length} | Ingresos anteriores: ${ingAnterior.length}`, { size: 10, indent: 4 });
+    line(`- Pacientes operados: ${operados.length} (Tasa quirurgica: ${tasaQuirurgica}%) | Pendientes por operar: ${pendOp.length}`, { size: 10, indent: 4 });
+    y += 3;
+
+    // 2. Distribución por Gravedad y Tipo de Atención
+    line('2. GRAVEDAD Y TIPO DE ATENCION (ACTIVOS / TOTAL)', { size: 12, bold: true, color: [0, 119, 182] });
+    y += 1;
+    const gravCuidado = activos.filter(p => p.reporte === 'de cuidado').length;
+    const gravEstable = activos.filter(p => p.reporte === 'grave estable').length;
+    const gravGrave = activos.filter(p => p.reporte === 'grave').length;
+    const gravCritico = activos.filter(p => p.reporte === 'critico').length;
+    line(`- Gravedad (activos): De cuidado: ${gravCuidado} | Grave estable: ${gravEstable} | Grave: ${gravGrave} | Critico: ${gravCritico}`, { size: 10, indent: 4 });
+
+    const tipoUrg = todos.filter(p => p.tipo === 'Urgencia').length;
+    const tipoEmerg = todos.filter(p => p.tipo === 'Emergencia').length;
+    const tipoElec = todos.filter(p => p.tipo === 'Electivo').length;
+    line(`- Tipo de atencion (total): Urgencias: ${tipoUrg} | Emergencias: ${tipoEmerg} | Electivos: ${tipoElec}`, { size: 10, indent: 4 });
+    y += 3;
+
+    // 3. Carga Asistencial por Sala
+    line('3. DISTRIBUCION POR SALA (ACTIVOS)', { size: 12, bold: true, color: [0, 119, 182] });
+    y += 1;
+    const salasConPacientes = listadoSalas.map(s => ({
+      sala: s,
+      count: activos.filter(p => p.sala === s).length
+    }));
+    const resumenSalas = salasConPacientes.map(x => `${x.sala}: ${x.count}`).join(' | ');
+    line(`- ${resumenSalas}`, { size: 9.5, indent: 4 });
+    y += 3;
+
+    // 4. Diagnósticos y Cirugías más frecuentes
+    const topDx = agruparTopFrecuencias(todos.map(p => getDiagnosticoMostrar(p)), 5);
+    line('4. DIAGNOSTICOS MAS FRECUENTES', { size: 12, bold: true, color: [0, 119, 182] });
+    y += 1;
+    if (topDx.length === 0) {
+      line('- Sin diagnosticos registrados.', { size: 10, indent: 4 });
+    } else {
+      topDx.forEach((d, idx) => {
+        line(`${idx + 1}. ${d.label}: ${d.count} paciente(s)`, { size: 10, indent: 4 });
+      });
+    }
+    y += 3;
+
+    const topOps = agruparTopFrecuencias(operados.map(p => p.cirugiaRealizada), 5);
+    line('5. CIRUGIAS REALIZADAS', { size: 12, bold: true, color: [139, 92, 246] });
+    y += 1;
+    if (topOps.length === 0) {
+      line('- No se registraron cirugias en esta guardia.', { size: 10, indent: 4 });
+    } else {
+      topOps.forEach((op, idx) => {
+        line(`${idx + 1}. ${op.label}: ${op.count}`, { size: 10, indent: 4 });
+      });
+    }
+    y += 3;
+
+    // 6. Operatividad (Tareas, Recados, Notas, Fotos y Duración)
+    let tareasHechas = 0, tareasPend = 0, totalNotas = 0, totalFotos = 0;
+    todos.forEach(p => {
+      (p.tareas || []).forEach(t => { if (t.completado) tareasHechas++; else tareasPend++; });
+      totalNotas += (p.comentarios || []).length;
+      totalFotos += getFotosPaciente(p.id).length;
+    });
+    const recadosResueltos = data.recados.filter(r => r.completado).length;
+    const recadosPendientes = data.recados.filter(r => !r.completado).length;
+    const tiempoGuardia = data.guardiaInicio
+      ? Math.max(1, Math.floor((Date.now() - data.guardiaInicio) / 3600000)) + ' h'
+      : 'En curso';
+
+    line('6. OPERATIVIDAD DE LA GUARDIA', { size: 12, bold: true, color: [0, 119, 182] });
+    y += 1;
+    line(`- Tareas clinicas completadas: ${tareasHechas} de ${tareasHechas + tareasPend}`, { size: 10, indent: 4 });
+    line(`- Recados resueltos: ${recadosResueltos} de ${recadosResueltos + recadosPendientes}`, { size: 10, indent: 4 });
+    line(`- Notas de evolucion: ${totalNotas} | Fotos clinicas adjuntas: ${totalFotos}`, { size: 10, indent: 4 });
+    line(`- Duracion registrada de la guardia: ${tiempoGuardia}`, { size: 10, indent: 4 });
+
+    // 7. Incluir gráficas visuales de Chart.js automáticamente
+    renderizarStats();
+    await new Promise(r => setTimeout(r, 150)); // Esperar renderizado de los canvas
+
+    const canvasSalas = document.getElementById('chartSalas');
+    const canvasGrav = document.getElementById('chartGravedad');
+    if (canvasSalas && canvasGrav && canvasSalas.width > 0 && canvasGrav.width > 0) {
+      if (y > 205) { doc.addPage(); y = margin; } else { y += 6; }
+      line('7. GRAFICOS ESTADISTICOS', { size: 12, bold: true, color: [0, 119, 182] });
+      y += 3;
+      try {
+        const imgSalas = canvasSalas.toDataURL('image/png', 1.0);
+        const imgGrav = canvasGrav.toDataURL('image/png', 1.0);
+        doc.addImage(imgSalas, 'PNG', margin, y, 95, 52);
+        doc.addImage(imgGrav, 'PNG', margin + 100, y, 75, 52);
+        y += 58;
+      } catch (eChart) {
+        console.warn('No se pudieron incrustar los graficos en el PDF:', eChart);
+      }
+    }
 
     doc.save(`Informe_Guardia_${new Date().toISOString().slice(0,10)}.pdf`);
     const menu = document.getElementById('fabMenu');
