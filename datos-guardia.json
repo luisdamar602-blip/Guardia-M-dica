@@ -738,6 +738,30 @@
         "comentarios": [],
         "timeline": [],
         "fotosCount": 0
+      },
+      {
+        "id": "1797379857976",
+        "nombre": "Anónimo",
+        "historiaClinica": null,
+        "edad": null,
+        "sexo": null,
+        "cama": null,
+        "diagnostico": "Hernia Incisional Atascada",
+        "sala": "Cuerpo de Guardia",
+        "estado": "ingresado",
+        "reporte": "de cuidado",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": true,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [],
+        "comentarios": [],
+        "timeline": [],
+        "fotosCount": 0
       }
     ],
     "pendientes": [
@@ -859,6 +883,14 @@
         "cama": "11",
         "completado": false,
         "pacienteId": "1797372314954"
+      },
+      {
+        "id": "e4ff3394-c729-48f4-a878-e0b066d3e0cf",
+        "texto": "Anónimo - Cuerpo de Guardia (Sin cama): Hernia Incisional Atascada",
+        "sala": "Cuerpo de Guardia",
+        "cama": null,
+        "completado": false,
+        "pacienteId": "1797379857976"
       }
     ],
     "recados": [
@@ -891,5 +923,5 @@
     ],
     "guardiaInicio": 1797261785278
   },
-  "actualizadoEn": 1797379833831
+  "actualizadoEn": 1797379858679
 }
