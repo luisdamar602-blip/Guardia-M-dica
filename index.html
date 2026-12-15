@@ -266,7 +266,7 @@ textarea{resize:vertical;min-height:50px;font-family:inherit}
 .sala-item-drag .drag-handle{color:#94a3b8;margin-right:10px;font-size:18px}
 .sala-item-drag.dragging{opacity:.5;border:2px dashed var(--primary)}
 
-#fotoInput{display:none!important;position:absolute;width:0;height:0;opacity:0;pointer-events:none}
+#fotoCamaraInput,#fotoGaleriaInput{display:none!important;position:absolute;width:0;height:0;opacity:0;pointer-events:none}
 
 /* RONDA PASE DE VISITA */
 .ronda-card{background:#f8fafc;border:1px solid var(--border);border-radius:12px;padding:14px;margin-bottom:12px}
@@ -588,7 +588,8 @@ textarea{resize:vertical;min-height:50px;font-family:inherit}
   </div>
 </div>
 
-<input type="file" id="fotoInput" accept="image/*" capture="environment" onchange="procesarFoto(event)">
+<input type="file" id="fotoCamaraInput" accept="image/*" capture="environment" style="display:none" onchange="procesarFoto(event)">
+<input type="file" id="fotoGaleriaInput" accept="image/*" multiple style="display:none" onchange="procesarFoto(event)">
 
 <!-- MODAL: PASE DE VISITA RÁPIDO (MODO RONDA) -->
 <div class="modal-overlay" id="modalModoRonda" onclick="cerrarModalAfuera(event,'modalModoRonda')">
@@ -953,7 +954,10 @@ textarea{resize:vertical;min-height:50px;font-family:inherit}
     <h2 id="modalFotosTitulo">📸 Fotos del Paciente</h2>
     <input type="hidden" id="modalFotosPacienteId">
     <div class="fotos-grid" id="modalFotosGrid"></div>
-    <button class="btn-main mt-8" onclick="abrirCamaraFotos()">📷 Añadir foto</button>
+    <div class="form-row mt-8">
+      <button type="button" class="btn-main" onclick="abrirCamaraFotos()">📷 Cámara</button>
+      <button type="button" class="btn-main" style="background:var(--info);" onclick="abrirGaleriaFotos()">🖼️ Galería</button>
+    </div>
     <button class="btn-main mt-8" onclick="cerrarModal('modalVerFotos')">Cerrar</button>
   </div>
 </div>
@@ -2192,36 +2196,57 @@ async function renderizarModalFotos(){
     </div>
   `).join('');
 }
-function abrirCamaraFotos(){document.getElementById('fotoInput').click();}
+function abrirCamaraFotos(){
+  const inp = document.getElementById('fotoCamaraInput');
+  if(inp){ inp.value = ''; inp.click(); }
+}
+
+function abrirGaleriaFotos(){
+  const inp = document.getElementById('fotoGaleriaInput');
+  if(inp){ inp.value = ''; inp.click(); }
+}
 
 async function procesarFoto(e){
-  const file = e.target.files[0];
-  if(!file)return;
-  try{
-    const dataUrl = await comprimirImagen(file,1200,0.7);
-    const tipo = prompt('Tipo de foto:\n(evolucion / informe / lab / imagen / otro)','evolucion') || 'otro';
-    const titulo = prompt('Título de la foto (ej: Herida POD 1):','') || 'Sin título';
-    const foto = {
-      id: uid(),
-      pacienteId: String(fotoPacienteActualId),
-      dataUrl,
-      titulo,
-      tipo,
-      fecha: Date.now(),
-      autor: perfil.nombre||'Anónimo'
-    };
-    await dbGuardarFoto(foto);
+  const files = Array.from(e.target.files || []);
+  if(files.length === 0) return;
+
+  const tipo = prompt('Tipo de foto:\n(evolucion / informe / lab / imagen / otro)','evolucion') || 'otro';
+  const tituloBase = prompt('Título de la foto (ej: Herida POD 1):','') || 'Sin título';
+
+  let guardadas = 0;
+  for(let i = 0; i < files.length; i++){
+    const file = files[i];
+    try{
+      const dataUrl = await comprimirImagen(file, 1200, 0.7);
+      const titulo = files.length > 1 ? `${tituloBase} (${i + 1})` : tituloBase;
+      const foto = {
+        id: uid(),
+        pacienteId: String(fotoPacienteActualId),
+        dataUrl,
+        titulo,
+        tipo,
+        fecha: Date.now() + i,
+        autor: perfil.nombre || 'Anónimo'
+      };
+      await dbGuardarFoto(foto);
+      guardadas++;
+    }catch(err){
+      alert('Error procesando foto: ' + err.message);
+    }
+  }
+
+  if(guardadas > 0){
     await cargarFotosCache();
-    const p = data.pacientes.find(x=>String(x.id)===String(fotoPacienteActualId));
-    if(p){addTimeline(p,'cambio','📸 Foto añadida: '+titulo);}
+    const p = data.pacientes.find(x => String(x.id) === String(fotoPacienteActualId));
+    if(p){
+      addTimeline(p, 'cambio', guardadas > 1 ? `📸 ${guardadas} fotos añadidas: ${tituloBase}` : `📸 Foto añadida: ${tituloBase}`);
+    }
     guardarEnLocalStorage();
     await renderizarModalFotos();
     renderizarSalas();
     renderizarListaGeneral();
-  }catch(err){alert('Error procesando foto: '+err.message);}
-  finally{
-    e.target.value='';
   }
+  e.target.value = '';
 }
 
 function comprimirImagen(file, maxWidth, quality){
