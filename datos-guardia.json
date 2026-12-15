@@ -530,6 +530,30 @@
         ],
         "checklists": {},
         "fotosCount": 0
+      },
+      {
+        "id": "1797362652046",
+        "nombre": "Anónimo",
+        "historiaClinica": null,
+        "edad": null,
+        "sexo": null,
+        "cama": "8",
+        "diagnostico": "OIM x Bridas",
+        "sala": "Polivalente",
+        "estado": "observacion",
+        "reporte": "de cuidado",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": false,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [],
+        "comentarios": [],
+        "timeline": [],
+        "fotosCount": 0
       }
     ],
     "pendientes": [
@@ -661,5 +685,5 @@
     ],
     "guardiaInicio": 1797261785278
   },
-  "actualizadoEn": 1797362626917
+  "actualizadoEn": 1797362652748
 }
