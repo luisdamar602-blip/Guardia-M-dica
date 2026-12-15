@@ -90,9 +90,9 @@
         "historiaClinica": null,
         "edad": 63,
         "sexo": "M",
-        "cama": "14",
+        "cama": "6",
         "diagnostico": "Hernia Inguinoescrotal Izquierda Atascada",
-        "sala": "Polivalente",
+        "sala": "1A",
         "estado": "ingresado",
         "reporte": "de cuidado",
         "tipo": "Urgencia",
@@ -118,6 +118,13 @@
             "tipo": "cambio",
             "fecha": 1797350715582,
             "texto": "Marcado para operar",
+            "autor": "LuisDamar Martínez Hevia"
+          },
+          {
+            "id": "d5ab1505-4862-4bd5-a175-64ecc2436b4f",
+            "tipo": "cambio",
+            "fecha": 1797362691578,
+            "texto": "Localización: Polivalente C14 → 1A C6",
             "autor": "LuisDamar Martínez Hevia"
           }
         ],
@@ -655,9 +662,9 @@
       },
       {
         "id": "57bf66a7-777d-448f-a36e-13e833beae24",
-        "texto": "Luis Miguel Ocaña Blanco - Polivalente (Cama 14): Hernia Inguinoescrotal Izquierda Atascada",
-        "sala": "Polivalente",
-        "cama": "14",
+        "texto": "Luis Miguel Ocaña Blanco - 1A (Cama 6): Hernia Inguinoescrotal Izquierda Atascada",
+        "sala": "1A",
+        "cama": "6",
         "completado": false,
         "pacienteId": "1797340856499"
       },
@@ -700,5 +707,5 @@
     ],
     "guardiaInicio": 1797261785278
   },
-  "actualizadoEn": 1797362677776
+  "actualizadoEn": 1797362692280
 }
