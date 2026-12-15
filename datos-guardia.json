@@ -121,17 +121,27 @@
         "reporte": "de cuidado",
         "tipo": "Urgencia",
         "egresado": false,
-        "operado": false,
+        "operado": true,
         "fallecido": false,
-        "pendienteOperar": true,
-        "cirugiaRealizada": null,
-        "diagnosticoOperatorio": null,
+        "pendienteOperar": false,
+        "cirugiaRealizada": "Colecistectomía",
+        "diagnosticoOperatorio": "Colecistitis Aguda Edematosa Litiasica",
         "comentariosOperacion": null,
         "tareas": [],
         "comentarios": [],
-        "timeline": [],
+        "timeline": [
+          {
+            "id": "e9683065-ffa4-4b10-8a31-52edee812b12",
+            "tipo": "operacion",
+            "fecha": 1797362203449,
+            "texto": "Operado: Colecistectomía — Dx Op: Colecistitis Aguda Edematosa Litiasica",
+            "autor": "LuisDamar Martínez Hevia"
+          }
+        ],
         "checklists": {},
-        "fotosCount": 0
+        "fotosCount": 0,
+        "comentariosOperatorio": null,
+        "operadoFecha": 1797362203449
       },
       {
         "id": "1797340936999",
@@ -511,8 +521,11 @@
         "texto": "Eugenia García Mendez - 1B (Cama 14): Colecistitis aguda",
         "sala": "1B",
         "cama": "14",
-        "completado": false,
-        "pacienteId": "1797340920283"
+        "completado": true,
+        "pacienteId": "1797340920283",
+        "cirugiaRealizada": "Colecistectomía",
+        "diagnosticoOperatorio": "Colecistitis Aguda Edematosa Litiasica",
+        "comentariosOperatorio": null
       },
       {
         "id": "569b11f9-18ba-4015-9355-512d0221b6cd",
@@ -628,5 +641,5 @@
     ],
     "guardiaInicio": 1797261785278
   },
-  "actualizadoEn": 1797357836030
+  "actualizadoEn": 1797362204157
 }
