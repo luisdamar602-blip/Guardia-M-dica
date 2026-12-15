@@ -228,7 +228,7 @@ textarea{resize:vertical;min-height:50px;font-family:inherit}
 .btn-menu-ant{background-color:#fffbeb!important;color:#b45309!important;border-color:#fcd34d!important}
 
 #listaGeneralContainer{background:var(--card-bg);border-radius:var(--radius);padding:12px;border:1px solid var(--border);overflow-x:auto;-webkit-overflow-scrolling:touch}
-#listaGeneralContainer table{width:100%;border-collapse:collapse;font-size:12px;min-width:400px}
+#listaGeneralContainer table{width:100%;border-collapse:collapse;font-size:12px;min-width:420px}
 #listaGeneralContainer th{text-align:left;padding:8px 6px;background:#f1f5f9;font-weight:600;color:var(--text-light);font-size:11px;text-transform:uppercase;letter-spacing:.5px;border-bottom:2px solid var(--border);position:sticky;top:0}
 #listaGeneralContainer td{padding:8px 6px;border-bottom:1px solid var(--border);vertical-align:middle}
 #listaGeneralContainer tr:last-child td{border-bottom:none}
@@ -296,24 +296,26 @@ textarea{resize:vertical;min-height:50px;font-family:inherit}
 .foto-card .foto-del{position:absolute;top:3px;right:3px;background:rgba(239,68,68,.9);color:#fff;border:none;border-radius:50%;width:22px;height:22px;font-size:12px;cursor:pointer;line-height:1}
 .foto-card .foto-tipo{position:absolute;bottom:24px;left:3px;background:rgba(0,0,0,.6);color:#fff;font-size:9px;padding:1px 5px;border-radius:3px}
 
-/* CHECKLIST TÁCTIL Y EDITABLE */
-.checklist-item{display:flex;align-items:center;gap:10px;padding:10px 8px;font-size:14px;border-bottom:1px solid var(--border);border-radius:8px;transition:background .15s;user-select:none}
-.checklist-item:last-child{border-bottom:none}
-.checklist-item:active{background:#f1f5f9}
-.checklist-item.checked-row{background:#f0fdf4;color:#166534}
-.checklist-item.checked-row .chk-texto{text-decoration:line-through;opacity:.85}
-.checklist-tap-area{display:flex;align-items:center;gap:10px;flex:1;cursor:pointer;min-height:28px}
-.chk-box-visual{width:24px;height:24px;min-width:24px;border-radius:6px;border:2px solid #94a3b8;background:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:16px;color:#fff;transition:all .15s}
-.checklist-item.checked-row .chk-box-visual{background:var(--success);border-color:var(--success)}
-.chk-texto{flex:1;word-break:break-word;line-height:1.3}
-.chk-del-btn{background:#fee2e2;color:#b91c1c;border:none;border-radius:6px;padding:4px 8px;font-size:12px;font-weight:700;cursor:pointer;flex-shrink:0}
-
 /* PERFIL */
 .perfil-avatar{width:64px;height:64px;border-radius:50%;background:var(--primary);color:#fff;display:flex;align-items:center;justify-content:center;font-size:28px;font-weight:700;margin:0 auto 10px}
 
-/* STATS */
+/* STATS MEJORADO */
+.stats-kpi-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-bottom:12px}
+.stats-kpi-card{background:#fff;border:1px solid var(--border);border-radius:var(--radius);padding:12px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:4px}
+.stats-kpi-top{display:flex;justify-content:space-between;align-items:center;font-size:11px;font-weight:600;color:var(--text-light)}
+.stats-kpi-val{font-size:22px;font-weight:800;color:var(--primary);line-height:1.1}
+.stats-kpi-sub{font-size:11px;color:var(--text-light)}
 .stats-canvas-wrap{background:#fff;border:1px solid var(--border);border-radius:var(--radius);padding:12px;margin-bottom:12px;box-shadow:var(--shadow)}
+.stats-canvas-wrap h3{font-size:14px;margin-bottom:8px;color:var(--primary);display:flex;justify-content:space-between;align-items:center}
 .stats-canvas-wrap canvas{max-height:220px}
+.stats-bar-list{display:flex;flex-direction:column;gap:8px}
+.stats-bar-item{display:flex;flex-direction:column;gap:3px}
+.stats-bar-label{display:flex;justify-content:space-between;font-size:12px;font-weight:600;color:var(--text)}
+.stats-bar-track{width:100%;height:8px;background:#f1f5f9;border-radius:999px;overflow:hidden}
+.stats-bar-fill{height:100%;background:var(--primary);border-radius:999px;transition:width .3s ease}
+.stats-bar-fill.op{background:var(--operado)}
+.stats-pill-row{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
+.stats-pill{background:#f8fafc;border:1px solid var(--border);border-radius:8px;padding:6px 10px;font-size:12px;flex:1 1 calc(50% - 6px);display:flex;justify-content:space-between;align-items:center}
 
 /* PRINT */
 @media print{
@@ -376,12 +378,12 @@ textarea{resize:vertical;min-height:50px;font-family:inherit}
         En pacientes en <strong>Observación</strong>, abre <strong>🧰 Más → 🏥 Ingresar</strong> para pasarlos a ingresado manteniendo o cambiando su diagnóstico, modificando su gravedad (reporte) y ajustando sala o cama.
       </div>
       <div style="background:#f8fafc;padding:10px;border-radius:8px;border:1px solid var(--border);">
-        <strong>📋 Informes WhatsApp y PDF Completo:</strong><br>
-        Desde <strong>⋯ Más</strong> arriba a la derecha puedes enviar por WhatsApp el <strong>Informe Guardia</strong> o el <strong>Informe Entrante</strong>, o generar el <strong>PDF Informe</strong> con ingresos, operados, pendientes, recados, fallecidos, <strong>pacientes dados de alta (egresados)</strong> y el <strong>anexo fotográfico</strong> de cada paciente.
+        <strong>🗑️ Eliminar vs 🚪 Egresar Paciente (en 🧰 Más):</strong><br>
+        Si deseas dar de alta médica y que figure como egresado en los informes, usa <strong>🚪 Egresar</strong>. Si necesitas borrar un paciente registrado por error para que <strong>no aparezca en ningún informe ni estadística</strong>, usa directamente <strong>🗑️ Eliminar</strong>.
       </div>
       <div style="background:#f8fafc;padding:10px;border-radius:8px;border:1px solid var(--border);">
-        <strong>✅ Checklist por Diagnóstico:</strong><br>
-        Toca <strong>✅ Checklist</strong> en cualquier paciente. Toca cualquier fila para marcarla. Si añades o borras ítems, la app <strong>recuerda esa plantilla para ese diagnóstico</strong> automáticamente.
+        <strong>📋 Informes WhatsApp y PDF Completo:</strong><br>
+        Desde <strong>⋯ Más</strong> arriba a la derecha puedes enviar por WhatsApp el <strong>Informe Guardia</strong> o el <strong>Informe Entrante</strong>, o generar el <strong>PDF Informe</strong> con ingresos, operados, pendientes, recados, fallecidos, <strong>pacientes dados de alta (egresados)</strong> y el <strong>anexo fotográfico</strong> de cada paciente.
       </div>
       <div style="background:#f8fafc;padding:10px;border-radius:8px;border:1px solid var(--border);">
         <strong>🩺 Pase de Visita (Ronda):</strong><br>
@@ -533,16 +535,44 @@ textarea{resize:vertical;min-height:50px;font-family:inherit}
 </div>
 
 <div id="tab-estadisticas" class="tab-content">
+  <div class="stats-kpi-grid" id="statsKpiGrid"></div>
+
   <div class="stats-canvas-wrap">
-    <h3 style="font-size:14px;margin-bottom:8px;color:var(--primary);">📊 Pacientes por sala</h3>
+    <h3><span>📊 Carga asistencial por sala</span><span id="statsSalasTotal" style="font-size:11px;color:var(--text-light);font-weight:600;"></span></h3>
     <canvas id="chartSalas"></canvas>
   </div>
+
   <div class="stats-canvas-wrap">
-    <h3 style="font-size:14px;margin-bottom:8px;color:var(--primary);">⚠️ Distribución por gravedad</h3>
+    <h3><span>⚠️ Distribución por gravedad</span></h3>
     <canvas id="chartGravedad"></canvas>
   </div>
+
   <div class="stats-canvas-wrap">
-    <h3 style="font-size:14px;margin-bottom:8px;color:var(--primary);">🩸 Actividad de guardia</h3>
+    <h3><span>🩺 Situación clínica y tipo de atención</span></h3>
+    <div style="display:grid;grid-template-columns:1fr;gap:14px;">
+      <div>
+        <div style="font-size:11px;font-weight:700;color:var(--text-light);margin-bottom:4px;">ESTADO DE PACIENTES</div>
+        <canvas id="chartEstados" style="max-height:170px;"></canvas>
+      </div>
+      <div>
+        <div style="font-size:11px;font-weight:700;color:var(--text-light);margin-bottom:4px;">TIPO DE ATENCIÓN</div>
+        <canvas id="chartTipos" style="max-height:150px;"></canvas>
+      </div>
+    </div>
+  </div>
+
+  <div class="stats-canvas-wrap">
+    <h3><span>🏥 Diagnósticos más frecuentes</span></h3>
+    <div id="statsTopDiagnosticos" class="stats-bar-list"></div>
+  </div>
+
+  <div class="stats-canvas-wrap">
+    <h3><span>🩸 Cirugías realizadas</span></h3>
+    <div id="statsTopCirugias" class="stats-bar-list"></div>
+  </div>
+
+  <div class="stats-canvas-wrap">
+    <h3><span>📋 Operatividad de la guardia</span></h3>
     <div id="statsResumen" style="font-size:13px;line-height:1.8;"></div>
   </div>
 </div>
@@ -938,34 +968,6 @@ textarea{resize:vertical;min-height:50px;font-family:inherit}
   </div>
 </div>
 
-<!-- MODAL: CHECKLIST (TÁCTIL + PERSONALIZABLE POR DIAGNÓSTICO) -->
-<div class="modal-overlay" id="modalChecklist" onclick="cerrarModalAfuera(event,'modalChecklist')">
-  <div class="modal-content">
-    <span class="modal-close" onclick="cerrarModal('modalChecklist')">&times;</span>
-    <h2 id="modalChecklistTitulo">📋 Checklist</h2>
-    <input type="hidden" id="checklistPacienteId">
-    <div id="checklistDxBanner" style="font-size:12px;background:#e0f2fe;color:#0369a1;padding:8px 10px;border-radius:8px;margin-bottom:10px;font-weight:600;"></div>
-    <select id="checklistPlantilla" onchange="renderizarChecklist()">
-      <option value="diagnostico">🩺 Checklist según Diagnóstico (Personalizable)</option>
-      <option value="preop">🏥 Pre-operatorio</option>
-      <option value="postop">🩸 Post-operatorio</option>
-      <option value="alta">🚪 Alta médica</option>
-    </select>
-    <p style="font-size:11px;color:var(--text-light);margin:-4px 0 8px 0;">
-      👆 Toca cualquier punto para marcarlo como completado. Los cambios que hagas en la lista se guardarán para futuros pacientes con este diagnóstico.
-    </p>
-    <div id="checklistContenido" style="border:1px solid var(--border);border-radius:8px;padding:4px 8px;background:#fff;margin-bottom:10px;"></div>
-    <div class="add-tarea-row">
-      <input type="text" id="checklistNuevoItem" placeholder="Añadir punto al checklist...">
-      <button type="button" class="btn-main btn-sm" onclick="añadirItemChecklist()">➕ Añadir</button>
-    </div>
-    <div style="display:flex;justify-content:space-between;align-items:center;margin-top:8px;">
-      <button type="button" class="btn-task" onclick="restaurarPlantillaChecklist()" style="font-size:11px;color:var(--text-light);">↺ Restaurar lista por defecto</button>
-    </div>
-    <button class="btn-main mt-8" onclick="cerrarModal('modalChecklist')">Listo / Cerrar</button>
-  </div>
-</div>
-
 <!-- MODAL: PERFIL -->
 <div class="modal-overlay" id="modalPerfil" onclick="cerrarModalAfuera(event,'modalPerfil')">
   <div class="modal-content">
@@ -1084,11 +1086,10 @@ textarea{resize:vertical;min-height:50px;font-family:inherit}
 /* ============================================================
    CONFIG GLOBAL
 ============================================================ */
-const SCHEMA_VERSION = 9;
+const SCHEMA_VERSION = 10;
 const STORAGE_KEY = 'guardiaCirugiaData';
 const PERFIL_KEY = 'guardiaPerfil';
 const DASH_COLLAPSED_KEY = 'guardiaDashCollapsed';
-const PLANTILLAS_CUSTOM_KEY = 'guardiaChecklistsPersonalizados';
 const FRECUENCIA_DX_KEY = 'guardiaFrecuenciaDiagnosticos';
 const FRECUENCIA_OP_KEY = 'guardiaFrecuenciaOperaciones';
 const DB_NAME = 'guardiaDB';
@@ -1763,7 +1764,6 @@ function migrarDatos(d,v){
     if(!Array.isArray(p.tareas))p.tareas=[];
     p.tareas.forEach(t=>{if(!t.id)t.id=uid();if(!t.autor)t.autor='';});
     if(!p.timeline)p.timeline=[];
-    if(!p.checklists)p.checklists={};
     if(!p.fotosCount)p.fotosCount=0;
   });
   d._v = SCHEMA_VERSION;
@@ -1896,7 +1896,7 @@ function aplicarModoSoloLecturaUI() {
 
   document.querySelectorAll('.btn-action, .btn-ubicacion-chip, .btn-task').forEach(btn => {
     const title = (btn.getAttribute('title') || '').toLowerCase();
-    const esEdicion = title.includes('editar') || title.includes('marcar') || title.includes('egresar') || title.includes('borrar') || title.includes('localización') || title.includes('subir') || title.includes('bajar');
+    const esEdicion = title.includes('editar') || title.includes('marcar') || title.includes('egresar') || title.includes('eliminar') || title.includes('borrar') || title.includes('localización') || title.includes('subir') || title.includes('bajar');
     if (esEdicion) btn.style.display = soloLectura ? 'none' : '';
   });
 }
@@ -2261,195 +2261,6 @@ function verFotoGrande(id){
   if(w)w.document.write(`<html><head><title>${esc(foto.titulo)}</title></head><body style="margin:0;background:#000;display:flex;justify-content:center;align-items:center;height:100vh;"><img src="${foto.dataUrl}" style="max-width:100%;max-height:100%;"></body></html>`);
 }
 
-/* ============================================================
-   CHECKLIST TÁCTIL Y PERSONALIZABLE POR DIAGNÓSTICO
-============================================================ */
-const PLANTILLAS_CHECKLIST_DEFAULT = {
-  preop: ['NPO (ayuno)','Consentimiento firmado','Laboratorio pre-op','Reserva de sangre','Valoración anestesia','Marcado quirúrgico'],
-  postop: ['Control del dolor','Revisión herida','Drenajes funcionando','Movilización precoz','Tolerancia oral','Signos de infección'],
-  alta: ['Receta médica','Cita control','Informe entregado','Curas indicadas','Signos de alarma explicados']
-};
-
-const PLANTILLAS_POR_DIAGNOSTICO_BASE = {
-  'apendicitis': ['NPO (ayuno)','Hidratación IV','Antibiótico profiláctico pre-op','Hemograma y coagulación','Consentimiento informado firmado','Valoración por Anestesia'],
-  'colecistitis': ['NPO (ayuno)','Analgesia y antiespasmódico','Antibioticoterapia IV','Perfil hepático y amilasa','Ecografía abdominal revisada','Consentimiento informado firmado'],
-  'obstruccion': ['NPO (ayuno)','Sonda nasogástrica (SNG) a caída libre','Sonda vesical + control de diuresis','Reposición hidroelectrolítica IV','Ionograma y gasometría','Rx abdomen / TAC revisado'],
-  'hernia': ['NPO (ayuno)','Intentar reducción suave (si no hay estrangulación)','Analgesia IV','Analítica + Coagulación + ECG','Consentimiento informado firmado','Valoración por Anestesia'],
-  'absceso': ['Analítica con leucocitos y PCR','Glicemia capilar','Consentimiento para drenaje','Antibiótico empírico','Cultivo de exudado al drenar'],
-  'pancreatitis': ['NPO inicial','Fluidoterapia IV intensiva','Analgesia pautada','Amilasa / Lipasa / Perfil hepático / Calcio','Ecografía abdominal (descartar origen biliar)']
-};
-
-function obtenerPlantillasGuardadas(){
-  try{
-    const raw = localStorage.getItem(PLANTILLAS_CUSTOM_KEY);
-    if(raw) return JSON.parse(raw) || {};
-  }catch(e){}
-  return {};
-}
-
-function guardarPlantillaPersonalizada(clave, items){
-  const mapa = obtenerPlantillasGuardadas();
-  mapa[clave] = items;
-  try{ localStorage.setItem(PLANTILLAS_CUSTOM_KEY, JSON.stringify(mapa)); }catch(e){}
-}
-
-function normalizarClaveDiagnostico(dx){
-  return String(dx || 'general').toLowerCase()
-    .normalize('NFD').replace(/[\u0300-\u036f]/g, '')
-    .replace(/[^a-z0-9]+/g, '_')
-    .replace(/^_|_$/g, '') || 'general';
-}
-
-function obtenerItemsPorDiagnostico(dx){
-  const clave = 'dx_' + normalizarClaveDiagnostico(dx);
-  const guardadas = obtenerPlantillasGuardadas();
-  if(Array.isArray(guardadas[clave])){
-    return [...guardadas[clave]];
-  }
-  const dxNorm = normalizarClaveDiagnostico(dx);
-  for(const [palabra, lista] of Object.entries(PLANTILLAS_POR_DIAGNOSTICO_BASE)){
-    if(dxNorm.includes(palabra)){
-      return [...lista];
-    }
-  }
-  return [...PLANTILLAS_CHECKLIST_DEFAULT.preop];
-}
-
-function obtenerItemsChecklistActual(p, tipo){
-  if(tipo === 'diagnostico'){
-    return obtenerItemsPorDiagnostico(getDiagnosticoMostrar(p));
-  }
-  const guardadas = obtenerPlantillasGuardadas();
-  if(Array.isArray(guardadas[tipo])){
-    return [...guardadas[tipo]];
-  }
-  return [...(PLANTILLAS_CHECKLIST_DEFAULT[tipo] || [])];
-}
-
-function abrirChecklist(pacienteId){
-  const p = data.pacientes.find(x=>String(x.id)===String(pacienteId));
-  if(!p)return;
-  document.getElementById('checklistPacienteId').value = pacienteId;
-  document.getElementById('modalChecklistTitulo').textContent = '📋 Checklist - '+(p.nombre||'Paciente');
-  document.getElementById('checklistPlantilla').value = 'diagnostico';
-  renderizarChecklist();
-  abrirModal('modalChecklist');
-}
-
-function renderizarChecklist(){
-  const id = document.getElementById('checklistPacienteId').value;
-  const p = data.pacientes.find(x=>String(x.id)===String(id));
-  if(!p)return;
-  if(!p.checklists)p.checklists={};
-  const tipo = document.getElementById('checklistPlantilla').value;
-  const dxActual = getDiagnosticoMostrar(p);
-  const claveStorage = tipo === 'diagnostico' ? ('dx_' + normalizarClaveDiagnostico(dxActual)) : tipo;
-
-  const bannerDx = document.getElementById('checklistDxBanner');
-  if(bannerDx){
-    if(tipo === 'diagnostico'){
-      bannerDx.style.display = 'block';
-      bannerDx.textContent = `🩺 Diagnóstico activo: ${dxActual}`;
-    } else {
-      bannerDx.style.display = 'none';
-    }
-  }
-
-  if(!p.checklists[claveStorage]) p.checklists[claveStorage] = {};
-  const items = obtenerItemsChecklistActual(p, tipo);
-  const cont = document.getElementById('checklistContenido');
-
-  if(items.length === 0){
-    cont.innerHTML = '<p class="text-center text-muted" style="padding:14px;font-size:13px;">Lista vacía. Añade un punto abajo.</p>';
-    return;
-  }
-
-  cont.innerHTML = items.map((it, i) => {
-    const marcado = Boolean(p.checklists[claveStorage][it] || p.checklists[claveStorage][i]);
-    const rowCls = marcado ? 'checklist-item checked-row' : 'checklist-item';
-    const checkChar = marcado ? '✓' : '';
-    return `
-      <div class="${rowCls}">
-        <div class="checklist-tap-area" onclick="toggleChecklistItem('${id}', '${esc(claveStorage)}', ${i}, '${esc(it)}')">
-          <div class="chk-box-visual">${checkChar}</div>
-          <span class="chk-texto">${esc(it)}</span>
-        </div>
-        <button type="button" class="chk-del-btn" onclick="eliminarItemChecklist('${id}', '${tipo}', ${i})" title="Quitar de esta plantilla">✕</button>
-      </div>
-    `;
-  }).join('');
-}
-
-function toggleChecklistItem(pacienteId, claveStorage, idx, textoItem){
-  const p = data.pacientes.find(x=>String(x.id)===String(pacienteId));
-  if(!p)return;
-  if(!p.checklists)p.checklists={};
-  if(!p.checklists[claveStorage])p.checklists[claveStorage]={};
-
-  const estadoActual = Boolean(p.checklists[claveStorage][textoItem] || p.checklists[claveStorage][idx]);
-  const nuevoEstado = !estadoActual;
-  p.checklists[claveStorage][textoItem] = nuevoEstado;
-  p.checklists[claveStorage][idx] = nuevoEstado;
-
-  guardarEnLocalStorage();
-  renderizarChecklist();
-}
-
-function añadirItemChecklist(){
-  const inp = document.getElementById('checklistNuevoItem');
-  const texto = inp?.value.trim();
-  if(!texto) return;
-
-  const id = document.getElementById('checklistPacienteId').value;
-  const p = data.pacientes.find(x=>String(x.id)===String(id));
-  if(!p) return;
-
-  const tipo = document.getElementById('checklistPlantilla').value;
-  const dxActual = getDiagnosticoMostrar(p);
-  const claveStorage = tipo === 'diagnostico' ? ('dx_' + normalizarClaveDiagnostico(dxActual)) : tipo;
-
-  const itemsActuales = obtenerItemsChecklistActual(p, tipo);
-  if(!itemsActuales.some(x => x.toLowerCase() === texto.toLowerCase())){
-    itemsActuales.push(texto);
-    guardarPlantillaPersonalizada(claveStorage, itemsActuales);
-  }
-  inp.value = '';
-  renderizarChecklist();
-}
-
-function eliminarItemChecklist(pacienteId, tipo, idx){
-  const p = data.pacientes.find(x=>String(x.id)===String(pacienteId));
-  if(!p) return;
-  const dxActual = getDiagnosticoMostrar(p);
-  const claveStorage = tipo === 'diagnostico' ? ('dx_' + normalizarClaveDiagnostico(dxActual)) : tipo;
-
-  const itemsActuales = obtenerItemsChecklistActual(p, tipo);
-  const eliminado = itemsActuales[idx];
-  itemsActuales.splice(idx, 1);
-  guardarPlantillaPersonalizada(claveStorage, itemsActuales);
-
-  if(p.checklists && p.checklists[claveStorage] && eliminado){
-    delete p.checklists[claveStorage][eliminado];
-    delete p.checklists[claveStorage][idx];
-    guardarEnLocalStorage();
-  }
-  renderizarChecklist();
-}
-
-function restaurarPlantillaChecklist(){
-  const id = document.getElementById('checklistPacienteId').value;
-  const p = data.pacientes.find(x=>String(x.id)===String(id));
-  if(!p) return;
-  const tipo = document.getElementById('checklistPlantilla').value;
-  const dxActual = getDiagnosticoMostrar(p);
-  const claveStorage = tipo === 'diagnostico' ? ('dx_' + normalizarClaveDiagnostico(dxActual)) : tipo;
-
-  const mapa = obtenerPlantillasGuardadas();
-  delete mapa[claveStorage];
-  localStorage.setItem(PLANTILLAS_CUSTOM_KEY, JSON.stringify(mapa));
-  renderizarChecklist();
-}
-
 function guardarPerfil(){
   const n = document.getElementById('perfilNombreInput').value.trim();
   const r = document.getElementById('perfilRol').value;
@@ -2712,30 +2523,6 @@ async function generarEpicrisis(){
       eventos.forEach(ev=>line(`${formatHora(ev.fecha)} - ${ev.texto}`,{size:9.5,indent:2}));
       y+=3;
     }
-    if(p.checklists && Object.keys(p.checklists).length>0){
-      const etiquetasChecklist = {
-        preop: 'Checklist Pre-operatorio',
-        postop: 'Checklist Post-operatorio',
-        alta: 'Checklist de Alta'
-      };
-      const lineasChecklist = [];
-      Object.entries(p.checklists).forEach(([clave,items])=>{
-        if(!items || typeof items !== 'object') return;
-        const hechos = Object.entries(items)
-          .filter(([k,v]) => Boolean(v) && isNaN(Number(k)))
-          .map(([k]) => k);
-        const totalMarcados = hechos.length > 0 ? hechos.length : Object.values(items).filter(Boolean).length;
-        if(totalMarcados > 0){
-          const etiqueta = etiquetasChecklist[clave] || (clave.startsWith('dx_') ? `Diagnóstico (${clave.slice(3).replace(/_/g,' ')})` : clave.replace(/_/g,' '));
-          lineasChecklist.push(`${etiqueta}: ${totalMarcados} ítems completados`);
-        }
-      });
-      if(lineasChecklist.length > 0){
-        line('CHECKLISTS',{size:12,bold:true});
-        lineasChecklist.forEach(txt=>line(txt,{size:9.5,indent:2}));
-        y+=3;
-      }
-    }
     if(incluirFotos){
       const fotos = getFotosPaciente(id);
       if(fotos.length>0){
@@ -2772,49 +2559,248 @@ async function generarEpicrisis(){
 }
 
 /* ============================================================
-   ESTADÍSTICAS
+   ESTADÍSTICAS AVANZADAS
 ============================================================ */
-let chartSalas=null, chartGravedad=null;
+let chartSalas=null, chartGravedad=null, chartEstados=null, chartTipos=null;
+
+function agruparTopFrecuencias(items, limite = 5){
+  const mapa = new Map();
+  items.forEach(raw=>{
+    const txt = String(raw||'').trim();
+    if(!txt) return;
+    const key = txt.toLowerCase();
+    if(!mapa.has(key)) mapa.set(key, { label: txt, count: 0 });
+    mapa.get(key).count++;
+  });
+  return Array.from(mapa.values())
+    .sort((a,b)=>b.count - a.count)
+    .slice(0, limite);
+}
+
 function renderizarStats(){
-  const ne = data.pacientes.filter(p=>!p.egresado);
-  const salas = {};
-  ne.forEach(p=>{salas[p.sala]=(salas[p.sala]||0)+1;});
+  const todos = data.pacientes;
+  const activos = todos.filter(p=>!p.egresado);
+  const egresados = todos.filter(p=>p.egresado);
+  const operados = todos.filter(p=>p.operado);
+  const ingresosTurno = todos.filter(p=>p.estado==='ingresado');
+  const observacion = activos.filter(p=>p.estado==='observacion');
+  const ingAnterior = activos.filter(p=>p.estado==='ingreso_anterior');
+  const pendOp = activos.filter(p=>p.pendienteOperar && !p.operado);
+  const fallecidos = todos.filter(p=>p.fallecido);
+  const gravesCriticos = activos.filter(p=>p.reporte==='grave' || p.reporte==='critico');
+
+  const tasaQuirurgica = todos.length > 0 ? Math.round((operados.length / todos.length) * 100) : 0;
+
+  // 1. KPI CARDS
+  const kpiGrid = document.getElementById('statsKpiGrid');
+  if(kpiGrid){
+    kpiGrid.innerHTML = `
+      <div class="stats-kpi-card">
+        <div class="stats-kpi-top"><span>👥 Total en guardia</span><span>Activos: ${activos.length}</span></div>
+        <div class="stats-kpi-val">${todos.length}</div>
+        <div class="stats-kpi-sub">🚪 ${egresados.length} egresados · 💔 ${fallecidos.length} fallecidos</div>
+      </div>
+      <div class="stats-kpi-card">
+        <div class="stats-kpi-top"><span>🩸 Tasa quirúrgica</span><span>Pend: ${pendOp.length}</span></div>
+        <div class="stats-kpi-val" style="color:var(--operado);">${operados.length} <span style="font-size:13px;font-weight:600;">(${tasaQuirurgica}%)</span></div>
+        <div class="stats-kpi-sub">Pacientes operados en turno</div>
+      </div>
+      <div class="stats-kpi-card">
+        <div class="stats-kpi-top"><span>📥 Ingresos nuevos</span><span>🔍 Obs: ${observacion.length}</span></div>
+        <div class="stats-kpi-val" style="color:var(--info);">${ingresosTurno.length}</div>
+        <div class="stats-kpi-sub">📋 Ing. anteriores: ${ingAnterior.length}</div>
+      </div>
+      <div class="stats-kpi-card">
+        <div class="stats-kpi-top"><span>⚠️ Graves / Críticos</span><span>Activos</span></div>
+        <div class="stats-kpi-val" style="color:${gravesCriticos.length>0?'var(--danger)':'var(--success)'};">${gravesCriticos.length}</div>
+        <div class="stats-kpi-sub">Requieren vigilancia estrecha</div>
+      </div>
+    `;
+  }
+
+  // 2. GRÁFICO POR SALA
+  const salasMap = {};
+  listadoSalas.forEach(s=>{ salasMap[s] = 0; });
+  activos.forEach(p=>{ salasMap[p.sala] = (salasMap[p.sala]||0) + 1; });
+  const salasLabels = Object.keys(salasMap).filter(s=>salasMap[s]>0 || listadoSalas.includes(s));
+  const salasData = salasLabels.map(s=>salasMap[s]);
+  const totalSalasEl = document.getElementById('statsSalasTotal');
+  if(totalSalasEl) totalSalasEl.textContent = `${activos.length} activos`;
+
   const salasCtx = document.getElementById('chartSalas');
   if(chartSalas){try{chartSalas.destroy();}catch(e){}}
   if(salasCtx && window.Chart){
     chartSalas = new Chart(salasCtx,{
       type:'bar',
-      data:{labels:Object.keys(salas),datasets:[{label:'Pacientes',data:Object.values(salas),backgroundColor:'#0077b6'}]},
-      options:{responsive:true,plugins:{legend:{display:false}},scales:{y:{beginAtZero:true,ticks:{stepSize:1}}}}
+      data:{
+        labels:salasLabels,
+        datasets:[{
+          label:'Pacientes activos',
+          data:salasData,
+          backgroundColor:'#0077b6',
+          borderRadius:6
+        }]
+      },
+      options:{
+        responsive:true,
+        plugins:{legend:{display:false}},
+        scales:{
+          y:{beginAtZero:true,ticks:{stepSize:1,precision:0}},
+          x:{ticks:{font:{size:10}}}
+        }
+      }
     });
   }
-  const grav = {'de cuidado':0,'grave estable':0,'grave':0,'critico':0};
-  ne.forEach(p=>{if(grav[p.reporte]!==undefined)grav[p.reporte]++;});
+
+  // 3. GRÁFICO DE GRAVEDAD
+  const gravLabels = ['De cuidado','Grave estable','Grave','Crítico'];
+  const gravValues = [
+    activos.filter(p=>p.reporte==='de cuidado').length,
+    activos.filter(p=>p.reporte==='grave estable').length,
+    activos.filter(p=>p.reporte==='grave').length,
+    activos.filter(p=>p.reporte==='critico').length
+  ];
   const gravCtx = document.getElementById('chartGravedad');
   if(chartGravedad){try{chartGravedad.destroy();}catch(e){}}
   if(gravCtx && window.Chart){
     chartGravedad = new Chart(gravCtx,{
       type:'doughnut',
-      data:{labels:Object.keys(grav),datasets:[{data:Object.values(grav),backgroundColor:['#94a3b8','#a855f7','#f59e0b','#ef4444']}]},
-      options:{responsive:true}
+      data:{
+        labels:gravLabels,
+        datasets:[{
+          data:gravValues,
+          backgroundColor:['#94a3b8','#a855f7','#f59e0b','#ef4444'],
+          borderWidth:2,
+          borderColor:'#fff'
+        }]
+      },
+      options:{
+        responsive:true,
+        plugins:{
+          legend:{position:'bottom',labels:{boxWidth:12,font:{size:11}}}
+        }
+      }
     });
   }
-  const total = data.pacientes.length;
-  const operados = data.pacientes.filter(p=>p.operado).length;
-  const fallecidos = data.pacientes.filter(p=>p.fallecido).length;
-  const egresados = data.pacientes.filter(p=>p.egresado).length;
-  const pendientes = data.pendientes.filter(i=>!i.completado).length;
-  const recados = data.recados.filter(i=>!i.completado).length;
-  const tiempoGuardia = data.guardiaInicio ? Math.floor((Date.now()-data.guardiaInicio)/3600000) : '—';
+
+  // 4. GRÁFICO DE ESTADOS / SITUACIÓN CLÍNICA
+  const estCtx = document.getElementById('chartEstados');
+  if(chartEstados){try{chartEstados.destroy();}catch(e){}}
+  if(estCtx && window.Chart){
+    chartEstados = new Chart(estCtx,{
+      type:'bar',
+      data:{
+        labels:['Ingresados','Observación','Ing. Anterior','Operados','Pend. Op','Egresados'],
+        datasets:[{
+          data:[
+            activos.filter(p=>p.estado==='ingresado' && !p.operado && !p.pendienteOperar).length,
+            observacion.length,
+            ingAnterior.length,
+            operados.length,
+            pendOp.length,
+            egresados.length
+          ],
+          backgroundColor:['#0077b6','#06b6d4','#d97706','#8b5cf6','#f97316','#64748b'],
+          borderRadius:6
+        }]
+      },
+      options:{
+        indexAxis:'y',
+        responsive:true,
+        plugins:{legend:{display:false}},
+        scales:{x:{beginAtZero:true,ticks:{stepSize:1,precision:0}},y:{ticks:{font:{size:11}}}}
+      }
+    });
+  }
+
+  // 5. GRÁFICO TIPO DE ATENCIÓN
+  const tiposCtx = document.getElementById('chartTipos');
+  if(chartTipos){try{chartTipos.destroy();}catch(e){}}
+  if(tiposCtx && window.Chart){
+    chartTipos = new Chart(tiposCtx,{
+      type:'bar',
+      data:{
+        labels:['⚡ Urgencia','🚨 Emergencia','🗓️ Electivo'],
+        datasets:[{
+          data:[
+            todos.filter(p=>p.tipo==='Urgencia').length,
+            todos.filter(p=>p.tipo==='Emergencia').length,
+            todos.filter(p=>p.tipo==='Electivo').length
+          ],
+          backgroundColor:['#0284c7','#ef4444','#22c55e'],
+          borderRadius:6
+        }]
+      },
+      options:{
+        indexAxis:'y',
+        responsive:true,
+        plugins:{legend:{display:false}},
+        scales:{x:{beginAtZero:true,ticks:{stepSize:1,precision:0}},y:{ticks:{font:{size:11}}}}
+      }
+    });
+  }
+
+  // 6. TOP DIAGNÓSTICOS
+  const topDxEl = document.getElementById('statsTopDiagnosticos');
+  if(topDxEl){
+    const topDx = agruparTopFrecuencias(todos.map(p=>getDiagnosticoMostrar(p)), 6);
+    if(topDx.length === 0){
+      topDxEl.innerHTML = '<div class="text-muted" style="font-size:12px;">Sin diagnósticos registrados aún.</div>';
+    } else {
+      const maxDx = topDx[0].count || 1;
+      topDxEl.innerHTML = topDx.map(item=>{
+        const pct = Math.round((item.count / maxDx) * 100);
+        return `
+          <div class="stats-bar-item">
+            <div class="stats-bar-label"><span>${esc(item.label)}</span><span>${item.count} pac.</span></div>
+            <div class="stats-bar-track"><div class="stats-bar-fill" style="width:${pct}%;"></div></div>
+          </div>
+        `;
+      }).join('');
+    }
+  }
+
+  // 7. TOP CIRUGÍAS REALIZADAS
+  const topOpEl = document.getElementById('statsTopCirugias');
+  if(topOpEl){
+    const topOps = agruparTopFrecuencias(operados.map(p=>p.cirugiaRealizada), 6);
+    if(topOps.length === 0){
+      topOpEl.innerHTML = '<div class="text-muted" style="font-size:12px;">No se han registrado cirugías todavía.</div>';
+    } else {
+      const maxOp = topOps[0].count || 1;
+      topOpEl.innerHTML = topOps.map(item=>{
+        const pct = Math.round((item.count / maxOp) * 100);
+        return `
+          <div class="stats-bar-item">
+            <div class="stats-bar-label"><span>${esc(item.label)}</span><span>${item.count}</span></div>
+            <div class="stats-bar-track"><div class="stats-bar-fill op" style="width:${pct}%;"></div></div>
+          </div>
+        `;
+      }).join('');
+    }
+  }
+
+  // 8. OPERATIVIDAD Y RECADOS / TAREAS
+  let tareasHechas = 0, tareasPend = 0, totalNotas = 0, totalFotos = 0;
+  todos.forEach(p=>{
+    (p.tareas||[]).forEach(t=>{ if(t.completado) tareasHechas++; else tareasPend++; });
+    totalNotas += (p.comentarios||[]).length;
+    totalFotos += getFotosPaciente(p.id).length;
+  });
+  const recadosResueltos = data.recados.filter(r=>r.completado).length;
+  const recadosPendientes = data.recados.filter(r=>!r.completado).length;
+  const tiempoGuardia = data.guardiaInicio ? Math.max(1, Math.floor((Date.now()-data.guardiaInicio)/3600000)) + ' h' : 'En curso';
+
   const resumen = document.getElementById('statsResumen');
   if(resumen)resumen.innerHTML = `
-    <div>📥 Total pacientes: <strong>${total}</strong></div>
-    <div>🩸 Operados: <strong>${operados}</strong></div>
-    <div>🚪 Egresados: <strong>${egresados}</strong></div>
-    <div>💔 Fallecidos: <strong>${fallecidos}</strong></div>
-    <div>⚡ Pendientes: <strong>${pendientes}</strong></div>
-    <div>📝 Recados: <strong>${recados}</strong></div>
-    <div>⏱ Tiempo de guardia: <strong>${tiempoGuardia} h</strong></div>
+    <div class="stats-pill-row">
+      <div class="stats-pill"><span>✅ Tareas hechas</span><strong>${tareasHechas} / ${tareasHechas + tareasPend}</strong></div>
+      <div class="stats-pill"><span>📝 Recados resueltos</span><strong>${recadosResueltos} / ${recadosResueltos + recadosPendientes}</strong></div>
+      <div class="stats-pill"><span>💬 Notas clínicas</span><strong>${totalNotas}</strong></div>
+      <div class="stats-pill"><span>📸 Fotos adjuntas</span><strong>${totalFotos}</strong></div>
+      <div class="stats-pill"><span>⚡ Pend. quirófano</span><strong>${pendOp.length}</strong></div>
+      <div class="stats-pill"><span>⏱ Duración guardia</span><strong>${tiempoGuardia}</strong></div>
+    </div>
   `;
 }
 
@@ -3111,7 +3097,6 @@ function renderizarSalas(){
               <button type="button" class="btn-action primary-soft" onclick="prepararEdicion('${p.id}')" title="Editar perfil">✏️ Editar</button>
               <button type="button" class="btn-action" onclick="abrirModalComentarios('${p.id}')" title="Comentarios">💬 Notas</button>
               <button type="button" class="btn-action" onclick="abrirModalTareas('${p.id}')" title="Tareas">📋 Tareas</button>
-              <button type="button" class="btn-action" onclick="abrirChecklist('${p.id}')" title="Checklist">✅ Checklist</button>
               ${!p.operado && !p.egresado && !p.fallecido?`<button type="button" class="btn-action operar-soft" onclick="marcarParaOperar('${p.id}')" title="Marcar para operar">🩸 Operar</button>`:''}
               <button type="button" class="btn-action" onclick="toggleExtraActions('${p.id}')" title="Más opciones">🧰 Más</button>
             </div>
@@ -3122,7 +3107,7 @@ function renderizarSalas(){
               <button type="button" class="btn-action" onclick="abrirEpicrisis('${p.id}')" title="Epicrisis">🖨️ Epicrisis</button>
               ${!p.egresado && !p.fallecido?`<button type="button" class="btn-action danger-soft" onclick="marcarFallecido('${p.id}')" title="Marcar fallecido">💔 Fallecido</button>`:''}
               <button type="button" class="btn-action" onclick="alternarEgreso('${p.id}')" title="${p.egresado?'Restaurar':'Egresar'}">${p.egresado?'↩️ Restaurar':'🚪 Egresar'}</button>
-              ${p.egresado?`<button type="button" class="btn-action danger-soft" onclick="eliminarDefinitivo('${p.id}')" title="Borrar">🗑️ Borrar</button>`:''}
+              <button type="button" class="btn-action danger-soft" onclick="eliminarDefinitivo('${p.id}')" title="Eliminar paciente sin egresar">🗑️ Eliminar</button>
             </div>
           </div>
         `;
@@ -3145,7 +3130,7 @@ function renderizarListaGeneral(){
     container.innerHTML = '<p class="text-center text-muted" style="padding:30px;">No hay pacientes registrados</p>';
     return;
   }
-  let html = '<table><thead><tr><th>Paciente</th><th>Sala/Cama</th><th>Estado</th><th>Tareas</th></tr></thead><tbody>';
+  let html = '<table><thead><tr><th>Paciente</th><th>Sala/Cama</th><th>Estado</th><th>Tareas</th><th></th></tr></thead><tbody>';
   pacientes.forEach(p=>{
     const estadoLabel = p.estado==='observacion'?'🔍 Obs':p.estado==='ingreso_anterior'?'📋 Ing Ant':'🏥 Ing';
     const badges = [];
@@ -3171,6 +3156,7 @@ function renderizarListaGeneral(){
       <td>${esc(ubicacion)}</td>
       <td><span class="badge badge-${gravClass}">${esc((p.reporte||'').toUpperCase())}</span> ${estadoLabel}</td>
       <td>${tareasHtml}${comHtml}${fotosHtml}</td>
+      <td><button type="button" class="btn-action danger-soft" onclick="eliminarDefinitivo('${p.id}')" title="Eliminar paciente sin egresar">🗑️</button></td>
     </tr>`;
   });
   html += '</tbody></table>';
@@ -3283,7 +3269,6 @@ function guardarPaciente(e){
     tareas:[...tareasTemporales],
     comentarios:[...comentariosTemporales],
     timeline:[],
-    checklists:{},
     fotosCount:0
   };
 
@@ -3372,11 +3357,18 @@ function alternarEgreso(id){
   }
 }
 
-function eliminarDefinitivo(id){
-  if(!confirm('¿Borrar permanentemente?'))return;
+async function eliminarDefinitivo(id){
+  const p = data.pacientes.find(x=>String(x.id)===String(id));
+  const nombrePac = p?.nombre || 'este paciente';
+  if(!confirm(`🗑️ ¿Eliminar definitivamente a "${nombrePac}"?\n\nSe borrará por completo y NO aparecerá en los informes ni estadísticas.`))return;
   const strId = String(id);
-  data.pacientes = data.pacientes.filter(p=>String(p.id)!==strId);
+  data.pacientes = data.pacientes.filter(x=>String(x.id)!==strId);
   data.pendientes = data.pendientes.filter(item=>String(item.pacienteId)!==strId);
+  try{
+    const fotos = getFotosPaciente(strId);
+    for(const f of fotos){ await dbEliminarFoto(f.id); }
+    fotosCache.delete(strId);
+  }catch(e){console.error(e);}
   guardarEnLocalStorage();
   renderizarTodo();
 }
@@ -3805,7 +3797,7 @@ function agregarPendiente(e){
     estado:'ingreso_anterior', reporte:'de cuidado', tipo:'Urgencia',
     egresado:false, operado:false, fallecido:false, pendienteOperar:true,
     cirugiaRealizada:null, diagnosticoOperatorio:null, comentariosOperacion:null,
-    tareas:[], comentarios:[], timeline:[], checklists:{}, fotosCount:0
+    tareas:[], comentarios:[], timeline:[], fotosCount:0
   };
   data.pacientes.push(nuevoPaciente);
   let texto = nombre;
@@ -4298,7 +4290,6 @@ async function generarPDFInforme(){
     doc.setFontSize(11);doc.setFont('helvetica','normal');doc.setTextColor(80,80,80);
     doc.text(limpiarTextoPDF(fecha),margin,y);y+=9;
 
-    // 1. RESUMEN DE GUARDIA (IGUAL AL PDF MODELO)
     const seccionesResumen = [
       {titulo:'INGRESOS',filtro:p=>!p.egresado&&p.estado==='ingresado'},
       {titulo:'POLIVALENTE',filtro:p=>!p.egresado&&p.sala==='Polivalente'},
@@ -4309,182 +4300,115 @@ async function generarPDFInforme(){
     ];
 
     for(const {titulo, filtro} of seccionesResumen){
-      if(y>260){doc.addPage();y=margin;}
-      line(titulo,{size:12,bold:true,color:[0,119,182]});y+=1;
+      if(y>268){doc.addPage();y=margin;}
+      doc.setFontSize(13);doc.setFont('helvetica','bold');doc.setTextColor(0,119,182);
+      doc.text(limpiarTextoPDF(titulo),margin,y);y+=6;
       const lista = data.pacientes.filter(filtro);
-      if(lista.length===0) line('- Sin pacientes.',{indent:4,color:[100,116,139]});
-      else lista.forEach((p,i)=>line(formatearPacientePDF(p,i+1),{indent:4}));
-      y+=3;
+      if(lista.length===0){
+        line('- Sin registros.',{size:10,indent:4});
+      } else {
+        for(let i=0; i<lista.length; i++){
+          const p = lista[i];
+          line(formatearPacientePDF(p,i+1),{size:10,indent:4});
+          if(p.egresado && p.fechaEgreso){
+            line(`Fecha egreso: ${formatHora(p.fechaEgreso)}`,{size:9,indent:8,color:[100,116,139],lineHeight:4.5});
+          }
+          await renderizarFotosPacienteEnPDF(p, 8);
+        }
+      }
+      y+=4;
     }
 
-    // 2. OPERADOS
-    if(y>260){doc.addPage();y=margin;}
-    line('OPERADOS',{size:12,bold:true,color:[139,92,246]});y+=1;
+    if(y>268){doc.addPage();y=margin;}
+    doc.setFontSize(13);doc.setFont('helvetica','bold');doc.setTextColor(139,92,246);
+    doc.text('OPERADOS',margin,y);y+=6;
     const ops = data.pacientes.filter(p=>p.operado&&!p.egresado);
-    if(ops.length===0) line('- Sin operados.',{indent:4,color:[100,116,139]});
-    else {
-      ops.forEach((p,i)=>{
+    if(ops.length===0){
+      line('- Sin pacientes operados.',{size:10,indent:4});
+    } else {
+      for(let i=0; i<ops.length; i++){
+        const p = ops[i];
         const ub = p.cama?`${p.sala}, C${p.cama}`:p.sala;
-        line(`${i+1}. ${p.nombre||'Anónimo'} (${ub})`,{indent:4,bold:true});
-        line(`Cirugía: ${p.cirugiaRealizada||'N/A'}`,{indent:8});
-        line(`Dx Op: ${p.diagnosticoOperatorio||'N/A'}`,{indent:8});
-        if(p.comentariosOperacion)line(`Notas Op: ${p.comentariosOperacion}`,{indent:8});
-      });
-    }
-    y+=3;
-
-    // 3. PENDIENTES A OPERAR
-    if(y>260){doc.addPage();y=margin;}
-    line('PENDIENTES A OPERAR',{size:12,bold:true,color:[245,158,11]});y+=1;
-    const pend = data.pendientes.filter(i=>!i.completado);
-    if(pend.length===0) line('- Sin pendientes.',{indent:4,color:[100,116,139]});
-    else pend.forEach((i,n)=>line(`${n+1}. ${i.texto}`,{indent:4}));
-    y+=3;
-
-    // 4. RECADOS
-    if(y>260){doc.addPage();y=margin;}
-    line('RECADOS',{size:12,bold:true,color:[0,119,182]});y+=1;
-    if(data.recados.length===0) line('- Sin recados.',{indent:4,color:[100,116,139]});
-    else {
-      data.recados.forEach((i,n)=>{
-        const estadoTxt = i.completado ? '[RESUELTO]' : '[PENDIENTE]';
-        line(`${n+1}. ${estadoTxt} ${i.texto}`,{indent:4});
-        if(i.conducta) line(`Conducta: ${i.conducta}`,{indent:8,color:[3,105,161]});
-      });
+        line(`${i+1}. ${p.nombre||'Anónimo'} (${ub})`,{size:10,bold:true,indent:4});
+        line(`Cirugía: ${p.cirugiaRealizada||'N/A'}`,{size:9.5,indent:8});
+        line(`Dx Op: ${p.diagnosticoOperatorio||'N/A'}`,{size:9.5,indent:8});
+        if(p.comentariosOperacion)line(`Comentarios: ${p.comentariosOperacion}`,{size:9,indent:8});
+        await renderizarFotosPacienteEnPDF(p, 8);
+      }
     }
     y+=4;
 
-    // 5. EVOLUCIÓN Y COMENTARIOS POR PACIENTE (INCLUYE EGRESADOS Y FOTOS)
-    const pacientesConNotas = data.pacientes.filter(p => (p.comentarios && p.comentarios.length > 0) || (p.tareas && p.tareas.length > 0) || getFotosPaciente(p.id).length > 0);
-    if(pacientesConNotas.length > 0){
-      if(y>245){doc.addPage();y=margin;}
-      line('DETALLE DE NOTAS, TAREAS Y FOTOS POR PACIENTE',{size:12,bold:true,color:[0,119,182]});y+=2;
-      for(const p of pacientesConNotas){
-        if(y>260){doc.addPage();y=margin;}
-        const ub = p.cama?`${p.sala}, C${p.cama}`:p.sala;
-        const estadoPac = p.fallecido ? ' [FALLECIDO]' : (p.egresado ? ' [EGRESADO]' : '');
-        line(`- ${p.nombre||'Anónimo'} (${ub}) - ${getDiagnosticoMostrar(p)}${estadoPac}`,{indent:2,bold:true,size:10.5});
-        (p.comentarios||[]).forEach(c=>{
-          const autor = c.autor ? ` (${c.autor})` : '';
-          line(`[${formatHora(c.fecha)}]${autor}: ${c.texto}`,{indent:8,size:9.5});
-        });
-        (p.tareas||[]).forEach(t=>{
-          const chk = t.completado ? '[HECHA]' : '[PENDIENTE]';
-          line(`${chk} Tarea: ${t.texto}`,{indent:8,size:9.5,color:[71,85,105]});
-        });
+    if(y>268){doc.addPage();y=margin;}
+    doc.setFontSize(13);doc.setFont('helvetica','bold');doc.setTextColor(217,119,6);
+    doc.text('PENDIENTES A OPERAR',margin,y);y+=6;
+    const pend = data.pendientes.filter(i=>!i.completado);
+    if(pend.length===0)line('- Sin pendientes.',{size:10,indent:4});
+    else pend.forEach((i,n)=>line(`${n+1}. ${i.texto}`,{size:10,indent:4}));
+    y+=4;
+
+    if(y>268){doc.addPage();y=margin;}
+    doc.setFontSize(13);doc.setFont('helvetica','bold');doc.setTextColor(217,119,6);
+    doc.text('RECADOS',margin,y);y+=6;
+    if(data.recados.length===0)line('- Sin recados.',{size:10,indent:4});
+    else data.recados.forEach((i,n)=>{
+      const est = i.completado ? '[Resuelto]' : '[Pendiente]';
+      line(`${n+1}. ${est} ${i.texto}`,{size:10,indent:4,bold:Boolean(i.conducta)});
+      if(i.conducta)line(`Conducta tomada: ${i.conducta}`,{size:9.5,indent:8,color:[0,95,138]});
+    });
+
+    const pacientesConFotosRestantes = data.pacientes.filter(p => {
+      const fotos = getFotosPaciente(p.id);
+      if(!fotos || fotos.length === 0) return false;
+      const yaImpreso = (!p.egresado && (p.estado==='ingresado' || p.sala==='Polivalente' || p.sala==='SOP' || p.sala==='UCI-E' || p.operado)) || p.egresado || p.fallecido;
+      return !yaImpreso;
+    });
+
+    if(pacientesConFotosRestantes.length > 0){
+      y += 4;
+      if(y>268){doc.addPage();y=margin;}
+      doc.setFontSize(13);doc.setFont('helvetica','bold');doc.setTextColor(157,23,77);
+      doc.text('OTROS PACIENTES CON FOTOS ADJUNTAS',margin,y);y+=6;
+      for(let i=0; i<pacientesConFotosRestantes.length; i++){
+        const p = pacientesConFotosRestantes[i];
+        line(formatearPacientePDF(p,i+1),{size:10,indent:4,bold:true});
         await renderizarFotosPacienteEnPDF(p, 8);
-        y+=1.5;
       }
     }
 
     doc.save(`Informe_Guardia_${new Date().toISOString().slice(0,10)}.pdf`);
-  }catch(e){console.error(e);alert('Error generando PDF: '+e.message);}
-  const menu = document.getElementById('fabMenu');
-  if(menu && menu.style.display==='flex')toggleFabMenu();
+    const menu = document.getElementById('fabMenu');
+    if(menu && menu.style.display==='flex')toggleFabMenu();
+  }catch(err){console.error(err);alert('Error generando PDF: '+err.message);}
 }
 
 /* ============================================================
    DRAG & DROP SALAS
 ============================================================ */
 function initDragDrop(){
-  const cont = document.getElementById('listaSalasGestion');
-  if(!cont)return;
-  let dragEl = null;
-  cont.querySelectorAll('.sala-item-drag').forEach(item=>{
-    item.addEventListener('dragstart',e=>{dragEl=item;item.classList.add('dragging');e.dataTransfer.effectAllowed='move';});
-    item.addEventListener('dragend',()=>{item.classList.remove('dragging');dragEl=null;actualizarOrdenSalas();});
+  const items = document.querySelectorAll('.sala-item-drag');
+  let draggedItem = null;
+  items.forEach(item=>{
+    item.addEventListener('dragstart',e=>{draggedItem=item;item.classList.add('dragging');e.dataTransfer.effectAllowed='move';});
+    item.addEventListener('dragend',()=>{item.classList.remove('dragging');draggedItem=null;});
     item.addEventListener('dragover',e=>{
       e.preventDefault();
-      if(dragEl && dragEl!==item){
-        const rect = item.getBoundingClientRect();
-        const mid = rect.top+rect.height/2;
-        if(e.clientY<mid)cont.insertBefore(dragEl,item);
-        else cont.insertBefore(dragEl,item.nextSibling);
-      }
+      if(!draggedItem || draggedItem===item)return;
+      const box = item.getBoundingClientRect();
+      const offset = e.clientY - box.top - box.height/2;
+      const cont = document.getElementById('listaSalasGestion');
+      if(offset<0)cont.insertBefore(draggedItem,item);
+      else cont.insertBefore(draggedItem,item.nextSibling);
     });
+    item.addEventListener('drop',e=>{e.preventDefault();guardarNuevoOrdenSalas();});
   });
 }
-function actualizarOrdenSalas(){
-  const cont = document.getElementById('listaSalasGestion');
-  if(!cont)return;
-  const nuevo = [];
-  cont.querySelectorAll('.sala-item-drag').forEach(el=>{
-    const s = el.querySelector('strong')?.textContent;
-    if(s)nuevo.push(s);
+function guardarNuevoOrdenSalas(){
+  const nuevos = [];
+  document.querySelectorAll('.sala-item-drag').forEach(item=>{
+    const name = item.querySelector('strong')?.textContent;
+    if(name)nuevos.push(name);
   });
-  if(nuevo.length>0){
-    listadoSalas = nuevo;
-    guardarSalas();
-    renderizarTodo();
-  }
-}
-
-/* ============================================================
-   MANEJO DEL TECLADO EN MÓVIL (VISUAL VIEWPORT)
-============================================================ */
-(function initMobileKeyboardHandler(){
-  let activeField = null;
-  function getOpenModalContent(){
-    const modals = document.querySelectorAll('.modal-overlay');
-    for(const m of modals){
-      if(m.style.display === 'flex') return m.querySelector('.modal-content');
-    }
-    return null;
-  }
-  function adjustForKeyboard(){
-    const mc = getOpenModalContent();
-    if(!mc)return;
-    if(window.visualViewport){
-      const vv = window.visualViewport;
-      const keyboardHeight = window.innerHeight - vv.height;
-      if(keyboardHeight > 120){
-        document.body.classList.add('keyboard-open');
-        mc.style.maxHeight = (vv.height - 16) + 'px';
-        mc.style.paddingBottom = Math.max(120, keyboardHeight * 0.6) + 'px';
-        if(activeField && mc.contains(activeField)){
-          setTimeout(()=>{
-            try{ activeField.scrollIntoView({block:'center',behavior:'smooth'}); }catch(e){}
-          }, 80);
-        }
-      } else {
-        document.body.classList.remove('keyboard-open');
-        mc.style.maxHeight = '';
-        mc.style.paddingBottom = '';
-      }
-    }
-  }
-  document.addEventListener('focusin', (e)=>{
-    const t = e.target;
-    if(t && (t.tagName==='INPUT' || t.tagName==='TEXTAREA' || t.tagName==='SELECT')){
-      activeField = t;
-      setTimeout(adjustForKeyboard, 120);
-      setTimeout(adjustForKeyboard, 350);
-    }
-  });
-  document.addEventListener('focusout', ()=>{
-    setTimeout(()=>{
-      const ae = document.activeElement;
-      if(!ae || (ae.tagName!=='INPUT' && ae.tagName!=='TEXTAREA' && ae.tagName!=='SELECT')){
-        activeField = null;
-        document.body.classList.remove('keyboard-open');
-        const mc = getOpenModalContent();
-        if(mc){ mc.style.maxHeight=''; mc.style.paddingBottom=''; }
-      }
-    }, 150);
-  });
-  if(window.visualViewport){
-    window.visualViewport.addEventListener('resize', adjustForKeyboard);
-    window.visualViewport.addEventListener('scroll', adjustForKeyboard);
-  }
-})();
-
-/* ============================================================
-   SERVICE WORKER
-============================================================ */
-if('serviceWorker' in navigator){
-  window.addEventListener('load',()=>{
-    navigator.serviceWorker.register('./sw.js').catch(e=>console.error('SW error:',e));
-  });
+  if(nuevos.length>0){listadoSalas=nuevos;guardarSalas();renderizarTodo();}
 }
 </script>
 </body>
