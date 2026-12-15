@@ -292,12 +292,12 @@
       },
       {
         "id": "1797345693223",
-        "nombre": "Anónimo",
+        "nombre": "Daniel García Lozada",
         "historiaClinica": null,
-        "edad": null,
-        "sexo": null,
-        "cama": null,
-        "diagnostico": "Hernia Inguinoescrotal Izquierda Atascada",
+        "edad": 67,
+        "sexo": "M",
+        "cama": "8",
+        "diagnostico": "Hernia Inguinoescrotal Derecha Atascada",
         "sala": "Polivalente",
         "estado": "ingresado",
         "reporte": "de cuidado",
@@ -392,9 +392,9 @@
       },
       {
         "id": "710198d9-763d-43f8-ba9e-6097612620ee",
-        "texto": "Anónimo - Polivalente (Sin cama): Hernia Inguinoescrotal Izquierda Atascada",
+        "texto": "Daniel García Lozada - Polivalente (Cama 8): Hernia Inguinoescrotal Derecha Atascada",
         "sala": "Polivalente",
-        "cama": null,
+        "cama": "8",
         "completado": false,
         "pacienteId": "1797345693223"
       },
@@ -419,5 +419,5 @@
     ],
     "guardiaInicio": 1797261785278
   },
-  "actualizadoEn": 1797346319954
+  "actualizadoEn": 1797346441786
 }
