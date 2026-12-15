@@ -339,6 +339,31 @@
         "timeline": [],
         "checklists": {},
         "fotosCount": 0
+      },
+      {
+        "id": "1797346492883",
+        "nombre": "Anónimo",
+        "historiaClinica": null,
+        "edad": null,
+        "sexo": null,
+        "cama": null,
+        "diagnostico": "Hernia Inguinoescrotal Izquierda Atascada",
+        "sala": "Polivalente",
+        "estado": "ingresado",
+        "reporte": "de cuidado",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": true,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [],
+        "comentarios": [],
+        "timeline": [],
+        "checklists": {},
+        "fotosCount": 0
       }
     ],
     "pendientes": [
@@ -405,6 +430,14 @@
         "cama": null,
         "completado": false,
         "pacienteId": "1797345705879"
+      },
+      {
+        "id": "9aafbac8-64f3-49b7-b3c8-c134b7fba513",
+        "texto": "Anónimo - Polivalente (Sin cama): Hernia Inguinoescrotal Izquierda Atascada",
+        "sala": "Polivalente",
+        "cama": null,
+        "completado": false,
+        "pacienteId": "1797346492883"
       }
     ],
     "recados": [
@@ -419,5 +452,5 @@
     ],
     "guardiaInicio": 1797261785278
   },
-  "actualizadoEn": 1797346441786
+  "actualizadoEn": 1797346493587
 }
