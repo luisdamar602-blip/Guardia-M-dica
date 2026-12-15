@@ -643,7 +643,14 @@
         "cirugiaRealizada": null,
         "diagnosticoOperatorio": null,
         "comentariosOperacion": null,
-        "tareas": [],
+        "tareas": [
+          {
+            "id": "0cbf1e0c-01e6-44ad-8941-b0d5f391b447",
+            "texto": "Amilasa",
+            "completado": false,
+            "autor": "LuisDamar Martínez Hevia"
+          }
+        ],
         "comentarios": [],
         "timeline": [
           {
@@ -794,5 +801,5 @@
     ],
     "guardiaInicio": 1797261785278
   },
-  "actualizadoEn": 1797363566647
+  "actualizadoEn": 1797363580849
 }
