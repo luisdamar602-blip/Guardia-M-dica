@@ -499,31 +499,6 @@
         "fotosCount": 0
       },
       {
-        "id": "1797349511941",
-        "nombre": "Teomiro Zambrano Carmona",
-        "historiaClinica": null,
-        "edad": 74,
-        "sexo": "M",
-        "cama": "21",
-        "diagnostico": "Reducción en Masa",
-        "sala": "1A",
-        "estado": "ingreso_anterior",
-        "reporte": "de cuidado",
-        "tipo": "Urgencia",
-        "egresado": false,
-        "operado": false,
-        "fallecido": false,
-        "pendienteOperar": false,
-        "cirugiaRealizada": null,
-        "diagnosticoOperatorio": null,
-        "comentariosOperacion": null,
-        "tareas": [],
-        "comentarios": [],
-        "timeline": [],
-        "checklists": {},
-        "fotosCount": 0
-      },
-      {
         "id": "1797353075722",
         "nombre": "Aida García Barrero",
         "historiaClinica": null,
@@ -678,5 +653,5 @@
     ],
     "guardiaInicio": 1797261785278
   },
-  "actualizadoEn": 1797362263042
+  "actualizadoEn": 1797362283976
 }
