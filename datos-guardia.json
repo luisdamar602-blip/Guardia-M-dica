@@ -611,10 +611,11 @@
       {
         "id": "805949ff-f4ce-4d56-8fc9-e79f7dbcba12",
         "texto": "Dolor abdominal + enfisema subcutaneo UCIA-8",
-        "conducta": "",
-        "completado": false,
+        "conducta": "Conectar a aspiración",
+        "completado": true,
         "fecha": 1797352651886,
-        "autor": "LuisDamar Martínez Hevia"
+        "autor": "LuisDamar Martínez Hevia",
+        "fechaResolucion": 1797357341949
       },
       {
         "id": "859c3f12-8c5a-42cf-88fa-707e58d6f7c2",
@@ -627,5 +628,5 @@
     ],
     "guardiaInicio": 1797261785278
   },
-  "actualizadoEn": 1797356970310
+  "actualizadoEn": 1797357342654
 }
