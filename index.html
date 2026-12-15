@@ -4269,6 +4269,10 @@ async function generarPDFInforme(){
     const {jsPDF} = window.jspdf;
     const doc = new jsPDF({unit:'mm',format:'a4'});
     const margin=15;let y=margin;const maxW=180;
+    
+    // Registro de IDs de pacientes cuyas fotos ya fueron incluidas en este PDF
+    const pacientesConFotosYaRenderizadas = new Set();
+
     function line(text,opts={}){
       const{size=10,bold=false,indent=0,color=[30,41,59],lineHeight=5.2}=opts;
       const limpio = limpiarTextoPDF(text);
@@ -4285,8 +4289,23 @@ async function generarPDFInforme(){
     }
 
     async function renderizarFotosPacienteEnPDF(p, indentExtra = 8){
-      const fotos = getFotosPaciente(p.id);
+      const pid = String(p.id);
+      const fotos = getFotosPaciente(pid);
       if(!fotos || fotos.length === 0) return;
+
+      // Si ya se imprimieron las fotos de este paciente en una sección anterior, no repetirlas
+      if(pacientesConFotosYaRenderizadas.has(pid)){
+        line('(Fotos adjuntas ya mostradas en sección anterior)', {
+          size: 8.5,
+          indent: indentExtra,
+          color: [100, 116, 139],
+          lineHeight: 4.5
+        });
+        return;
+      }
+
+      pacientesConFotosYaRenderizadas.add(pid);
+
       y += 1.5;
       line(`Fotos adjuntas (${fotos.length}):`, {size:9, bold:true, indent:indentExtra, color:[157,23,77], lineHeight:4.5});
       for(const f of fotos){
@@ -4383,9 +4402,7 @@ async function generarPDFInforme(){
 
     const pacientesConFotosRestantes = data.pacientes.filter(p => {
       const fotos = getFotosPaciente(p.id);
-      if(!fotos || fotos.length === 0) return false;
-      const yaImpreso = (!p.egresado && (p.estado==='ingresado' || p.sala==='Polivalente' || p.sala==='SOP' || p.sala==='UCI-E' || p.operado)) || p.egresado || p.fallecido;
-      return !yaImpreso;
+      return fotos && fotos.length > 0 && !pacientesConFotosYaRenderizadas.has(String(p.id));
     });
 
     if(pacientesConFotosRestantes.length > 0){
@@ -4399,7 +4416,8 @@ async function generarPDFInforme(){
         await renderizarFotosPacienteEnPDF(p, 8);
       }
     }
-        // ============================================================
+
+    // ============================================================
     // SECCIÓN FINAL: ESTADÍSTICAS DE LA GUARDIA
     // ============================================================
     doc.addPage();
@@ -4415,7 +4433,6 @@ async function generarPDFInforme(){
     doc.line(margin, y, margin + maxW, y);
     y += 6;
 
-    // Cálculo de indicadores principales
     const todos = data.pacientes;
     const activos = todos.filter(p => !p.egresado);
     const egresados = todos.filter(p => p.egresado);
@@ -4427,7 +4444,6 @@ async function generarPDFInforme(){
     const fallecidos = todos.filter(p => p.fallecido);
     const tasaQuirurgica = todos.length > 0 ? Math.round((operados.length / todos.length) * 100) : 0;
 
-    // 1. Resumen General (KPIs)
     line('1. RESUMEN GENERAL', { size: 12, bold: true, color: [0, 119, 182] });
     y += 1;
     line(`- Total de pacientes atendidos en guardia: ${todos.length} (Activos: ${activos.length} | Egresados: ${egresados.length} | Fallecidos: ${fallecidos.length})`, { size: 10, indent: 4 });
@@ -4435,7 +4451,6 @@ async function generarPDFInforme(){
     line(`- Pacientes operados: ${operados.length} (Tasa quirurgica: ${tasaQuirurgica}%) | Pendientes por operar: ${pendOp.length}`, { size: 10, indent: 4 });
     y += 3;
 
-    // 2. Distribución por Gravedad y Tipo de Atención
     line('2. GRAVEDAD Y TIPO DE ATENCION (ACTIVOS / TOTAL)', { size: 12, bold: true, color: [0, 119, 182] });
     y += 1;
     const gravCuidado = activos.filter(p => p.reporte === 'de cuidado').length;
@@ -4450,7 +4465,6 @@ async function generarPDFInforme(){
     line(`- Tipo de atencion (total): Urgencias: ${tipoUrg} | Emergencias: ${tipoEmerg} | Electivos: ${tipoElec}`, { size: 10, indent: 4 });
     y += 3;
 
-    // 3. Carga Asistencial por Sala
     line('3. DISTRIBUCION POR SALA (ACTIVOS)', { size: 12, bold: true, color: [0, 119, 182] });
     y += 1;
     const salasConPacientes = listadoSalas.map(s => ({
@@ -4461,7 +4475,6 @@ async function generarPDFInforme(){
     line(`- ${resumenSalas}`, { size: 9.5, indent: 4 });
     y += 3;
 
-    // 4. Diagnósticos y Cirugías más frecuentes
     const topDx = agruparTopFrecuencias(todos.map(p => getDiagnosticoMostrar(p)), 5);
     line('4. DIAGNOSTICOS MAS FRECUENTES', { size: 12, bold: true, color: [0, 119, 182] });
     y += 1;
@@ -4486,7 +4499,6 @@ async function generarPDFInforme(){
     }
     y += 3;
 
-    // 6. Operatividad (Tareas, Recados, Notas, Fotos y Duración)
     let tareasHechas = 0, tareasPend = 0, totalNotas = 0, totalFotos = 0;
     todos.forEach(p => {
       (p.tareas || []).forEach(t => { if (t.completado) tareasHechas++; else tareasPend++; });
@@ -4506,9 +4518,8 @@ async function generarPDFInforme(){
     line(`- Notas de evolucion: ${totalNotas} | Fotos clinicas adjuntas: ${totalFotos}`, { size: 10, indent: 4 });
     line(`- Duracion registrada de la guardia: ${tiempoGuardia}`, { size: 10, indent: 4 });
 
-    // 7. Incluir gráficas visuales de Chart.js automáticamente
     renderizarStats();
-    await new Promise(r => setTimeout(r, 150)); // Esperar renderizado de los canvas
+    await new Promise(r => setTimeout(r, 150));
 
     const canvasSalas = document.getElementById('chartSalas');
     const canvasGrav = document.getElementById('chartGravedad');
@@ -4532,7 +4543,6 @@ async function generarPDFInforme(){
     if(menu && menu.style.display==='flex')toggleFabMenu();
   }catch(err){console.error(err);alert('Error generando PDF: '+err.message);}
 }
-
 /* ============================================================
    DRAG & DROP SALAS
 ============================================================ */
