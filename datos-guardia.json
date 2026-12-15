@@ -150,6 +150,12 @@
             "texto": "Pendiente a hemodialisis",
             "fecha": 1797341020765,
             "autor": "LuisDamar Martínez Hevia"
+          },
+          {
+            "id": "3d12e10b-eb7a-47eb-8a1c-c7c5a285fe71",
+            "texto": "Quieren Traqueostomía",
+            "fecha": 1797343892117,
+            "autor": "LuisDamar Martínez Hevia"
           }
         ],
         "timeline": [],
@@ -281,5 +287,5 @@
     ],
     "guardiaInicio": 1797261785278
   },
-  "actualizadoEn": 1797341971522
+  "actualizadoEn": 1797343892826
 }
