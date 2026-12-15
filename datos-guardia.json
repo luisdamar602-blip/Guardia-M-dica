@@ -337,7 +337,7 @@
         "historiaClinica": null,
         "edad": 70,
         "sexo": "F",
-        "cama": null,
+        "cama": "9",
         "diagnostico": "Apendicitis aguda",
         "sala": "Polivalente",
         "estado": "ingresado",
@@ -352,7 +352,15 @@
         "comentariosOperacion": null,
         "tareas": [],
         "comentarios": [],
-        "timeline": [],
+        "timeline": [
+          {
+            "id": "ea26fd92-bd07-4a43-8d14-d4557e824093",
+            "tipo": "cambio",
+            "fecha": 1797348966447,
+            "texto": "Localización: Polivalente → Polivalente C9",
+            "autor": "LuisDamar Martínez Hevia"
+          }
+        ],
         "checklists": {},
         "fotosCount": 0
       },
@@ -474,9 +482,9 @@
       },
       {
         "id": "4dcad615-855d-4ce0-8bd1-cccfd9d8693a",
-        "texto": "María Nuñez Hechevarria - Polivalente (Sin cama): Apendicitis aguda",
+        "texto": "María Nuñez Hechevarria - Polivalente (Cama 9): Apendicitis aguda",
         "sala": "Polivalente",
-        "cama": null,
+        "cama": "9",
         "completado": false,
         "pacienteId": "1797345705879"
       },
@@ -501,5 +509,5 @@
     ],
     "guardiaInicio": 1797261785278
   },
-  "actualizadoEn": 1797348338039
+  "actualizadoEn": 1797348967150
 }
