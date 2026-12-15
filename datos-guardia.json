@@ -698,6 +698,30 @@
           }
         ],
         "fotosCount": 0
+      },
+      {
+        "id": "1797372314954",
+        "nombre": "Anónimo",
+        "historiaClinica": null,
+        "edad": null,
+        "sexo": null,
+        "cama": "11",
+        "diagnostico": "Hernia Inguinoescrotal derecha Atascada",
+        "sala": "1A",
+        "estado": "ingreso_anterior",
+        "reporte": "de cuidado",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": true,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [],
+        "comentarios": [],
+        "timeline": [],
+        "fotosCount": 0
       }
     ],
     "pendientes": [
@@ -808,6 +832,14 @@
         "cama": "6",
         "completado": false,
         "pacienteId": "1797362726511"
+      },
+      {
+        "id": "eabd7639-d230-4384-9b41-17507df48928",
+        "texto": "Anónimo - 1A (Cama 11): Hernia Inguinoescrotal derecha Atascada",
+        "sala": "1A",
+        "cama": "11",
+        "completado": false,
+        "pacienteId": "1797372314954"
       }
     ],
     "recados": [
@@ -840,5 +872,5 @@
     ],
     "guardiaInicio": 1797261785278
   },
-  "actualizadoEn": 1797367497907
+  "actualizadoEn": 1797372315663
 }
