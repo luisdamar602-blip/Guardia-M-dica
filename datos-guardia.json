@@ -43,6 +43,13 @@
             "fecha": 1797341370589,
             "texto": "📸 Foto añadida: Sin título",
             "autor": "LuisDamar Martínez Hevia"
+          },
+          {
+            "id": "450cefb4-072e-41d9-8e57-0cc8c3f65a99",
+            "tipo": "cambio",
+            "fecha": 1797341380829,
+            "texto": "📸 Foto añadida: Sin título",
+            "autor": "LuisDamar Martínez Hevia"
           }
         ],
         "checklists": {},
@@ -252,5 +259,5 @@
     "recados": [],
     "guardiaInicio": 1797261785278
   },
-  "actualizadoEn": 1797341371301
+  "actualizadoEn": 1797341381531
 }
