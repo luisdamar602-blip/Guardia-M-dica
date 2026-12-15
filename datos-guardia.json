@@ -470,6 +470,13 @@
             "fecha": 1797367470841,
             "texto": "Operado: Apendicectomía + lavado + drenaje — Dx Op: Peritonitis fibrinopurulenta difusa por apendicitis Aguda Gangrenada perforada en tercio medio",
             "autor": "LuisDamar Martínez Hevia"
+          },
+          {
+            "id": "7643cd87-6a6a-4933-aa28-a2fe0bffdef4",
+            "tipo": "cambio",
+            "fecha": 1797367497200,
+            "texto": "📸 2 fotos añadidas: Sin título",
+            "autor": "LuisDamar Martínez Hevia"
           }
         ],
         "checklists": {},
@@ -833,5 +840,5 @@
     ],
     "guardiaInicio": 1797261785278
   },
-  "actualizadoEn": 1797367471546
+  "actualizadoEn": 1797367497907
 }
