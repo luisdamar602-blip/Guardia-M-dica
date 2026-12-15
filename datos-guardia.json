@@ -147,7 +147,14 @@
         "cirugiaRealizada": null,
         "diagnosticoOperatorio": null,
         "comentariosOperacion": null,
-        "tareas": [],
+        "tareas": [
+          {
+            "id": "db9d0216-9422-41c3-9e54-a6e546efb587",
+            "texto": "Pendiente transfundir",
+            "completado": false,
+            "autor": "LuisDamar Martínez Hevia"
+          }
+        ],
         "comentarios": [
           {
             "id": "0e738367-940a-4eb7-86af-e7371584d73e",
@@ -223,5 +230,5 @@
     "recados": [],
     "guardiaInicio": 1797261785278
   },
-  "actualizadoEn": 1797341041019
+  "actualizadoEn": 1797341057358
 }
