@@ -562,7 +562,7 @@
         "cama": "8",
         "diagnostico": "OIM x Bridas",
         "sala": "Polivalente",
-        "estado": "observacion",
+        "estado": "ingresado",
         "reporte": "de cuidado",
         "tipo": "Urgencia",
         "egresado": false,
@@ -574,7 +574,15 @@
         "comentariosOperacion": null,
         "tareas": [],
         "comentarios": [],
-        "timeline": [],
+        "timeline": [
+          {
+            "id": "5d0d3c56-aee5-4749-8487-7355f9e5203b",
+            "tipo": "cambio",
+            "fecha": 1797363558259,
+            "texto": "Ingresado desde Observación (Dx: OIM x Bridas; Gravedad: de cuidado)",
+            "autor": "LuisDamar Martínez Hevia"
+          }
+        ],
         "fotosCount": 0
       },
       {
@@ -778,5 +786,5 @@
     ],
     "guardiaInicio": 1797261785278
   },
-  "actualizadoEn": 1797363552379
+  "actualizadoEn": 1797363558961
 }
