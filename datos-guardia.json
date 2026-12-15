@@ -342,13 +342,13 @@
       },
       {
         "id": "1797346492883",
-        "nombre": "Anónimo",
+        "nombre": "Edilson Arevalo Vazquez",
         "historiaClinica": null,
-        "edad": null,
-        "sexo": null,
-        "cama": null,
+        "edad": 47,
+        "sexo": "M",
+        "cama": "23",
         "diagnostico": "Hernia Inguinoescrotal Izquierda Atascada",
-        "sala": "Polivalente",
+        "sala": "1A",
         "estado": "ingresado",
         "reporte": "de cuidado",
         "tipo": "Urgencia",
@@ -356,6 +356,39 @@
         "operado": false,
         "fallecido": false,
         "pendienteOperar": true,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [],
+        "comentarios": [],
+        "timeline": [
+          {
+            "id": "217ee42c-9a8b-4611-892d-5e4cb6dcffdf",
+            "tipo": "cambio",
+            "fecha": 1797348140799,
+            "texto": "Movido de Polivalente a 1A",
+            "autor": "LuisDamar Martínez Hevia"
+          }
+        ],
+        "checklists": {},
+        "fotosCount": 0
+      },
+      {
+        "id": "1797348209648",
+        "nombre": "Iván Rosabal Reyes",
+        "historiaClinica": null,
+        "edad": 65,
+        "sexo": "M",
+        "cama": "13",
+        "diagnostico": "HDA",
+        "sala": "Polivalente",
+        "estado": "ingresado",
+        "reporte": "de cuidado",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": false,
         "cirugiaRealizada": null,
         "diagnosticoOperatorio": null,
         "comentariosOperacion": null,
@@ -433,9 +466,9 @@
       },
       {
         "id": "9aafbac8-64f3-49b7-b3c8-c134b7fba513",
-        "texto": "Anónimo - Polivalente (Sin cama): Hernia Inguinoescrotal Izquierda Atascada",
-        "sala": "Polivalente",
-        "cama": null,
+        "texto": "Edilson Arevalo Vazquez - 1A (Cama 23): Hernia Inguinoescrotal Izquierda Atascada",
+        "sala": "1A",
+        "cama": "23",
         "completado": false,
         "pacienteId": "1797346492883"
       }
@@ -452,5 +485,5 @@
     ],
     "guardiaInicio": 1797261785278
   },
-  "actualizadoEn": 1797346493587
+  "actualizadoEn": 1797348210351
 }
