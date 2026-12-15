@@ -649,6 +649,12 @@
             "texto": "Amilasa",
             "completado": false,
             "autor": "LuisDamar Martínez Hevia"
+          },
+          {
+            "id": "838ec3be-acb0-422e-9f6b-1df443158e65",
+            "texto": "US abdominal",
+            "completado": false,
+            "autor": "LuisDamar Martínez Hevia"
           }
         ],
         "comentarios": [],
@@ -801,5 +807,5 @@
     ],
     "guardiaInicio": 1797261785278
   },
-  "actualizadoEn": 1797363580849
+  "actualizadoEn": 1797363586534
 }
