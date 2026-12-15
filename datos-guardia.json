@@ -268,17 +268,27 @@
         "reporte": "grave",
         "tipo": "Urgencia",
         "egresado": false,
-        "operado": false,
+        "operado": true,
         "fallecido": false,
-        "pendienteOperar": true,
-        "cirugiaRealizada": null,
-        "diagnosticoOperatorio": null,
+        "pendienteOperar": false,
+        "cirugiaRealizada": "Toracostomia por sonda media izquierda",
+        "diagnosticoOperatorio": "Hidroneumotorax izquierdo",
         "comentariosOperacion": null,
         "tareas": [],
         "comentarios": [],
-        "timeline": [],
+        "timeline": [
+          {
+            "id": "08b8df45-79f3-438f-9c9b-fa3e9a292e81",
+            "tipo": "operacion",
+            "fecha": 1797356048146,
+            "texto": "Operado: Toracostomia por sonda media izquierda — Dx Op: Hidroneumotorax izquierdo",
+            "autor": "LuisDamar Martínez Hevia"
+          }
+        ],
         "checklists": {},
-        "fotosCount": 0
+        "fotosCount": 0,
+        "comentariosOperatorio": null,
+        "operadoFecha": 1797356048146
       },
       {
         "id": "1797345682597",
@@ -533,8 +543,11 @@
         "texto": "Anónimo - UCI-B (Cama 17): Hidroneumotorax izquierdo",
         "sala": "UCI-B",
         "cama": "17",
-        "completado": false,
-        "pacienteId": "1797343920178"
+        "completado": true,
+        "pacienteId": "1797343920178",
+        "cirugiaRealizada": "Toracostomia por sonda media izquierda",
+        "diagnosticoOperatorio": "Hidroneumotorax izquierdo",
+        "comentariosOperatorio": null
       },
       {
         "id": "1d93127f-977b-4cdf-9df3-5862fd9c8a03",
@@ -622,5 +635,5 @@
     ],
     "guardiaInicio": 1797261785278
   },
-  "actualizadoEn": 1797355980415
+  "actualizadoEn": 1797356048849
 }
