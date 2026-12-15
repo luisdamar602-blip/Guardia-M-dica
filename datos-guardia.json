@@ -486,9 +486,9 @@
         "historiaClinica": null,
         "edad": 65,
         "sexo": "M",
-        "cama": "13",
+        "cama": "8",
         "diagnostico": "HDA",
-        "sala": "Polivalente",
+        "sala": "1A",
         "estado": "ingresado",
         "reporte": "de cuidado",
         "tipo": "Urgencia",
@@ -501,7 +501,15 @@
         "comentariosOperacion": null,
         "tareas": [],
         "comentarios": [],
-        "timeline": [],
+        "timeline": [
+          {
+            "id": "d2ee96f2-c590-4dd8-8499-2ece74c30287",
+            "tipo": "cambio",
+            "fecha": 1797362677073,
+            "texto": "Localización: Polivalente C13 → 1A C8",
+            "autor": "LuisDamar Martínez Hevia"
+          }
+        ],
         "checklists": {},
         "fotosCount": 0
       },
@@ -692,5 +700,5 @@
     ],
     "guardiaInicio": 1797261785278
   },
-  "actualizadoEn": 1797362668493
+  "actualizadoEn": 1797362677776
 }
