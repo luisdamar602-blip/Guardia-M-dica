@@ -264,6 +264,56 @@
         "timeline": [],
         "checklists": {},
         "fotosCount": 0
+      },
+      {
+        "id": "1797345682597",
+        "nombre": "Anónimo",
+        "historiaClinica": null,
+        "edad": null,
+        "sexo": null,
+        "cama": null,
+        "diagnostico": "Hernia Inguinoescrotal Izquierda Atascada",
+        "sala": "1A",
+        "estado": "ingresado",
+        "reporte": "de cuidado",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": true,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [],
+        "comentarios": [],
+        "timeline": [],
+        "checklists": {},
+        "fotosCount": 0
+      },
+      {
+        "id": "1797345693223",
+        "nombre": "Anónimo",
+        "historiaClinica": null,
+        "edad": null,
+        "sexo": null,
+        "cama": null,
+        "diagnostico": "Hernia Inguinoescrotal Izquierda Atascada",
+        "sala": "Polivalente",
+        "estado": "ingresado",
+        "reporte": "de cuidado",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": true,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [],
+        "comentarios": [],
+        "timeline": [],
+        "checklists": {},
+        "fotosCount": 0
       }
     ],
     "pendientes": [
@@ -306,6 +356,22 @@
         "cama": "17",
         "completado": false,
         "pacienteId": "1797343920178"
+      },
+      {
+        "id": "1d93127f-977b-4cdf-9df3-5862fd9c8a03",
+        "texto": "Anónimo - 1A (Sin cama): Hernia Inguinoescrotal Izquierda Atascada",
+        "sala": "1A",
+        "cama": null,
+        "completado": false,
+        "pacienteId": "1797345682597"
+      },
+      {
+        "id": "710198d9-763d-43f8-ba9e-6097612620ee",
+        "texto": "Anónimo - Polivalente (Sin cama): Hernia Inguinoescrotal Izquierda Atascada",
+        "sala": "Polivalente",
+        "cama": null,
+        "completado": false,
+        "pacienteId": "1797345693223"
       }
     ],
     "recados": [
@@ -320,5 +386,5 @@
     ],
     "guardiaInicio": 1797261785278
   },
-  "actualizadoEn": 1797343930107
+  "actualizadoEn": 1797345693924
 }
