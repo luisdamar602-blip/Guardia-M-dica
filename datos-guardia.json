@@ -83,7 +83,7 @@
         "egresado": false,
         "operado": false,
         "fallecido": false,
-        "pendienteOperar": false,
+        "pendienteOperar": true,
         "cirugiaRealizada": null,
         "diagnosticoOperatorio": null,
         "comentariosOperacion": null,
@@ -95,6 +95,13 @@
             "tipo": "cambio",
             "fecha": 1797350552168,
             "texto": "Ingresado desde Observación (Dx: Hernia Inguinoescrotal Izquierda Atascada; Gravedad: de cuidado)",
+            "autor": "LuisDamar Martínez Hevia"
+          },
+          {
+            "id": "ec3bc1e0-d67a-4bd8-a8d4-7ba4dbdacfed",
+            "tipo": "cambio",
+            "fecha": 1797350715582,
+            "texto": "Marcado para operar",
             "autor": "LuisDamar Martínez Hevia"
           }
         ],
@@ -543,6 +550,14 @@
         "cama": "21",
         "completado": false,
         "pacienteId": "1797349511941"
+      },
+      {
+        "id": "57bf66a7-777d-448f-a36e-13e833beae24",
+        "texto": "Anónimo - Polivalente (Cama 14): Hernia Inguinoescrotal Izquierda Atascada",
+        "sala": "Polivalente",
+        "cama": "14",
+        "completado": false,
+        "pacienteId": "1797340856499"
       }
     ],
     "recados": [
@@ -558,5 +573,5 @@
     ],
     "guardiaInicio": 1797261785278
   },
-  "actualizadoEn": 1797350552876
+  "actualizadoEn": 1797350716286
 }
