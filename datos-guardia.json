@@ -30,7 +30,7 @@
         "egresado": false,
         "operado": false,
         "fallecido": false,
-        "pendienteOperar": false,
+        "pendienteOperar": true,
         "cirugiaRealizada": null,
         "diagnosticoOperatorio": null,
         "comentariosOperacion": null,
@@ -78,6 +78,13 @@
             "tipo": "tarea",
             "fecha": 1797362256323,
             "texto": "Tarea completada: Pendiente evolutivos a 10 am",
+            "autor": "LuisDamar Martínez Hevia"
+          },
+          {
+            "id": "2d84588d-d07b-47b1-a3e4-eee25c0adaa6",
+            "tipo": "cambio",
+            "fecha": 1797379866612,
+            "texto": "Marcado para operar",
             "autor": "LuisDamar Martínez Hevia"
           }
         ],
@@ -891,6 +898,14 @@
         "cama": null,
         "completado": false,
         "pacienteId": "1797379857976"
+      },
+      {
+        "id": "f608ce95-f5f2-4f51-890d-1e8d0f18763a",
+        "texto": "Niurgis Ricardo Soto - Polivalente (Cama 7): OIM x Bridas",
+        "sala": "Polivalente",
+        "cama": "7",
+        "completado": false,
+        "pacienteId": "1797340821673"
       }
     ],
     "recados": [
@@ -923,5 +938,5 @@
     ],
     "guardiaInicio": 1797261785278
   },
-  "actualizadoEn": 1797379858679
+  "actualizadoEn": 1797379867316
 }
