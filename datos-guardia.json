@@ -428,6 +428,31 @@
         "timeline": [],
         "checklists": {},
         "fotosCount": 0
+      },
+      {
+        "id": "1797349511941",
+        "nombre": "Teomiro Zambrano Carmona",
+        "historiaClinica": null,
+        "edad": 74,
+        "sexo": "M",
+        "cama": "21",
+        "diagnostico": "Reducción en Masa",
+        "sala": "1A",
+        "estado": "ingreso_anterior",
+        "reporte": "de cuidado",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": true,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [],
+        "comentarios": [],
+        "timeline": [],
+        "checklists": {},
+        "fotosCount": 0
       }
     ],
     "pendientes": [
@@ -502,6 +527,14 @@
         "cama": "23",
         "completado": false,
         "pacienteId": "1797346492883"
+      },
+      {
+        "id": "192126aa-0936-49c3-8e33-c2a55b7367c0",
+        "texto": "Teomiro Zambrano Carmona - 1A (Cama 21): Reducción en Masa",
+        "sala": "1A",
+        "cama": "21",
+        "completado": false,
+        "pacienteId": "1797349511941"
       }
     ],
     "recados": [
@@ -517,5 +550,5 @@
     ],
     "guardiaInicio": 1797261785278
   },
-  "actualizadoEn": 1797349471452
+  "actualizadoEn": 1797349512646
 }
