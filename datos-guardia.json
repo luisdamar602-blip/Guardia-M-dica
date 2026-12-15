@@ -114,6 +114,31 @@
         "timeline": [],
         "checklists": {},
         "fotosCount": 0
+      },
+      {
+        "id": "1797340958634",
+        "nombre": "Anónimo",
+        "historiaClinica": null,
+        "edad": null,
+        "sexo": null,
+        "cama": "23",
+        "diagnostico": "Absceso gluteo izquierdo",
+        "sala": "1B",
+        "estado": "ingreso_anterior",
+        "reporte": "de cuidado",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": true,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [],
+        "comentarios": [],
+        "timeline": [],
+        "checklists": {},
+        "fotosCount": 0
       }
     ],
     "pendientes": [
@@ -132,10 +157,18 @@
         "cama": "1",
         "completado": false,
         "pacienteId": "1797340936999"
+      },
+      {
+        "id": "484b0007-d363-434f-b3d1-f325d8219278",
+        "texto": "Anónimo - 1B (Cama 23): Absceso gluteo izquierdo",
+        "sala": "1B",
+        "cama": "23",
+        "completado": false,
+        "pacienteId": "1797340958634"
       }
     ],
     "recados": [],
     "guardiaInicio": 1797261785278
   },
-  "actualizadoEn": 1797340937700
+  "actualizadoEn": 1797340959337
 }
