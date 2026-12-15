@@ -630,7 +630,7 @@
         "historiaClinica": null,
         "edad": null,
         "sexo": null,
-        "cama": null,
+        "cama": "2",
         "diagnostico": "Dolor abdominal",
         "sala": "Polivalente",
         "estado": "observacion",
@@ -645,7 +645,15 @@
         "comentariosOperacion": null,
         "tareas": [],
         "comentarios": [],
-        "timeline": [],
+        "timeline": [
+          {
+            "id": "27b5fb0c-af44-4fec-98c6-4c6fd03c483c",
+            "tipo": "cambio",
+            "fecha": 1797363565944,
+            "texto": "Localización: Polivalente → Polivalente C2",
+            "autor": "LuisDamar Martínez Hevia"
+          }
+        ],
         "fotosCount": 0
       }
     ],
@@ -786,5 +794,5 @@
     ],
     "guardiaInicio": 1797261785278
   },
-  "actualizadoEn": 1797363558961
+  "actualizadoEn": 1797363566647
 }
