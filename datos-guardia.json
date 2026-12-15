@@ -187,7 +187,7 @@
         "diagnostico": "Absceso gluteo izquierdo",
         "sala": "1B",
         "estado": "ingreso_anterior",
-        "reporte": "de cuidado",
+        "reporte": "grave estable",
         "tipo": "Urgencia",
         "egresado": false,
         "operado": false,
@@ -635,5 +635,5 @@
     ],
     "guardiaInicio": 1797261785278
   },
-  "actualizadoEn": 1797356048849
+  "actualizadoEn": 1797356092196
 }
