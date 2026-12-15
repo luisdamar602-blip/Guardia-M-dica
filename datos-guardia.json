@@ -271,7 +271,7 @@
         "historiaClinica": null,
         "edad": 82,
         "sexo": "M",
-        "cama": null,
+        "cama": "1",
         "diagnostico": "Hernia Inguinoescrotal Izquierda Atascada",
         "sala": "1A",
         "estado": "ingresado",
@@ -286,7 +286,15 @@
         "comentariosOperacion": null,
         "tareas": [],
         "comentarios": [],
-        "timeline": [],
+        "timeline": [
+          {
+            "id": "7eac2dad-ef0f-455e-91e7-3d591d1b181e",
+            "tipo": "cambio",
+            "fecha": 1797348311051,
+            "texto": "Localización: 1A → 1A C1",
+            "autor": "LuisDamar Martínez Hevia"
+          }
+        ],
         "checklists": {},
         "fotosCount": 0
       },
@@ -296,9 +304,9 @@
         "historiaClinica": null,
         "edad": 67,
         "sexo": "M",
-        "cama": "8",
+        "cama": "3",
         "diagnostico": "Hernia Inguinoescrotal Derecha Atascada",
-        "sala": "Polivalente",
+        "sala": "1A",
         "estado": "ingresado",
         "reporte": "de cuidado",
         "tipo": "Urgencia",
@@ -311,7 +319,15 @@
         "comentariosOperacion": null,
         "tareas": [],
         "comentarios": [],
-        "timeline": [],
+        "timeline": [
+          {
+            "id": "541ddd25-937b-4439-af55-d436eb298802",
+            "tipo": "cambio",
+            "fecha": 1797348337335,
+            "texto": "Localización: Polivalente C8 → 1A C3",
+            "autor": "LuisDamar Martínez Hevia"
+          }
+        ],
         "checklists": {},
         "fotosCount": 0
       },
@@ -442,17 +458,17 @@
       },
       {
         "id": "1d93127f-977b-4cdf-9df3-5862fd9c8a03",
-        "texto": "Leonardo Céspedes Castro - 1A (Sin cama): Hernia Inguinoescrotal Izquierda Atascada",
+        "texto": "Leonardo Céspedes Castro - 1A (Cama 1): Hernia Inguinoescrotal Izquierda Atascada",
         "sala": "1A",
-        "cama": null,
+        "cama": "1",
         "completado": false,
         "pacienteId": "1797345682597"
       },
       {
         "id": "710198d9-763d-43f8-ba9e-6097612620ee",
-        "texto": "Daniel García Lozada - Polivalente (Cama 8): Hernia Inguinoescrotal Derecha Atascada",
-        "sala": "Polivalente",
-        "cama": "8",
+        "texto": "Daniel García Lozada - 1A (Cama 3): Hernia Inguinoescrotal Derecha Atascada",
+        "sala": "1A",
+        "cama": "3",
         "completado": false,
         "pacienteId": "1797345693223"
       },
@@ -485,5 +501,5 @@
     ],
     "guardiaInicio": 1797261785278
   },
-  "actualizadoEn": 1797348307550
+  "actualizadoEn": 1797348338039
 }
