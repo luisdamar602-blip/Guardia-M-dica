@@ -38,11 +38,15 @@ header p{font-size:11px;color:var(--text-light);margin-top:2px}
 .btn-icon.warning{background:var(--warning)}
 
 .more-menu-wrap{position:relative}
-.more-menu-dropdown{display:none;position:absolute;top:110%;right:0;background:#fff;border:1px solid var(--border);border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.15);min-width:190px;max-width:calc(100vw - 24px);z-index:1100;padding:6px;flex-direction:column;gap:4px}
+.more-menu-dropdown{display:none;position:absolute;top:110%;right:0;background:#fff;border:1px solid var(--border);border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.15);min-width:225px;max-width:calc(100vw - 24px);z-index:1100;padding:6px;flex-direction:column;gap:4px}
 .more-menu-dropdown.open{display:flex}
 .more-menu-item{background:none;border:none;text-align:left;padding:8px 10px;border-radius:7px;font-size:12px;font-weight:600;color:var(--text);cursor:pointer;display:flex;align-items:center;gap:8px;width:100%}
 .more-menu-item:hover{background:#f1f5f9}
 .more-menu-item.danger{color:var(--danger)}
+.more-menu-item.wa-guardia{background-color:var(--whatsapp);color:#fff}
+.more-menu-item.wa-guardia:hover{background-color:#20ba5a}
+.more-menu-item.wa-entrante{background-color:#2563eb;color:#fff}
+.more-menu-item.wa-entrante:hover{background-color:#1d4ed8}
 
 .perfil-badge{display:flex;align-items:center;gap:6px;background:var(--primary-light);color:var(--primary-dark);padding:4px 10px;border-radius:20px;font-size:11px;font-weight:600;cursor:pointer}
 .perfil-badge .avatar{width:20px;height:20px;border-radius:50%;background:var(--primary);color:#fff;display:flex;align-items:center;justify-content:center;font-size:10px}
@@ -346,8 +350,10 @@ textarea{resize:vertical;min-height:50px;font-family:inherit}
     <div class="more-menu-wrap">
       <button class="btn-icon outline" id="btnMoreMenu" onclick="toggleMoreMenu(event)">⋯ Más</button>
       <div class="more-menu-dropdown" id="moreMenuDropdown">
-        <button class="more-menu-item" onclick="closeMoreMenu();abrirGuiaRapida()">❓ Ayuda / Guía rápida</button>
+        <button class="more-menu-item wa-guardia" onclick="closeMoreMenu();enviarInformeGuardia()">📋 Informe Guardia (WhatsApp)</button>
+        <button class="more-menu-item wa-entrante" onclick="closeMoreMenu();enviarInformeEntrante()">📋 Informe Entrante (WhatsApp)</button>
         <button class="more-menu-item" onclick="closeMoreMenu();generarPDFInforme()">📄 PDF Informe</button>
+        <button class="more-menu-item" onclick="closeMoreMenu();abrirGuiaRapida()">❓ Ayuda / Guía rápida</button>
         <button class="more-menu-item" onclick="closeMoreMenu();abrirModal('modalBackupCifrado')">🔐 Backup cifrado</button>
         <button class="more-menu-item danger" onclick="closeMoreMenu();reiniciarGuardia()">🔄 Reiniciar guardia</button>
       </div>
@@ -370,8 +376,8 @@ textarea{resize:vertical;min-height:50px;font-family:inherit}
         En pacientes en <strong>Observación</strong>, abre <strong>🧰 Más → 🏥 Ingresar</strong> para pasarlos a ingresado manteniendo o cambiando su diagnóstico, modificando su gravedad (reporte) y ajustando sala o cama.
       </div>
       <div style="background:#f8fafc;padding:10px;border-radius:8px;border:1px solid var(--border);">
-        <strong>📄 Informe PDF Completo:</strong><br>
-        Desde <strong>⋯ Más → 📄 PDF Informe</strong> se genera el documento con ingresos, operados, pendientes, recados, fallecidos, <strong>pacientes dados de alta (egresados)</strong> y el <strong>anexo fotográfico</strong> de cada paciente.
+        <strong>📋 Informes WhatsApp y PDF Completo:</strong><br>
+        Desde <strong>⋯ Más</strong> arriba a la derecha puedes enviar por WhatsApp el <strong>Informe Guardia</strong> o el <strong>Informe Entrante</strong>, o generar el <strong>PDF Informe</strong> con ingresos, operados, pendientes, recados, fallecidos, <strong>pacientes dados de alta (egresados)</strong> y el <strong>anexo fotográfico</strong> de cada paciente.
       </div>
       <div style="background:#f8fafc;padding:10px;border-radius:8px;border:1px solid var(--border);">
         <strong>✅ Checklist por Diagnóstico:</strong><br>
@@ -544,8 +550,6 @@ textarea{resize:vertical;min-height:50px;font-family:inherit}
 <div class="floating-container">
   <button class="btn-floating" id="mainFab" onclick="toggleFabMenu()" title="Acciones rápidas">+</button>
   <div class="floating-menu" id="fabMenu">
-    <button class="btn-menu-item btn-menu-report" onclick="enviarInformeGuardia()">📋 Informe Guardia (WhatsApp)</button>
-    <button class="btn-menu-item btn-menu-entrante" onclick="enviarInformeEntrante()">📋 Informe Entrante (WhatsApp)</button>
     <button class="btn-menu-item" onclick="abrirNuevoPacienteConEstado('ingresado')">📥 Añadir Ingresado</button>
     <button class="btn-menu-item btn-menu-obs" onclick="abrirNuevoPacienteConEstado('observacion')">🔍 Añadir en Observación</button>
     <button class="btn-menu-item btn-menu-ant" onclick="abrirNuevoPacienteConEstado('ingreso_anterior')">📋 Añadir Ingreso Anterior</button>
@@ -4300,161 +4304,187 @@ async function generarPDFInforme(){
       {titulo:'POLIVALENTE',filtro:p=>!p.egresado&&p.sala==='Polivalente'},
       {titulo:'SOP',filtro:p=>!p.egresado&&p.sala==='SOP'},
       {titulo:'UCI-E',filtro:p=>!p.egresado&&p.sala==='UCI-E'},
+      {titulo:'DADOS DE ALTA (EGRESADOS)',filtro:p=>p.egresado===true},
       {titulo:'FALLECIDOS',filtro:p=>p.fallecido===true}
     ];
-    for(const {titulo,filtro} of seccionesResumen){
-      line(titulo,{size:12.5,bold:true,color:[0,119,182],lineHeight:6});
+
+    for(const {titulo, filtro} of seccionesResumen){
+      if(y>260){doc.addPage();y=margin;}
+      line(titulo,{size:12,bold:true,color:[0,119,182]});y+=1;
       const lista = data.pacientes.filter(filtro);
-      if(lista.length===0){
-        line('- Sin pacientes.',{size:10,indent:4,color:[100,116,139]});
-      } else {
-        for(let i=0; i<lista.length; i++){
-          const p = lista[i];
-          line(formatearPacientePDF(p,i+1),{size:10,indent:4});
-          const coms = p.comentarios||[];
-          if(coms.length > 0){
-            coms.forEach(c=>{
-              line(`Nota (${formatHora(c.fecha)}): ${c.texto}`,{size:8.8,indent:8,color:[71,85,105],lineHeight:4.5});
-            });
-          }
-          await renderizarFotosPacienteEnPDF(p, 8);
-        }
-      }
+      if(lista.length===0) line('- Sin pacientes.',{indent:4,color:[100,116,139]});
+      else lista.forEach((p,i)=>line(formatearPacientePDF(p,i+1),{indent:4}));
       y+=3;
     }
 
     // 2. OPERADOS
-    line('OPERADOS',{size:12.5,bold:true,color:[0,119,182],lineHeight:6});
+    if(y>260){doc.addPage();y=margin;}
+    line('OPERADOS',{size:12,bold:true,color:[139,92,246]});y+=1;
     const ops = data.pacientes.filter(p=>p.operado&&!p.egresado);
-    if(ops.length===0){
-      line('- Sin pacientes operados.',{size:10,indent:4,color:[100,116,139]});
-    } else {
-      for(let i=0; i<ops.length; i++){
-        const p = ops[i];
+    if(ops.length===0) line('- Sin operados.',{indent:4,color:[100,116,139]});
+    else {
+      ops.forEach((p,i)=>{
         const ub = p.cama?`${p.sala}, C${p.cama}`:p.sala;
-        line(`${i+1}. ${p.nombre||'Anónimo'} (${ub})`,{size:10,bold:true,indent:4});
-        line(`Cirugía: ${p.cirugiaRealizada||'N/A'}`,{size:9.5,indent:8});
-        line(`Dx Op: ${p.diagnosticoOperatorio||'N/A'}`,{size:9.5,indent:8});
-        if(p.comentariosOperacion)line(`Comentarios: ${p.comentariosOperacion}`,{size:9.5,indent:8});
-        await renderizarFotosPacienteEnPDF(p, 8);
-      }
+        line(`${i+1}. ${p.nombre||'Anónimo'} (${ub})`,{indent:4,bold:true});
+        line(`Cirugía: ${p.cirugiaRealizada||'N/A'}`,{indent:8});
+        line(`Dx Op: ${p.diagnosticoOperatorio||'N/A'}`,{indent:8});
+        if(p.comentariosOperacion)line(`Notas Op: ${p.comentariosOperacion}`,{indent:8});
+      });
     }
     y+=3;
 
     // 3. PENDIENTES A OPERAR
-    line('PENDIENTES A OPERAR',{size:12.5,bold:true,color:[0,119,182],lineHeight:6});
+    if(y>260){doc.addPage();y=margin;}
+    line('PENDIENTES A OPERAR',{size:12,bold:true,color:[245,158,11]});y+=1;
     const pend = data.pendientes.filter(i=>!i.completado);
-    if(pend.length===0)line('- Sin pendientes.',{size:10,indent:4,color:[100,116,139]});
-    else pend.forEach((i,n)=>line(`${n+1}. ${i.texto}`,{size:10,indent:4}));
+    if(pend.length===0) line('- Sin pendientes.',{indent:4,color:[100,116,139]});
+    else pend.forEach((i,n)=>line(`${n+1}. ${i.texto}`,{indent:4}));
     y+=3;
 
     // 4. RECADOS
-    line('RECADOS',{size:12.5,bold:true,color:[0,119,182],lineHeight:6});
-    if(data.recados.length===0)line('- Sin recados.',{size:10,indent:4,color:[100,116,139]});
-    else data.recados.forEach((i,n)=>{
-      const est = i.completado ? '[Resuelto]' : '[Pendiente]';
-      const cond = i.conducta ? ` - Conducta: ${i.conducta}` : '';
-      line(`${n+1}. ${est} ${i.texto}${cond}`,{size:10,indent:4});
-    });
-    y+=3;
-
-    // 5. DADOS DE ALTA (EGRESADOS)
-    line('DADOS DE ALTA (EGRESADOS)',{size:12.5,bold:true,color:[22,101,52],lineHeight:6});
-    const egresados = data.pacientes.filter(p=>p.egresado===true);
-    if(egresados.length===0){
-      line('- Sin pacientes egresados.',{size:10,indent:4,color:[100,116,139]});
-    } else {
-      for(let i=0; i<egresados.length; i++){
-        const p = egresados[i];
-        const fAlta = p.fechaEgreso ? ` [Alta: ${formatHora(p.fechaEgreso)}]` : '';
-        line(formatearPacientePDF(p,i+1) + fAlta,{size:10,indent:4});
-        const coms = p.comentarios||[];
-        if(coms.length > 0){
-          coms.forEach(c=>{
-            line(`Nota (${formatHora(c.fecha)}): ${c.texto}`,{size:8.8,indent:8,color:[71,85,105],lineHeight:4.5});
-          });
-        }
-        await renderizarFotosPacienteEnPDF(p, 8);
-      }
+    if(y>260){doc.addPage();y=margin;}
+    line('RECADOS',{size:12,bold:true,color:[0,119,182]});y+=1;
+    if(data.recados.length===0) line('- Sin recados.',{indent:4,color:[100,116,139]});
+    else {
+      data.recados.forEach((i,n)=>{
+        const estadoTxt = i.completado ? '[RESUELTO]' : '[PENDIENTE]';
+        line(`${n+1}. ${estadoTxt} ${i.texto}`,{indent:4});
+        if(i.conducta) line(`Conducta: ${i.conducta}`,{indent:8,color:[3,105,161]});
+      });
     }
-    y+=3;
+    y+=4;
 
-    // 6. RESTO DE PACIENTES EN OTRAS SALAS (SI LOS HAY)
-    const salasYaListadas = ['Polivalente','SOP','UCI-E'];
-    const otrosActivos = data.pacientes.filter(p=>!p.egresado && p.estado!=='ingresado' && !p.fallecido && !salasYaListadas.includes(p.sala));
-    if(otrosActivos.length > 0){
-      line('OTROS PACIENTES EN SALAS',{size:12.5,bold:true,color:[0,119,182],lineHeight:6});
-      for(let i=0; i<otrosActivos.length; i++){
-        const p = otrosActivos[i];
-        line(formatearPacientePDF(p,i+1),{size:10,indent:4});
+    // 5. EVOLUCIÓN Y COMENTARIOS POR PACIENTE (INCLUYE EGRESADOS Y FOTOS)
+    const pacientesConNotas = data.pacientes.filter(p => (p.comentarios && p.comentarios.length > 0) || (p.tareas && p.tareas.length > 0) || getFotosPaciente(p.id).length > 0);
+    if(pacientesConNotas.length > 0){
+      if(y>245){doc.addPage();y=margin;}
+      line('DETALLE DE NOTAS, TAREAS Y FOTOS POR PACIENTE',{size:12,bold:true,color:[0,119,182]});y+=2;
+      for(const p of pacientesConNotas){
+        if(y>260){doc.addPage();y=margin;}
+        const ub = p.cama?`${p.sala}, C${p.cama}`:p.sala;
+        const estadoPac = p.fallecido ? ' [FALLECIDO]' : (p.egresado ? ' [EGRESADO]' : '');
+        line(`- ${p.nombre||'Anónimo'} (${ub}) - ${getDiagnosticoMostrar(p)}${estadoPac}`,{indent:2,bold:true,size:10.5});
+        (p.comentarios||[]).forEach(c=>{
+          const autor = c.autor ? ` (${c.autor})` : '';
+          line(`[${formatHora(c.fecha)}]${autor}: ${c.texto}`,{indent:8,size:9.5});
+        });
+        (p.tareas||[]).forEach(t=>{
+          const chk = t.completado ? '[HECHA]' : '[PENDIENTE]';
+          line(`${chk} Tarea: ${t.texto}`,{indent:8,size:9.5,color:[71,85,105]});
+        });
         await renderizarFotosPacienteEnPDF(p, 8);
+        y+=1.5;
       }
     }
 
-    const menu = document.getElementById('fabMenu');
-    if(menu && menu.style.display==='flex')toggleFabMenu();
     doc.save(`Informe_Guardia_${new Date().toISOString().slice(0,10)}.pdf`);
-  }catch(e){console.error(e);alert('❌ Error al generar PDF: '+e.message);}
+  }catch(e){console.error(e);alert('Error generando PDF: '+e.message);}
+  const menu = document.getElementById('fabMenu');
+  if(menu && menu.style.display==='flex')toggleFabMenu();
 }
 
 /* ============================================================
    DRAG & DROP SALAS
 ============================================================ */
 function initDragDrop(){
-  let dragged = null;
-  document.querySelectorAll('.sala-item-drag').forEach(item=>{
-    item.addEventListener('dragstart',()=>{dragged=item;item.classList.add('dragging');});
-    item.addEventListener('dragend',()=>{item.classList.remove('dragging');dragged=null;});
-    item.addEventListener('dragover',e=>e.preventDefault());
-    item.addEventListener('drop',e=>{
+  const cont = document.getElementById('listaSalasGestion');
+  if(!cont)return;
+  let dragEl = null;
+  cont.querySelectorAll('.sala-item-drag').forEach(item=>{
+    item.addEventListener('dragstart',e=>{dragEl=item;item.classList.add('dragging');e.dataTransfer.effectAllowed='move';});
+    item.addEventListener('dragend',()=>{item.classList.remove('dragging');dragEl=null;actualizarOrdenSalas();});
+    item.addEventListener('dragover',e=>{
       e.preventDefault();
-      if(dragged && dragged!==item){
-        const from = Number(dragged.dataset.index);
-        const to = Number(item.dataset.index);
-        const moved = listadoSalas.splice(from,1)[0];
-        listadoSalas.splice(to,0,moved);
-        guardarSalas();
-        renderizarTodo();
-        mostrarGestionSalas();
+      if(dragEl && dragEl!==item){
+        const rect = item.getBoundingClientRect();
+        const mid = rect.top+rect.height/2;
+        if(e.clientY<mid)cont.insertBefore(dragEl,item);
+        else cont.insertBefore(dragEl,item.nextSibling);
       }
     });
   });
+}
+function actualizarOrdenSalas(){
+  const cont = document.getElementById('listaSalasGestion');
+  if(!cont)return;
+  const nuevo = [];
+  cont.querySelectorAll('.sala-item-drag').forEach(el=>{
+    const s = el.querySelector('strong')?.textContent;
+    if(s)nuevo.push(s);
+  });
+  if(nuevo.length>0){
+    listadoSalas = nuevo;
+    guardarSalas();
+    renderizarTodo();
+  }
 }
 
 /* ============================================================
-   KEYBOARD VIEWPORT
+   MANEJO DEL TECLADO EN MÓVIL (VISUAL VIEWPORT)
 ============================================================ */
-let viewportRaf=null;
-function handleViewportResize(){
-  if(!window.visualViewport)return;
-  if(viewportRaf)cancelAnimationFrame(viewportRaf);
-  viewportRaf = requestAnimationFrame(()=>{
-    const vv = window.visualViewport;
-    const kbOpen = window.innerHeight - vv.height > 150;
-    document.body.classList.toggle('keyboard-open',kbOpen);
-    document.querySelectorAll('.modal-overlay').forEach(o=>{
-      if(o.style.display==='flex'){
-        const mc = o.querySelector('.modal-content');
-        if(mc)mc.style.maxHeight = kbOpen?(vv.height-16)+'px':'90dvh';
-      }
-    });
-  });
-}
-if(window.visualViewport){
-  window.visualViewport.addEventListener('resize',handleViewportResize);
-  window.visualViewport.addEventListener('scroll',handleViewportResize);
-}
-document.addEventListener('focusin',e=>{
-  if(['INPUT','TEXTAREA','SELECT'].includes(e.target.tagName)){
-    setTimeout(()=>{if(e.target.closest('.modal-content'))e.target.scrollIntoView({behavior:'smooth',block:'center'});},300);
+(function initMobileKeyboardHandler(){
+  let activeField = null;
+  function getOpenModalContent(){
+    const modals = document.querySelectorAll('.modal-overlay');
+    for(const m of modals){
+      if(m.style.display === 'flex') return m.querySelector('.modal-content');
+    }
+    return null;
   }
-});
+  function adjustForKeyboard(){
+    const mc = getOpenModalContent();
+    if(!mc)return;
+    if(window.visualViewport){
+      const vv = window.visualViewport;
+      const keyboardHeight = window.innerHeight - vv.height;
+      if(keyboardHeight > 120){
+        document.body.classList.add('keyboard-open');
+        mc.style.maxHeight = (vv.height - 16) + 'px';
+        mc.style.paddingBottom = Math.max(120, keyboardHeight * 0.6) + 'px';
+        if(activeField && mc.contains(activeField)){
+          setTimeout(()=>{
+            try{ activeField.scrollIntoView({block:'center',behavior:'smooth'}); }catch(e){}
+          }, 80);
+        }
+      } else {
+        document.body.classList.remove('keyboard-open');
+        mc.style.maxHeight = '';
+        mc.style.paddingBottom = '';
+      }
+    }
+  }
+  document.addEventListener('focusin', (e)=>{
+    const t = e.target;
+    if(t && (t.tagName==='INPUT' || t.tagName==='TEXTAREA' || t.tagName==='SELECT')){
+      activeField = t;
+      setTimeout(adjustForKeyboard, 120);
+      setTimeout(adjustForKeyboard, 350);
+    }
+  });
+  document.addEventListener('focusout', ()=>{
+    setTimeout(()=>{
+      const ae = document.activeElement;
+      if(!ae || (ae.tagName!=='INPUT' && ae.tagName!=='TEXTAREA' && ae.tagName!=='SELECT')){
+        activeField = null;
+        document.body.classList.remove('keyboard-open');
+        const mc = getOpenModalContent();
+        if(mc){ mc.style.maxHeight=''; mc.style.paddingBottom=''; }
+      }
+    }, 150);
+  });
+  if(window.visualViewport){
+    window.visualViewport.addEventListener('resize', adjustForKeyboard);
+    window.visualViewport.addEventListener('scroll', adjustForKeyboard);
+  }
+})();
 
 /* ============================================================
    SERVICE WORKER
 ============================================================ */
 if('serviceWorker' in navigator){
-  window.addEventListener('load',()=>{navigator.serviceWorker.register('./sw.js').catch(e=>console.error('SW error:',e));});
+  window.addEventListener('load',()=>{
+    navigator.serviceWorker.register('./sw.js').catch(e=>console.error('SW error:',e));
+  });
 }
 </script>
 </body>
