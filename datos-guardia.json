@@ -38,8 +38,9 @@
           {
             "id": "0f68a2d7-24d5-4a9b-b1be-d2cc8c9c2730",
             "texto": "Pendiente colocar sonda de levin",
-            "completado": false,
-            "autor": "LuisDamar Martínez Hevia"
+            "completado": true,
+            "autor": "LuisDamar Martínez Hevia",
+            "completadoFecha": 1797362251858
           },
           {
             "id": "51176b8f-8a6e-43bb-8dff-231ccb8a71b2",
@@ -62,6 +63,13 @@
             "tipo": "cambio",
             "fecha": 1797341380829,
             "texto": "📸 Foto añadida: Sin título",
+            "autor": "LuisDamar Martínez Hevia"
+          },
+          {
+            "id": "937f24e0-64f2-4f67-b15a-38b8dc6d1fbd",
+            "tipo": "tarea",
+            "fecha": 1797362251858,
+            "texto": "Tarea completada: Pendiente colocar sonda de levin",
             "autor": "LuisDamar Martínez Hevia"
           }
         ],
@@ -653,5 +661,5 @@
     ],
     "guardiaInicio": 1797261785278
   },
-  "actualizadoEn": 1797362220717
+  "actualizadoEn": 1797362252563
 }
