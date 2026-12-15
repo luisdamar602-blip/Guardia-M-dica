@@ -508,13 +508,14 @@
       {
         "id": "3faddfb5-549b-4e2d-9f70-6bd3f1b92308",
         "texto": "Reevaluar hernia 1A-21",
-        "conducta": "",
-        "completado": false,
+        "conducta": "Anuncio operatorio como reducción en masa",
+        "completado": true,
         "fecha": 1797341970816,
-        "autor": "LuisDamar Martínez Hevia"
+        "autor": "LuisDamar Martínez Hevia",
+        "fechaResolucion": 1797349470747
       }
     ],
     "guardiaInicio": 1797261785278
   },
-  "actualizadoEn": 1797348972745
+  "actualizadoEn": 1797349471452
 }
