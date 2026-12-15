@@ -569,9 +569,17 @@
         "fecha": 1797341970816,
         "autor": "LuisDamar Martínez Hevia",
         "fechaResolucion": 1797349470747
+      },
+      {
+        "id": "805949ff-f4ce-4d56-8fc9-e79f7dbcba12",
+        "texto": "Dolor abdominal + enfisema subcutaneo UCIA-8",
+        "conducta": "",
+        "completado": false,
+        "fecha": 1797352651886,
+        "autor": "LuisDamar Martínez Hevia"
       }
     ],
     "guardiaInicio": 1797261785278
   },
-  "actualizadoEn": 1797350771272
+  "actualizadoEn": 1797352652592
 }
