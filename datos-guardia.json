@@ -1,5 +1,5 @@
 {
-  "_v": 9,
+  "_v": 10,
   "salas": [
     "Cuerpo de Guardia",
     "Polivalente",
@@ -13,7 +13,7 @@
     "3G"
   ],
   "data": {
-    "_v": 9,
+    "_v": 10,
     "pacientes": [
       {
         "id": "1797340821673",
@@ -628,5 +628,5 @@
     ],
     "guardiaInicio": 1797261785278
   },
-  "actualizadoEn": 1797357342654
+  "actualizadoEn": 1797357836030
 }
