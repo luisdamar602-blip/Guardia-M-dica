@@ -987,10 +987,10 @@
       },
       {
         "id": "1797422222243",
-        "nombre": "Anónimo",
+        "nombre": "Magdiel Zamora Osorio",
         "historiaClinica": null,
-        "edad": null,
-        "sexo": null,
+        "edad": 28,
+        "sexo": "M",
         "cama": "7",
         "diagnostico": "Apendicitis Aguda",
         "sala": "Polivalente",
@@ -1000,7 +1000,7 @@
         "egresado": false,
         "operado": false,
         "fallecido": false,
-        "pendienteOperar": false,
+        "pendienteOperar": true,
         "cirugiaRealizada": null,
         "diagnosticoOperatorio": null,
         "comentariosOperacion": null,
@@ -1012,6 +1012,13 @@
             "tipo": "cambio",
             "fecha": 1797422278526,
             "texto": "Ingresado desde Observación (Dx: Apendicitis Aguda; Gravedad: de cuidado) · Dx previo: Dolor abdominal",
+            "autor": "LuisDamar Martínez Hevia"
+          },
+          {
+            "id": "58dbbf98-0e6d-4504-9239-c595258013f9",
+            "tipo": "cambio",
+            "fecha": 1797422281600,
+            "texto": "Marcado para operar",
             "autor": "LuisDamar Martínez Hevia"
           }
         ],
@@ -1179,6 +1186,14 @@
         "cirugiaRealizada": "Laparotomia diagnóstica + sutura de vaso sangrante",
         "diagnosticoOperatorio": "Hemoperitoneo por trauma hepático grado II",
         "comentariosOperatorio": null
+      },
+      {
+        "id": "5d1d9f9f-b1d2-4ee2-8277-36faf964e196",
+        "texto": "Magdiel Zamora Osorio - Polivalente (Cama 7): Apendicitis Aguda",
+        "sala": "Polivalente",
+        "cama": "7",
+        "completado": false,
+        "pacienteId": "1797422222243"
       }
     ],
     "recados": [
@@ -1219,5 +1234,5 @@
     ],
     "guardiaInicio": 1797261785278
   },
-  "actualizadoEn": 1797422279232
+  "actualizadoEn": 1797422301568
 }
