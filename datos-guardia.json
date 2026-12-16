@@ -273,7 +273,7 @@
         "sexo": null,
         "cama": "13",
         "diagnostico": "Escara sacra séptica",
-        "sala": "1B",
+        "sala": "1A",
         "estado": "ingreso_anterior",
         "reporte": "de cuidado",
         "tipo": "Urgencia",
@@ -321,6 +321,13 @@
             "tipo": "operacion",
             "fecha": 1797389353456,
             "texto": "Operado: Necrectomia — Dx Op: Escara sacra séptica",
+            "autor": "LuisDamar Martínez Hevia"
+          },
+          {
+            "id": "72e56ccd-cc29-49b1-af5f-61efd1acc2be",
+            "tipo": "cambio",
+            "fecha": 1797390485472,
+            "texto": "Localización: 1B C13 → 1A C13",
             "autor": "LuisDamar Martínez Hevia"
           }
         ],
@@ -981,5 +988,5 @@
     ],
     "guardiaInicio": 1797261785278
   },
-  "actualizadoEn": 1797390460032
+  "actualizadoEn": 1797390486177
 }
