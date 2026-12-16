@@ -853,9 +853,9 @@
         "historiaClinica": null,
         "edad": null,
         "sexo": null,
-        "cama": null,
+        "cama": "19",
         "diagnostico": "Hernia Incisional Atascada",
-        "sala": "Cuerpo de Guardia",
+        "sala": "Polivalente",
         "estado": "ingresado",
         "reporte": "de cuidado",
         "tipo": "Urgencia",
@@ -868,7 +868,15 @@
         "comentariosOperacion": null,
         "tareas": [],
         "comentarios": [],
-        "timeline": [],
+        "timeline": [
+          {
+            "id": "e61d911b-7008-4d45-8b58-c5bef3f8ae74",
+            "tipo": "cambio",
+            "fecha": 1797403450860,
+            "texto": "Localización: Cuerpo de Guardia → Polivalente C19",
+            "autor": "LuisDamar Martínez Hevia"
+          }
+        ],
         "fotosCount": 0
       }
     ],
@@ -1006,9 +1014,9 @@
       },
       {
         "id": "e4ff3394-c729-48f4-a878-e0b066d3e0cf",
-        "texto": "Anónimo - Cuerpo de Guardia (Sin cama): Hernia Incisional Atascada",
-        "sala": "Cuerpo de Guardia",
-        "cama": null,
+        "texto": "Anónimo - Polivalente (Cama 19): Hernia Incisional Atascada",
+        "sala": "Polivalente",
+        "cama": "19",
         "completado": false,
         "pacienteId": "1797379857976"
       },
@@ -1054,5 +1062,5 @@
     ],
     "guardiaInicio": 1797261785278
   },
-  "actualizadoEn": 1797403438544
+  "actualizadoEn": 1797403451567
 }
