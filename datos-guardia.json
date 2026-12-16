@@ -922,19 +922,36 @@
         "diagnostico": "Herida por arma blanca",
         "sala": "SOP",
         "estado": "ingresado",
-        "reporte": "grave",
+        "reporte": "de cuidado",
         "tipo": "Emergencia",
         "egresado": false,
-        "operado": false,
+        "operado": true,
         "fallecido": false,
-        "pendienteOperar": true,
-        "cirugiaRealizada": null,
-        "diagnosticoOperatorio": null,
+        "pendienteOperar": false,
+        "cirugiaRealizada": "Laparotomia diagnóstica + sutura de vaso sangrante",
+        "diagnosticoOperatorio": "Hemoperitoneo por trauma hepático grado II",
         "comentariosOperacion": null,
         "tareas": [],
         "comentarios": [],
-        "timeline": [],
-        "fotosCount": 0
+        "timeline": [
+          {
+            "id": "7d97a125-0fb7-44ca-9b48-a32cf601355e",
+            "tipo": "cambio",
+            "fecha": 1797410870105,
+            "texto": "Reporte cambiado: grave → de cuidado",
+            "autor": "LuisDamar Martínez Hevia"
+          },
+          {
+            "id": "be47708d-9c6b-4740-adc7-c1fb0ae94ad8",
+            "tipo": "operacion",
+            "fecha": 1797410870105,
+            "texto": "Operado: Laparotomia diagnóstica + sutura de vaso sangrante — Dx Op: Hemoperitoneo por trauma hepático grado II",
+            "autor": "LuisDamar Martínez Hevia"
+          }
+        ],
+        "fotosCount": 0,
+        "comentariosOperatorio": null,
+        "operadoFecha": 1797410870104
       }
     ],
     "pendientes": [
@@ -1093,8 +1110,11 @@
         "texto": "Anónimo - SOP (Sin cama): Herida por arma blanca",
         "sala": "SOP",
         "cama": null,
-        "completado": false,
-        "pacienteId": "1797407778561"
+        "completado": true,
+        "pacienteId": "1797407778561",
+        "cirugiaRealizada": "Laparotomia diagnóstica + sutura de vaso sangrante",
+        "diagnosticoOperatorio": "Hemoperitoneo por trauma hepático grado II",
+        "comentariosOperatorio": null
       }
     ],
     "recados": [
@@ -1127,5 +1147,5 @@
     ],
     "guardiaInicio": 1797261785278
   },
-  "actualizadoEn": 1797407779269
+  "actualizadoEn": 1797410870813
 }
