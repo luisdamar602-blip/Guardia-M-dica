@@ -741,8 +741,9 @@
           {
             "id": "0cbf1e0c-01e6-44ad-8941-b0d5f391b447",
             "texto": "Amilasa",
-            "completado": false,
-            "autor": "LuisDamar Martínez Hevia"
+            "completado": true,
+            "autor": "LuisDamar Martínez Hevia",
+            "completadoFecha": 1797390547372
           },
           {
             "id": "838ec3be-acb0-422e-9f6b-1df443158e65",
@@ -758,6 +759,13 @@
             "tipo": "cambio",
             "fecha": 1797363565944,
             "texto": "Localización: Polivalente → Polivalente C2",
+            "autor": "LuisDamar Martínez Hevia"
+          },
+          {
+            "id": "5052ae0c-acc8-4a64-87c7-0f57274978be",
+            "tipo": "tarea",
+            "fecha": 1797390547372,
+            "texto": "Tarea completada: Amilasa",
             "autor": "LuisDamar Martínez Hevia"
           }
         ],
@@ -988,5 +996,5 @@
     ],
     "guardiaInicio": 1797261785278
   },
-  "actualizadoEn": 1797390509703
+  "actualizadoEn": 1797390548077
 }
