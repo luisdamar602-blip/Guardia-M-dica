@@ -911,6 +911,30 @@
           }
         ],
         "fotosCount": 0
+      },
+      {
+        "id": "1797407778561",
+        "nombre": "Anónimo",
+        "historiaClinica": null,
+        "edad": null,
+        "sexo": null,
+        "cama": null,
+        "diagnostico": "Herida por arma blanca",
+        "sala": "SOP",
+        "estado": "ingresado",
+        "reporte": "grave",
+        "tipo": "Emergencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": true,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [],
+        "comentarios": [],
+        "timeline": [],
+        "fotosCount": 0
       }
     ],
     "pendientes": [
@@ -1063,6 +1087,14 @@
         "cirugiaRealizada": "Lisis de bridas + sutura de deserosamiento",
         "diagnosticoOperatorio": "OIM x Bridas",
         "comentariosOperatorio": null
+      },
+      {
+        "id": "cd148c46-a777-44a0-a425-7bb71c64acd0",
+        "texto": "Anónimo - SOP (Sin cama): Herida por arma blanca",
+        "sala": "SOP",
+        "cama": null,
+        "completado": false,
+        "pacienteId": "1797407778561"
       }
     ],
     "recados": [
@@ -1095,5 +1127,5 @@
     ],
     "guardiaInicio": 1797261785278
   },
-  "actualizadoEn": 1797403722141
+  "actualizadoEn": 1797407779269
 }
