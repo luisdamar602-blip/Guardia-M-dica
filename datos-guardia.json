@@ -803,6 +803,12 @@
             "texto": "Mejoro con la ranitidina, no refiere dolor",
             "fecha": 1797403677524,
             "autor": "LuisDamar Martínez Hevia"
+          },
+          {
+            "id": "ece369d2-de7e-41ba-a23a-13137af4505d",
+            "texto": "Amilasa 158",
+            "fecha": 1797403689354,
+            "autor": "LuisDamar Martínez Hevia"
           }
         ],
         "timeline": [
@@ -1069,5 +1075,5 @@
     ],
     "guardiaInicio": 1797261785278
   },
-  "actualizadoEn": 1797403678229
+  "actualizadoEn": 1797403690058
 }
