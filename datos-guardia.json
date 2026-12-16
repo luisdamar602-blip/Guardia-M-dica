@@ -952,6 +952,30 @@
         "fotosCount": 0,
         "comentariosOperatorio": null,
         "operadoFecha": 1797410870104
+      },
+      {
+        "id": "1797411764454",
+        "nombre": "Miguelina Rivero Serrano",
+        "historiaClinica": null,
+        "edad": 89,
+        "sexo": "F",
+        "cama": "7",
+        "diagnostico": "HDA",
+        "sala": "Polivalente",
+        "estado": "ingresado",
+        "reporte": "de cuidado",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": false,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [],
+        "comentarios": [],
+        "timeline": [],
+        "fotosCount": 0
       }
     ],
     "pendientes": [
@@ -1147,5 +1171,5 @@
     ],
     "guardiaInicio": 1797261785278
   },
-  "actualizadoEn": 1797410899812
+  "actualizadoEn": 1797411765161
 }
