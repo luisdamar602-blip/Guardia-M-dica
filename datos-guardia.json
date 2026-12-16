@@ -797,7 +797,14 @@
             "completadoFecha": 1797390548837
           }
         ],
-        "comentarios": [],
+        "comentarios": [
+          {
+            "id": "74171f8c-fdee-42ec-ac91-fa16a624d12d",
+            "texto": "Mejoro con la ranitidina, no refiere dolor",
+            "fecha": 1797403677524,
+            "autor": "LuisDamar Martínez Hevia"
+          }
+        ],
         "timeline": [
           {
             "id": "27b5fb0c-af44-4fec-98c6-4c6fd03c483c",
@@ -1062,5 +1069,5 @@
     ],
     "guardiaInicio": 1797261785278
   },
-  "actualizadoEn": 1797403451567
+  "actualizadoEn": 1797403678229
 }
