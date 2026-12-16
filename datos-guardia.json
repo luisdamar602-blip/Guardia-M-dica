@@ -992,9 +992,9 @@
         "edad": null,
         "sexo": null,
         "cama": "7",
-        "diagnostico": "Dolor abdominal",
+        "diagnostico": "Apendicitis Aguda",
         "sala": "Polivalente",
-        "estado": "observacion",
+        "estado": "ingresado",
         "reporte": "de cuidado",
         "tipo": "Urgencia",
         "egresado": false,
@@ -1006,7 +1006,15 @@
         "comentariosOperacion": null,
         "tareas": [],
         "comentarios": [],
-        "timeline": [],
+        "timeline": [
+          {
+            "id": "34390df1-11f5-41b5-b415-c1698f9fdd0c",
+            "tipo": "cambio",
+            "fecha": 1797422278526,
+            "texto": "Ingresado desde Observación (Dx: Apendicitis Aguda; Gravedad: de cuidado) · Dx previo: Dolor abdominal",
+            "autor": "LuisDamar Martínez Hevia"
+          }
+        ],
         "fotosCount": 0
       }
     ],
@@ -1211,5 +1219,5 @@
     ],
     "guardiaInicio": 1797261785278
   },
-  "actualizadoEn": 1797422222948
+  "actualizadoEn": 1797422279232
 }
