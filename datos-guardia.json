@@ -641,9 +641,9 @@
         "historiaClinica": null,
         "edad": 57,
         "sexo": "F",
-        "cama": "5",
+        "cama": "19",
         "diagnostico": "Ántrax Glúteo",
-        "sala": "Polivalente",
+        "sala": "1B",
         "estado": "ingresado",
         "reporte": "de cuidado",
         "tipo": "Urgencia",
@@ -662,6 +662,13 @@
             "tipo": "cambio",
             "fecha": 1797362626210,
             "texto": "Localización: Cuerpo de Guardia → Polivalente C5",
+            "autor": "LuisDamar Martínez Hevia"
+          },
+          {
+            "id": "3ed0b9f9-ddde-4c98-86bb-c6c92cf3754d",
+            "tipo": "cambio",
+            "fecha": 1797403437838,
+            "texto": "Localización: Polivalente C5 → 1B C19",
             "autor": "LuisDamar Martínez Hevia"
           }
         ],
@@ -972,9 +979,9 @@
       },
       {
         "id": "8ab11fd8-8a98-4e43-8322-6953b9c972e4",
-        "texto": "Aida García Barrero - Polivalente (Cama 5): Ántrax Glúteo",
-        "sala": "Polivalente",
-        "cama": "5",
+        "texto": "Aida García Barrero - 1B (Cama 19): Ántrax Glúteo",
+        "sala": "1B",
+        "cama": "19",
         "completado": false,
         "pacienteId": "1797353075722"
       },
@@ -1047,5 +1054,5 @@
     ],
     "guardiaInicio": 1797261785278
   },
-  "actualizadoEn": 1797403420327
+  "actualizadoEn": 1797403438544
 }
