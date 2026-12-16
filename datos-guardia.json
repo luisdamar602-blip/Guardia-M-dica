@@ -809,6 +809,12 @@
             "texto": "Amilasa 158",
             "fecha": 1797403689354,
             "autor": "LuisDamar Martínez Hevia"
+          },
+          {
+            "id": "815457d3-4c98-4b00-896a-5e5fa472bbb2",
+            "texto": "Parcial de orina positivo",
+            "fecha": 1797403700821,
+            "autor": "LuisDamar Martínez Hevia"
           }
         ],
         "timeline": [
@@ -1075,5 +1081,5 @@
     ],
     "guardiaInicio": 1797261785278
   },
-  "actualizadoEn": 1797403690058
+  "actualizadoEn": 1797403701524
 }
