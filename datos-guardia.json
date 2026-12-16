@@ -377,11 +377,11 @@
         "reporte": "de cuidado",
         "tipo": "Urgencia",
         "egresado": false,
-        "operado": false,
+        "operado": true,
         "fallecido": false,
-        "pendienteOperar": true,
-        "cirugiaRealizada": null,
-        "diagnosticoOperatorio": null,
+        "pendienteOperar": false,
+        "cirugiaRealizada": "Quelotomia + Hernioplastia Inguinal",
+        "diagnosticoOperatorio": "Hernia Inguinoescrotal Izquierda Atascada",
         "comentariosOperacion": null,
         "tareas": [],
         "comentarios": [],
@@ -392,10 +392,19 @@
             "fecha": 1797348311051,
             "texto": "Localización: 1A → 1A C1",
             "autor": "LuisDamar Martínez Hevia"
+          },
+          {
+            "id": "ebd80a4c-bb9b-4f39-ac88-8cf0d167c6ba",
+            "tipo": "operacion",
+            "fecha": 1797390459326,
+            "texto": "Operado: Quelotomia + Hernioplastia Inguinal — Dx Op: Hernia Inguinoescrotal Izquierda Atascada",
+            "autor": "LuisDamar Martínez Hevia"
           }
         ],
         "checklists": {},
-        "fotosCount": 0
+        "fotosCount": 0,
+        "comentariosOperatorio": null,
+        "operadoFecha": 1797390459325
       },
       {
         "id": "1797345693223",
@@ -851,8 +860,11 @@
         "texto": "Leonardo Céspedes Castro - 1A (Cama 1): Hernia Inguinoescrotal Izquierda Atascada",
         "sala": "1A",
         "cama": "1",
-        "completado": false,
-        "pacienteId": "1797345682597"
+        "completado": true,
+        "pacienteId": "1797345682597",
+        "cirugiaRealizada": "Quelotomia + Hernioplastia Inguinal",
+        "diagnosticoOperatorio": "Hernia Inguinoescrotal Izquierda Atascada",
+        "comentariosOperatorio": null
       },
       {
         "id": "710198d9-763d-43f8-ba9e-6097612620ee",
@@ -969,5 +981,5 @@
     ],
     "guardiaInicio": 1797261785278
   },
-  "actualizadoEn": 1797389354160
+  "actualizadoEn": 1797390460032
 }
