@@ -1023,6 +1023,30 @@
           }
         ],
         "fotosCount": 0
+      },
+      {
+        "id": "1797422334769",
+        "nombre": "Anónimo",
+        "historiaClinica": null,
+        "edad": null,
+        "sexo": "M",
+        "cama": "6",
+        "diagnostico": "Hematoma abdominal",
+        "sala": "Polivalente",
+        "estado": "observacion",
+        "reporte": "de cuidado",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": false,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [],
+        "comentarios": [],
+        "timeline": [],
+        "fotosCount": 0
       }
     ],
     "pendientes": [
@@ -1234,5 +1258,5 @@
     ],
     "guardiaInicio": 1797261785278
   },
-  "actualizadoEn": 1797422301568
+  "actualizadoEn": 1797422335475
 }
