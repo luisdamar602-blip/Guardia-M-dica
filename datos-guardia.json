@@ -1036,7 +1036,7 @@
         "estado": "observacion",
         "reporte": "de cuidado",
         "tipo": "Urgencia",
-        "egresado": false,
+        "egresado": true,
         "operado": false,
         "fallecido": false,
         "pendienteOperar": false,
@@ -1045,8 +1045,17 @@
         "comentariosOperacion": null,
         "tareas": [],
         "comentarios": [],
-        "timeline": [],
-        "fotosCount": 0
+        "timeline": [
+          {
+            "id": "d143902e-57e4-47e5-ba44-aa066ea3f277",
+            "tipo": "cambio",
+            "fecha": 1797422342287,
+            "texto": "Paciente egresado / dado de alta",
+            "autor": "LuisDamar Martínez Hevia"
+          }
+        ],
+        "fotosCount": 0,
+        "fechaEgreso": 1797422342287
       }
     ],
     "pendientes": [
@@ -1258,5 +1267,5 @@
     ],
     "guardiaInicio": 1797261785278
   },
-  "actualizadoEn": 1797422335475
+  "actualizadoEn": 1797422342992
 }
