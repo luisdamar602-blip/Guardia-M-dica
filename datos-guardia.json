@@ -21,9 +21,9 @@
         "historiaClinica": null,
         "edad": 35,
         "sexo": "M",
-        "cama": "7",
+        "cama": null,
         "diagnostico": "OIM x Bridas",
-        "sala": "Polivalente",
+        "sala": "SOP",
         "estado": "ingreso_anterior",
         "reporte": "de cuidado",
         "tipo": "Urgencia",
@@ -92,6 +92,13 @@
             "tipo": "operacion",
             "fecha": 1797403349926,
             "texto": "Operado: Lisis de bridas + sutura de deserosamiento — Dx Op: OIM x Bridas",
+            "autor": "LuisDamar Martínez Hevia"
+          },
+          {
+            "id": "ba7e536f-77ed-41e7-bc8e-e22e4e776637",
+            "tipo": "cambio",
+            "fecha": 1797403419621,
+            "texto": "Localización: Polivalente C7 → SOP",
             "autor": "LuisDamar Martínez Hevia"
           }
         ],
@@ -1040,5 +1047,5 @@
     ],
     "guardiaInicio": 1797261785278
   },
-  "actualizadoEn": 1797403350634
+  "actualizadoEn": 1797403420327
 }
