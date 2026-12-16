@@ -278,11 +278,11 @@
         "reporte": "de cuidado",
         "tipo": "Urgencia",
         "egresado": false,
-        "operado": false,
+        "operado": true,
         "fallecido": false,
-        "pendienteOperar": true,
-        "cirugiaRealizada": null,
-        "diagnosticoOperatorio": null,
+        "pendienteOperar": false,
+        "cirugiaRealizada": "Necrectomia",
+        "diagnosticoOperatorio": "Escara sacra séptica",
         "comentariosOperacion": null,
         "tareas": [
           {
@@ -315,12 +315,19 @@
             "fecha": 1797389333482,
             "texto": "Operado: Necrectomia — Dx Op: Escara Glutea",
             "autor": "LuisDamar Martínez Hevia"
+          },
+          {
+            "id": "4338cabc-faf0-4f43-887b-5d2ffc73be9e",
+            "tipo": "operacion",
+            "fecha": 1797389353456,
+            "texto": "Operado: Necrectomia — Dx Op: Escara sacra séptica",
+            "autor": "LuisDamar Martínez Hevia"
           }
         ],
         "checklists": {},
         "fotosCount": 0,
         "comentariosOperatorio": null,
-        "operadoFecha": 1797389333481
+        "operadoFecha": 1797389353456
       },
       {
         "id": "1797343920178",
@@ -822,10 +829,10 @@
         "texto": "Anónimo - 1B (Cama 13): Escara sacra séptica",
         "sala": "1B",
         "cama": "13",
-        "completado": false,
+        "completado": true,
         "pacienteId": "1797340977382",
         "cirugiaRealizada": "Necrectomia",
-        "diagnosticoOperatorio": "Escara Glutea",
+        "diagnosticoOperatorio": "Escara sacra séptica",
         "comentariosOperatorio": null
       },
       {
@@ -962,5 +969,5 @@
     ],
     "guardiaInicio": 1797261785278
   },
-  "actualizadoEn": 1797389339337
+  "actualizadoEn": 1797389354160
 }
