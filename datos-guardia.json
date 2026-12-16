@@ -967,9 +967,9 @@
         "historiaClinica": null,
         "edad": 89,
         "sexo": "F",
-        "cama": "7",
+        "cama": "16",
         "diagnostico": "HDA",
-        "sala": "Polivalente",
+        "sala": "1B",
         "estado": "ingresado",
         "reporte": "de cuidado",
         "tipo": "Urgencia",
@@ -982,7 +982,15 @@
         "comentariosOperacion": null,
         "tareas": [],
         "comentarios": [],
-        "timeline": [],
+        "timeline": [
+          {
+            "id": "ea6ac6e5-8921-406b-a41e-7b255725dff5",
+            "tipo": "cambio",
+            "fecha": 1797422383887,
+            "texto": "Localización: Polivalente C7 → 1B C16",
+            "autor": "LuisDamar Martínez Hevia"
+          }
+        ],
         "fotosCount": 0
       },
       {
@@ -1267,5 +1275,5 @@
     ],
     "guardiaInicio": 1797261785278
   },
-  "actualizadoEn": 1797422342992
+  "actualizadoEn": 1797422384593
 }
