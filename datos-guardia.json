@@ -796,7 +796,7 @@
         "estado": "observacion",
         "reporte": "de cuidado",
         "tipo": "Urgencia",
-        "egresado": false,
+        "egresado": true,
         "operado": false,
         "fallecido": false,
         "pendienteOperar": false,
@@ -860,9 +860,17 @@
             "fecha": 1797390548837,
             "texto": "Tarea completada: US abdominal",
             "autor": "LuisDamar Martínez Hevia"
+          },
+          {
+            "id": "079f5cb3-63e1-47dc-837a-fb95fdc6b7f2",
+            "tipo": "cambio",
+            "fecha": 1797422533235,
+            "texto": "Paciente egresado / dado de alta",
+            "autor": "LuisDamar Martínez Hevia"
           }
         ],
-        "fotosCount": 0
+        "fotosCount": 0,
+        "fechaEgreso": 1797422533235
       },
       {
         "id": "1797372314954",
@@ -1275,5 +1283,5 @@
     ],
     "guardiaInicio": 1797261785278
   },
-  "actualizadoEn": 1797422384593
+  "actualizadoEn": 1797422533940
 }
