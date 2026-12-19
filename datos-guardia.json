@@ -14,44 +14,10 @@
   ],
   "data": {
     "_v": 10,
-    "pacientes": [
-      {
-        "id": "75e84e77-2d81-4ef6-a30d-121bacd51c55",
-        "nombre": "Hlhlcyc",
-        "historiaClinica": null,
-        "edad": null,
-        "sexo": null,
-        "cama": null,
-        "diagnostico": "Apendicitis aguda",
-        "sala": "Cuerpo de Guardia",
-        "estado": "ingreso_anterior",
-        "reporte": "de cuidado",
-        "tipo": "Urgencia",
-        "egresado": false,
-        "operado": false,
-        "fallecido": false,
-        "pendienteOperar": true,
-        "cirugiaRealizada": null,
-        "diagnosticoOperatorio": null,
-        "comentariosOperacion": null,
-        "tareas": [],
-        "comentarios": [],
-        "timeline": [],
-        "fotosCount": 0
-      }
-    ],
-    "pendientes": [
-      {
-        "id": "ddcbcf75-e39f-4fe6-bbc7-66eb752d2887",
-        "texto": "Hlhlcyc (Cuerpo de Guardia): Apendicitis aguda",
-        "sala": "Cuerpo de Guardia",
-        "cama": null,
-        "completado": false,
-        "pacienteId": "75e84e77-2d81-4ef6-a30d-121bacd51c55"
-      }
-    ],
+    "pacientes": [],
+    "pendientes": [],
     "recados": [],
     "guardiaInicio": 1797525554111
   },
-  "actualizadoEn": 1797710038856
+  "actualizadoEn": 1797710044997
 }
