@@ -83,11 +83,44 @@
         "comentarios": [],
         "timeline": [],
         "fotosCount": 0
+      },
+      {
+        "id": "1797780773962",
+        "nombre": "Anónimo",
+        "historiaClinica": null,
+        "edad": null,
+        "sexo": null,
+        "cama": null,
+        "diagnostico": "Hernia Inguinoescrotal Izquierda Atascada",
+        "sala": "Cuerpo de Guardia",
+        "estado": "ingresado",
+        "reporte": "de cuidado",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": true,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [],
+        "comentarios": [],
+        "timeline": [],
+        "fotosCount": 0
       }
     ],
-    "pendientes": [],
+    "pendientes": [
+      {
+        "id": "8b551402-150b-494d-9a6a-b4261b03878b",
+        "texto": "Anónimo - Cuerpo de Guardia (Sin cama): Hernia Inguinoescrotal Izquierda Atascada",
+        "sala": "Cuerpo de Guardia",
+        "cama": null,
+        "completado": false,
+        "pacienteId": "1797780773962"
+      }
+    ],
     "recados": [],
     "guardiaInicio": 1797525554111
   },
-  "actualizadoEn": 1797780750185
+  "actualizadoEn": 1797780774665
 }
