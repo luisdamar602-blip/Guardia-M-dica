@@ -14,44 +14,10 @@
   ],
   "data": {
     "_v": 10,
-    "pacientes": [
-      {
-        "id": "1797771229505",
-        "nombre": "Hcghj",
-        "historiaClinica": null,
-        "edad": null,
-        "sexo": null,
-        "cama": null,
-        "diagnostico": "Colecistitis aguda",
-        "sala": "Cuerpo de Guardia",
-        "estado": "ingresado",
-        "reporte": "de cuidado",
-        "tipo": "Urgencia",
-        "egresado": false,
-        "operado": false,
-        "fallecido": false,
-        "pendienteOperar": true,
-        "cirugiaRealizada": null,
-        "diagnosticoOperatorio": null,
-        "comentariosOperacion": null,
-        "tareas": [],
-        "comentarios": [],
-        "timeline": [],
-        "fotosCount": 0
-      }
-    ],
-    "pendientes": [
-      {
-        "id": "8db11701-120c-4b05-9881-d2fabaa74d02",
-        "texto": "Hcghj - Cuerpo de Guardia (Sin cama): Colecistitis aguda",
-        "sala": "Cuerpo de Guardia",
-        "cama": null,
-        "completado": false,
-        "pacienteId": "1797771229505"
-      }
-    ],
+    "pacientes": [],
+    "pendientes": [],
     "recados": [],
     "guardiaInicio": 1797525554111
   },
-  "actualizadoEn": 1797771230210
+  "actualizadoEn": 1797771241303
 }
