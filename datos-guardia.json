@@ -368,9 +368,9 @@
         "historiaClinica": null,
         "edad": null,
         "sexo": null,
-        "cama": "14",
+        "cama": "29",
         "diagnostico": "OIM x Vólvulo de sigmoides",
-        "sala": "Polivalente",
+        "sala": "1A",
         "estado": "ingresado",
         "reporte": "de cuidado",
         "tipo": "Urgencia",
@@ -383,7 +383,15 @@
         "comentariosOperacion": null,
         "tareas": [],
         "comentarios": [],
-        "timeline": [],
+        "timeline": [
+          {
+            "id": "c70d9591-3297-4aab-a63c-079a6cfaf72f",
+            "tipo": "cambio",
+            "fecha": 1797806262562,
+            "texto": "Localización: Polivalente C14 → 1A C29",
+            "autor": "LuisDamar Martínez Hevia"
+          }
+        ],
         "fotosCount": 0
       },
       {
@@ -433,9 +441,9 @@
       },
       {
         "id": "50feccde-cd3b-480a-b205-65328e29f803",
-        "texto": "Anónimo - Polivalente (Cama 14): OIM x Vólvulo de sigmoides",
-        "sala": "Polivalente",
-        "cama": "14",
+        "texto": "Anónimo - 1A (Cama 29): OIM x Vólvulo de sigmoides",
+        "sala": "1A",
+        "cama": "29",
         "completado": false,
         "pacienteId": "1797793926118"
       },
@@ -485,5 +493,5 @@
     ],
     "guardiaInicio": 1797525554111
   },
-  "actualizadoEn": 1797793993249
+  "actualizadoEn": 1797806263276
 }
