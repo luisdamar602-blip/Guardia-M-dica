@@ -125,13 +125,13 @@
       },
       {
         "id": "1797780817890",
-        "nombre": "Anónimo",
+        "nombre": "Ramón Sardina Mora",
         "historiaClinica": null,
-        "edad": null,
-        "sexo": null,
-        "cama": null,
+        "edad": 64,
+        "sexo": "M",
+        "cama": "13",
         "diagnostico": "Hernia Inguinoescrotal Derecha Atascada",
-        "sala": "Cuerpo de Guardia",
+        "sala": "1A",
         "estado": "ingresado",
         "reporte": "de cuidado",
         "tipo": "Urgencia",
@@ -151,7 +151,15 @@
             "autor": "LuisDamar Martínez Hevia"
           }
         ],
-        "timeline": [],
+        "timeline": [
+          {
+            "id": "e5dc3012-1507-4502-abdb-d70c9606adca",
+            "tipo": "cambio",
+            "fecha": 1797781808356,
+            "texto": "Movido de Cuerpo de Guardia a 1A",
+            "autor": "LuisDamar Martínez Hevia"
+          }
+        ],
         "fotosCount": 0
       },
       {
@@ -310,9 +318,9 @@
       },
       {
         "id": "f78ba17b-4926-413c-96b9-f2c4dd576786",
-        "texto": "Anónimo - Cuerpo de Guardia (Sin cama): Hernia Inguinoescrotal Derecha Atascada",
-        "sala": "Cuerpo de Guardia",
-        "cama": null,
+        "texto": "Ramón Sardina Mora - 1A (Cama 13): Hernia Inguinoescrotal Derecha Atascada",
+        "sala": "1A",
+        "cama": "13",
         "completado": false,
         "pacienteId": "1797780817890"
       }
@@ -354,5 +362,5 @@
     ],
     "guardiaInicio": 1797525554111
   },
-  "actualizadoEn": 1797781773975
+  "actualizadoEn": 1797781809059
 }
