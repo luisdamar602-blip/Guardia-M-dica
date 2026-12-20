@@ -14,10 +14,35 @@
   ],
   "data": {
     "_v": 10,
-    "pacientes": [],
+    "pacientes": [
+      {
+        "id": "1797771263175",
+        "nombre": "Anónimo",
+        "historiaClinica": null,
+        "edad": null,
+        "sexo": null,
+        "cama": "9",
+        "diagnostico": "Policontuso",
+        "sala": "Polivalente",
+        "estado": "observacion",
+        "reporte": "de cuidado",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": false,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [],
+        "comentarios": [],
+        "timeline": [],
+        "fotosCount": 0
+      }
+    ],
     "pendientes": [],
     "recados": [],
     "guardiaInicio": 1797525554111
   },
-  "actualizadoEn": 1797771241303
+  "actualizadoEn": 1797771263878
 }
