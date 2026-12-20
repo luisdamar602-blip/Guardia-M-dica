@@ -114,6 +114,37 @@
         ],
         "timeline": [],
         "fotosCount": 0
+      },
+      {
+        "id": "1797780817890",
+        "nombre": "Anónimo",
+        "historiaClinica": null,
+        "edad": null,
+        "sexo": null,
+        "cama": null,
+        "diagnostico": "Hernia Inguinoescrotal Derecha Atascada",
+        "sala": "Cuerpo de Guardia",
+        "estado": "ingresado",
+        "reporte": "de cuidado",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": true,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [],
+        "comentarios": [
+          {
+            "id": "8a78171f-87b5-4a8e-8d15-7f26dd1f3503",
+            "texto": "Paciente Nápoles",
+            "fecha": 1797780815867,
+            "autor": "LuisDamar Martínez Hevia"
+          }
+        ],
+        "timeline": [],
+        "fotosCount": 0
       }
     ],
     "pendientes": [
@@ -124,10 +155,18 @@
         "cama": null,
         "completado": false,
         "pacienteId": "1797780773962"
+      },
+      {
+        "id": "f78ba17b-4926-413c-96b9-f2c4dd576786",
+        "texto": "Anónimo - Cuerpo de Guardia (Sin cama): Hernia Inguinoescrotal Derecha Atascada",
+        "sala": "Cuerpo de Guardia",
+        "cama": null,
+        "completado": false,
+        "pacienteId": "1797780817890"
       }
     ],
     "recados": [],
     "guardiaInicio": 1797525554111
   },
-  "actualizadoEn": 1797780784549
+  "actualizadoEn": 1797780818593
 }
