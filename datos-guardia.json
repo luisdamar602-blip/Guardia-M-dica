@@ -91,7 +91,7 @@
         "edad": 62,
         "sexo": "M",
         "cama": "6",
-        "diagnostico": "Hernia Inguinoescrotal Izquierda Atascada",
+        "diagnostico": "Hernia Inguinoescrotal Derecha Atascada",
         "sala": "1A",
         "estado": "ingresado",
         "reporte": "de cuidado",
@@ -182,7 +182,14 @@
         "diagnosticoOperatorio": null,
         "comentariosOperacion": null,
         "tareas": [],
-        "comentarios": [],
+        "comentarios": [
+          {
+            "id": "87306051-aad1-43d3-812f-7372ef58104f",
+            "texto": "Hto 0.21",
+            "fecha": 1797781901860,
+            "autor": "LuisDamar Martínez Hevia"
+          }
+        ],
         "timeline": [],
         "fotosCount": 0
       },
@@ -310,7 +317,7 @@
     "pendientes": [
       {
         "id": "8b551402-150b-494d-9a6a-b4261b03878b",
-        "texto": "Genaro Soza Rodríguez - 1A (Cama 6): Hernia Inguinoescrotal Izquierda Atascada",
+        "texto": "Genaro Soza Rodríguez - 1A (Cama 6): Hernia Inguinoescrotal Derecha Atascada",
         "sala": "1A",
         "cama": "6",
         "completado": false,
@@ -362,5 +369,5 @@
     ],
     "guardiaInicio": 1797525554111
   },
-  "actualizadoEn": 1797781809059
+  "actualizadoEn": 1797781902563
 }
