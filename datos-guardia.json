@@ -60,7 +60,7 @@
         "edad": null,
         "sexo": null,
         "cama": "18",
-        "diagnostico": "Plicontuso",
+        "diagnostico": "Policontuso",
         "sala": "Polivalente",
         "estado": "observacion",
         "reporte": "de cuidado",
@@ -89,5 +89,5 @@
     "recados": [],
     "guardiaInicio": 1797525554111
   },
-  "actualizadoEn": 1797780736226
+  "actualizadoEn": 1797780750185
 }
