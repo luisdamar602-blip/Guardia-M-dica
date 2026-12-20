@@ -97,11 +97,11 @@
         "reporte": "de cuidado",
         "tipo": "Urgencia",
         "egresado": false,
-        "operado": false,
+        "operado": true,
         "fallecido": false,
-        "pendienteOperar": true,
-        "cirugiaRealizada": null,
-        "diagnosticoOperatorio": null,
+        "pendienteOperar": false,
+        "cirugiaRealizada": "Quelotomia + Hernioplastia Inguinal + Apendicectomía",
+        "diagnosticoOperatorio": "Hernia de Amyand",
         "comentariosOperacion": null,
         "tareas": [],
         "comentarios": [
@@ -119,9 +119,18 @@
             "fecha": 1797781773271,
             "texto": "Movido de Cuerpo de Guardia a 1A",
             "autor": "LuisDamar Martínez Hevia"
+          },
+          {
+            "id": "3688f3c9-e3f0-4687-bc67-431fc61be899",
+            "tipo": "operacion",
+            "fecha": 1797791749936,
+            "texto": "Operado: Quelotomia + Hernioplastia Inguinal + Apendicectomía — Dx Op: Hernia de Amyand",
+            "autor": "LuisDamar Martínez Hevia"
           }
         ],
-        "fotosCount": 0
+        "fotosCount": 0,
+        "comentariosOperatorio": null,
+        "operadoFecha": 1797791749935
       },
       {
         "id": "1797780817890",
@@ -352,8 +361,11 @@
         "texto": "Genaro Soza Rodríguez - 1A (Cama 6): Hernia Inguinoescrotal Derecha Atascada",
         "sala": "1A",
         "cama": "6",
-        "completado": false,
-        "pacienteId": "1797780773962"
+        "completado": true,
+        "pacienteId": "1797780773962",
+        "cirugiaRealizada": "Quelotomia + Hernioplastia Inguinal + Apendicectomía",
+        "diagnosticoOperatorio": "Hernia de Amyand",
+        "comentariosOperatorio": null
       },
       {
         "id": "f78ba17b-4926-413c-96b9-f2c4dd576786",
@@ -401,5 +413,5 @@
     ],
     "guardiaInicio": 1797525554111
   },
-  "actualizadoEn": 1797781951834
+  "actualizadoEn": 1797791750647
 }
