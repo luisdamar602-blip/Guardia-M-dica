@@ -34,8 +34,22 @@
         "cirugiaRealizada": null,
         "diagnosticoOperatorio": null,
         "comentariosOperacion": null,
-        "tareas": [],
-        "comentarios": [],
+        "tareas": [
+          {
+            "id": "f237242d-eec9-43ca-83d4-2a09c2f75cec",
+            "texto": "Evolutivos 10am",
+            "completado": false,
+            "autor": "LuisDamar Martínez Hevia"
+          }
+        ],
+        "comentarios": [
+          {
+            "id": "d4b8342a-b720-4b38-99cb-cb39e9ecbe9b",
+            "texto": "Abdomen contracturado, impresiona hemoperitoneo",
+            "fecha": 1797780679788,
+            "autor": "LuisDamar Martínez Hevia"
+          }
+        ],
         "timeline": [],
         "fotosCount": 0
       },
@@ -68,5 +82,5 @@
     "recados": [],
     "guardiaInicio": 1797525554111
   },
-  "actualizadoEn": 1797771286833
+  "actualizadoEn": 1797780725347
 }
