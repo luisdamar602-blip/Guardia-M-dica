@@ -27,7 +27,7 @@
         "estado": "observacion",
         "reporte": "de cuidado",
         "tipo": "Urgencia",
-        "egresado": false,
+        "egresado": true,
         "operado": false,
         "fallecido": false,
         "pendienteOperar": false,
@@ -50,8 +50,17 @@
             "autor": "LuisDamar Martínez Hevia"
           }
         ],
-        "timeline": [],
-        "fotosCount": 0
+        "timeline": [
+          {
+            "id": "a89fcc38-75fd-4436-afc8-63e95557ea36",
+            "tipo": "cambio",
+            "fecha": 1797806388771,
+            "texto": "Paciente egresado / dado de alta",
+            "autor": "LuisDamar Martínez Hevia"
+          }
+        ],
+        "fotosCount": 0,
+        "fechaEgreso": 1797806388771
       },
       {
         "id": "1797771286132",
@@ -145,11 +154,11 @@
         "reporte": "de cuidado",
         "tipo": "Urgencia",
         "egresado": false,
-        "operado": false,
+        "operado": true,
         "fallecido": false,
-        "pendienteOperar": true,
-        "cirugiaRealizada": null,
-        "diagnosticoOperatorio": null,
+        "pendienteOperar": false,
+        "cirugiaRealizada": "Quelotomia + Hernioplastia Inguinal",
+        "diagnosticoOperatorio": "Hernia Inguinoescrotal Izquierda Atascada",
         "comentariosOperacion": null,
         "tareas": [],
         "comentarios": [
@@ -167,9 +176,18 @@
             "fecha": 1797781808356,
             "texto": "Movido de Cuerpo de Guardia a 1A",
             "autor": "LuisDamar Martínez Hevia"
+          },
+          {
+            "id": "db038fc9-7574-47a9-aae3-d17a731fdf8a",
+            "tipo": "operacion",
+            "fecha": 1797806308913,
+            "texto": "Operado: Quelotomia + Hernioplastia Inguinal — Dx Op: Hernia Inguinoescrotal Izquierda Atascada",
+            "autor": "LuisDamar Martínez Hevia"
           }
         ],
-        "fotosCount": 0
+        "fotosCount": 0,
+        "comentariosOperatorio": null,
+        "operadoFecha": 1797806308912
       },
       {
         "id": "1797780832669",
@@ -375,11 +393,11 @@
         "reporte": "de cuidado",
         "tipo": "Urgencia",
         "egresado": false,
-        "operado": false,
+        "operado": true,
         "fallecido": false,
-        "pendienteOperar": true,
-        "cirugiaRealizada": null,
-        "diagnosticoOperatorio": null,
+        "pendienteOperar": false,
+        "cirugiaRealizada": "Proceder de Hartman",
+        "diagnosticoOperatorio": "OIM x Tumor de Unión rectosigmoidea",
         "comentariosOperacion": null,
         "tareas": [],
         "comentarios": [],
@@ -390,9 +408,18 @@
             "fecha": 1797806262562,
             "texto": "Localización: Polivalente C14 → 1A C29",
             "autor": "LuisDamar Martínez Hevia"
+          },
+          {
+            "id": "bbb0d448-8130-45da-860a-cff5cf727423",
+            "tipo": "operacion",
+            "fecha": 1797806370617,
+            "texto": "Operado: Proceder de Hartman — Dx Op: OIM x Tumor de Unión rectosigmoidea",
+            "autor": "LuisDamar Martínez Hevia"
           }
         ],
-        "fotosCount": 0
+        "fotosCount": 0,
+        "comentariosOperatorio": null,
+        "operadoFecha": 1797806370617
       },
       {
         "id": "1797793968554",
@@ -436,16 +463,22 @@
         "texto": "Ramón Sardina Mora - 1A (Cama 13): Hernia Inguinoescrotal Derecha Atascada",
         "sala": "1A",
         "cama": "13",
-        "completado": false,
-        "pacienteId": "1797780817890"
+        "completado": true,
+        "pacienteId": "1797780817890",
+        "cirugiaRealizada": "Quelotomia + Hernioplastia Inguinal",
+        "diagnosticoOperatorio": "Hernia Inguinoescrotal Izquierda Atascada",
+        "comentariosOperatorio": null
       },
       {
         "id": "50feccde-cd3b-480a-b205-65328e29f803",
         "texto": "Edy Alarcon Fajardo - 1A (Cama 29): OIM x Vólvulo de sigmoides",
         "sala": "1A",
         "cama": "29",
-        "completado": false,
-        "pacienteId": "1797793926118"
+        "completado": true,
+        "pacienteId": "1797793926118",
+        "cirugiaRealizada": "Proceder de Hartman",
+        "diagnosticoOperatorio": "OIM x Tumor de Unión rectosigmoidea",
+        "comentariosOperatorio": null
       },
       {
         "id": "c6fbac35-3874-4ac8-b0f2-c7717b03ad96",
@@ -493,5 +526,5 @@
     ],
     "guardiaInicio": 1797525554111
   },
-  "actualizadoEn": 1797806293954
+  "actualizadoEn": 1797806389475
 }
