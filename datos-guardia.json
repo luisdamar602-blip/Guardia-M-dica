@@ -492,7 +492,7 @@
         "historiaClinica": null,
         "edad": null,
         "sexo": null,
-        "cama": "13",
+        "cama": "15",
         "diagnostico": "Dislocación de yeyunostomía",
         "sala": "Polivalente",
         "estado": "observacion",
@@ -507,7 +507,15 @@
         "comentariosOperacion": null,
         "tareas": [],
         "comentarios": [],
-        "timeline": [],
+        "timeline": [
+          {
+            "id": "b7f06a76-7638-4603-907b-b7c43ce99eb4",
+            "tipo": "cambio",
+            "fecha": 1797812737810,
+            "texto": "Localización: Polivalente C13 → Polivalente C15",
+            "autor": "LuisDamar Martínez Hevia"
+          }
+        ],
         "fotosCount": 0
       },
       {
@@ -617,5 +625,5 @@
     ],
     "guardiaInicio": 1797525554111
   },
-  "actualizadoEn": 1797811774701
+  "actualizadoEn": 1797812738515
 }
