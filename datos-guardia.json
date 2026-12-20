@@ -72,7 +72,14 @@
         "cirugiaRealizada": null,
         "diagnosticoOperatorio": null,
         "comentariosOperacion": null,
-        "tareas": [],
+        "tareas": [
+          {
+            "id": "0bc6ced0-4a3f-48b0-affc-7a89412ac4e1",
+            "texto": "Evolutivos 10am",
+            "completado": false,
+            "autor": "LuisDamar Martínez Hevia"
+          }
+        ],
         "comentarios": [],
         "timeline": [],
         "fotosCount": 0
@@ -82,5 +89,5 @@
     "recados": [],
     "guardiaInicio": 1797525554111
   },
-  "actualizadoEn": 1797780725347
+  "actualizadoEn": 1797780736226
 }
