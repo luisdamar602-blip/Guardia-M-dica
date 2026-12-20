@@ -377,6 +377,30 @@
         "comentarios": [],
         "timeline": [],
         "fotosCount": 0
+      },
+      {
+        "id": "1797793968554",
+        "nombre": "Anónimo",
+        "historiaClinica": null,
+        "edad": null,
+        "sexo": null,
+        "cama": "21",
+        "diagnostico": "Ántrax de la pared torácica",
+        "sala": "Polivalente",
+        "estado": "ingresado",
+        "reporte": "de cuidado",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": true,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [],
+        "comentarios": [],
+        "timeline": [],
+        "fotosCount": 0
       }
     ],
     "pendientes": [
@@ -406,6 +430,14 @@
         "cama": "14",
         "completado": false,
         "pacienteId": "1797793926118"
+      },
+      {
+        "id": "c6fbac35-3874-4ac8-b0f2-c7717b03ad96",
+        "texto": "Anónimo - Polivalente (Cama 21): Ántrax de la pared torácica",
+        "sala": "Polivalente",
+        "cama": "21",
+        "completado": false,
+        "pacienteId": "1797793968554"
       }
     ],
     "recados": [
@@ -445,5 +477,5 @@
     ],
     "guardiaInicio": 1797525554111
   },
-  "actualizadoEn": 1797793926828
+  "actualizadoEn": 1797793969258
 }
