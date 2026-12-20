@@ -189,8 +189,17 @@
         "pacienteId": "1797780817890"
       }
     ],
-    "recados": [],
+    "recados": [
+      {
+        "id": "4c6b6388-3381-41ef-95b5-1267064d0661",
+        "texto": "Retirar drenaje abdominal UCIA-9",
+        "conducta": "",
+        "completado": false,
+        "fecha": 1797780940424,
+        "autor": "LuisDamar Martínez Hevia"
+      }
+    ],
     "guardiaInicio": 1797525554111
   },
-  "actualizadoEn": 1797780833373
+  "actualizadoEn": 1797780941127
 }
