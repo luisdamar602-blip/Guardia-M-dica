@@ -104,7 +104,14 @@
         "diagnosticoOperatorio": null,
         "comentariosOperacion": null,
         "tareas": [],
-        "comentarios": [],
+        "comentarios": [
+          {
+            "id": "3f574e4e-d4e8-4325-90c4-33e717241941",
+            "texto": "Paciente de yuriel",
+            "fecha": 1797780783846,
+            "autor": "LuisDamar Martínez Hevia"
+          }
+        ],
         "timeline": [],
         "fotosCount": 0
       }
@@ -122,5 +129,5 @@
     "recados": [],
     "guardiaInicio": 1797525554111
   },
-  "actualizadoEn": 1797780774665
+  "actualizadoEn": 1797780784549
 }
