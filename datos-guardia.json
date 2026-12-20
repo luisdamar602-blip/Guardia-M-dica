@@ -265,13 +265,14 @@
       {
         "id": "dbb09a8d-50d8-43d3-9841-985ee21482e8",
         "texto": "Cura bajo anestesia 3G-5",
-        "conducta": "",
-        "completado": false,
+        "conducta": "Pendiente evolutivos\nHto 0.21",
+        "completado": true,
         "fecha": 1797780980783,
-        "autor": "LuisDamar Martínez Hevia"
+        "autor": "LuisDamar Martínez Hevia",
+        "fechaResolucion": 1797781353385
       }
     ],
     "guardiaInicio": 1797525554111
   },
-  "actualizadoEn": 1797781249644
+  "actualizadoEn": 1797781354089
 }
