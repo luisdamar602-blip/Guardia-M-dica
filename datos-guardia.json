@@ -86,13 +86,13 @@
       },
       {
         "id": "1797780773962",
-        "nombre": "Anónimo",
+        "nombre": "Genaro Soza Rodríguez",
         "historiaClinica": null,
-        "edad": null,
-        "sexo": null,
-        "cama": null,
+        "edad": 62,
+        "sexo": "M",
+        "cama": "6",
         "diagnostico": "Hernia Inguinoescrotal Izquierda Atascada",
-        "sala": "Cuerpo de Guardia",
+        "sala": "1A",
         "estado": "ingresado",
         "reporte": "de cuidado",
         "tipo": "Urgencia",
@@ -112,7 +112,15 @@
             "autor": "LuisDamar Martínez Hevia"
           }
         ],
-        "timeline": [],
+        "timeline": [
+          {
+            "id": "f9991607-9509-4c8f-b873-a3231be41b6b",
+            "tipo": "cambio",
+            "fecha": 1797781773271,
+            "texto": "Movido de Cuerpo de Guardia a 1A",
+            "autor": "LuisDamar Martínez Hevia"
+          }
+        ],
         "fotosCount": 0
       },
       {
@@ -294,9 +302,9 @@
     "pendientes": [
       {
         "id": "8b551402-150b-494d-9a6a-b4261b03878b",
-        "texto": "Anónimo - Cuerpo de Guardia (Sin cama): Hernia Inguinoescrotal Izquierda Atascada",
-        "sala": "Cuerpo de Guardia",
-        "cama": null,
+        "texto": "Genaro Soza Rodríguez - 1A (Cama 6): Hernia Inguinoescrotal Izquierda Atascada",
+        "sala": "1A",
+        "cama": "6",
         "completado": false,
         "pacienteId": "1797780773962"
       },
@@ -346,5 +354,5 @@
     ],
     "guardiaInicio": 1797525554111
   },
-  "actualizadoEn": 1797781717677
+  "actualizadoEn": 1797781773975
 }
