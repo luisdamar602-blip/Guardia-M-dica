@@ -336,9 +336,9 @@
         "historiaClinica": null,
         "edad": null,
         "sexo": null,
-        "cama": null,
+        "cama": "5",
         "diagnostico": "Herida glutea por arma blanca",
-        "sala": "Cuerpo de Guardia",
+        "sala": "Polivalente",
         "estado": "observacion",
         "reporte": "de cuidado",
         "tipo": "Urgencia",
@@ -351,7 +351,15 @@
         "comentariosOperacion": null,
         "tareas": [],
         "comentarios": [],
-        "timeline": [],
+        "timeline": [
+          {
+            "id": "0263cc71-0071-4b09-82a0-0b5e00d02b48",
+            "tipo": "cambio",
+            "fecha": 1797793992544,
+            "texto": "Localización: Cuerpo de Guardia → Polivalente C5",
+            "autor": "LuisDamar Martínez Hevia"
+          }
+        ],
         "fotosCount": 0
       },
       {
@@ -477,5 +485,5 @@
     ],
     "guardiaInicio": 1797525554111
   },
-  "actualizadoEn": 1797793969258
+  "actualizadoEn": 1797793993249
 }
