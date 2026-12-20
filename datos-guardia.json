@@ -145,6 +145,30 @@
         ],
         "timeline": [],
         "fotosCount": 0
+      },
+      {
+        "id": "1797780832669",
+        "nombre": "Anónimo",
+        "historiaClinica": null,
+        "edad": null,
+        "sexo": null,
+        "cama": null,
+        "diagnostico": "HDA",
+        "sala": "Cuerpo de Guardia",
+        "estado": "ingresado",
+        "reporte": "de cuidado",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": false,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [],
+        "comentarios": [],
+        "timeline": [],
+        "fotosCount": 0
       }
     ],
     "pendientes": [
@@ -168,5 +192,5 @@
     "recados": [],
     "guardiaInicio": 1797525554111
   },
-  "actualizadoEn": 1797780818593
+  "actualizadoEn": 1797780833373
 }
