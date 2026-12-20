@@ -256,7 +256,7 @@
       },
       {
         "id": "282e754d-c89d-4f5b-adad-53664ea39f76",
-        "texto": "Cura bajo anestesia 3G",
+        "texto": "Cura bajo anestesia 3G-3",
         "conducta": "",
         "completado": false,
         "fecha": 1797780970828,
@@ -273,5 +273,5 @@
     ],
     "guardiaInicio": 1797525554111
   },
-  "actualizadoEn": 1797781229292
+  "actualizadoEn": 1797781242617
 }
