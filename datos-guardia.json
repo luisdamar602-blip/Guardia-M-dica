@@ -364,10 +364,10 @@
       },
       {
         "id": "1797793926118",
-        "nombre": "Anónimo",
+        "nombre": "Edy Alarcon Fajardo",
         "historiaClinica": null,
-        "edad": null,
-        "sexo": null,
+        "edad": 65,
+        "sexo": "M",
         "cama": "29",
         "diagnostico": "OIM x Vólvulo de sigmoides",
         "sala": "1A",
@@ -441,7 +441,7 @@
       },
       {
         "id": "50feccde-cd3b-480a-b205-65328e29f803",
-        "texto": "Anónimo - 1A (Cama 29): OIM x Vólvulo de sigmoides",
+        "texto": "Edy Alarcon Fajardo - 1A (Cama 29): OIM x Vólvulo de sigmoides",
         "sala": "1A",
         "cama": "29",
         "completado": false,
@@ -493,5 +493,5 @@
     ],
     "guardiaInicio": 1797525554111
   },
-  "actualizadoEn": 1797806263276
+  "actualizadoEn": 1797806293954
 }
