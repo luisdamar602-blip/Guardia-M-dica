@@ -589,6 +589,30 @@
         "comentarios": [],
         "timeline": [],
         "fotosCount": 0
+      },
+      {
+        "id": "1797853346053",
+        "nombre": "Anónimo",
+        "historiaClinica": null,
+        "edad": null,
+        "sexo": null,
+        "cama": null,
+        "diagnostico": "Apendicitis Aguda",
+        "sala": "SOP",
+        "estado": "ingresado",
+        "reporte": "de cuidado",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": true,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [],
+        "comentarios": [],
+        "timeline": [],
+        "fotosCount": 0
       }
     ],
     "pendientes": [
@@ -643,6 +667,14 @@
         "cama": "3",
         "completado": false,
         "pacienteId": "4652df4d-d521-49b2-9a94-37b3383d94da"
+      },
+      {
+        "id": "d5d705cf-079e-4402-9f4c-7a62f09241e2",
+        "texto": "Anónimo - SOP (Sin cama): Apendicitis Aguda",
+        "sala": "SOP",
+        "cama": null,
+        "completado": false,
+        "pacienteId": "1797853346053"
       }
     ],
     "recados": [
@@ -685,5 +717,5 @@
     ],
     "guardiaInicio": 1797525554111
   },
-  "actualizadoEn": 1797817650463
+  "actualizadoEn": 1797853346769
 }
