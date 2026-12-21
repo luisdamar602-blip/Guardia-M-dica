@@ -565,6 +565,30 @@
         "comentarios": [],
         "timeline": [],
         "fotosCount": 0
+      },
+      {
+        "id": "4652df4d-d521-49b2-9a94-37b3383d94da",
+        "nombre": "Paciente",
+        "historiaClinica": null,
+        "edad": null,
+        "sexo": null,
+        "cama": "3",
+        "diagnostico": "Escara sacra séptica",
+        "sala": "3G",
+        "estado": "ingreso_anterior",
+        "reporte": "de cuidado",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": true,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [],
+        "comentarios": [],
+        "timeline": [],
+        "fotosCount": 0
       }
     ],
     "pendientes": [
@@ -611,6 +635,14 @@
         "cirugiaRealizada": "Resección en bloque",
         "diagnosticoOperatorio": "Ántrax de la pared torácica",
         "comentariosOperatorio": null
+      },
+      {
+        "id": "690f5455-ad48-45a2-a0d5-26662e98d1c7",
+        "texto": "Paciente (3G, C3): Escara sacra séptica",
+        "sala": "3G",
+        "cama": "3",
+        "completado": false,
+        "pacienteId": "4652df4d-d521-49b2-9a94-37b3383d94da"
       }
     ],
     "recados": [
@@ -635,10 +667,11 @@
       {
         "id": "282e754d-c89d-4f5b-adad-53664ea39f76",
         "texto": "Necrectomia 3G-3",
-        "conducta": "Pendiente hto y gasometria para anuncio operatorio",
-        "completado": false,
+        "conducta": "Pendiente hto y gasometria para anuncio operatorio\nAnuncio operatorio",
+        "completado": true,
         "fecha": 1797780970828,
-        "autor": "LuisDamar Martínez Hevia"
+        "autor": "LuisDamar Martínez Hevia",
+        "fechaResolucion": 1797817649759
       },
       {
         "id": "dbb09a8d-50d8-43d3-9841-985ee21482e8",
@@ -652,5 +685,5 @@
     ],
     "guardiaInicio": 1797525554111
   },
-  "actualizadoEn": 1797817624847
+  "actualizadoEn": 1797817650463
 }
