@@ -498,7 +498,7 @@
         "estado": "observacion",
         "reporte": "de cuidado",
         "tipo": "Urgencia",
-        "egresado": false,
+        "egresado": true,
         "operado": false,
         "fallecido": false,
         "pendienteOperar": false,
@@ -521,9 +521,17 @@
             "fecha": 1797812737810,
             "texto": "Localización: Polivalente C13 → Polivalente C15",
             "autor": "LuisDamar Martínez Hevia"
+          },
+          {
+            "id": "4f18f85e-0a87-43a1-94e2-d3bf747ac2f4",
+            "tipo": "cambio",
+            "fecha": 1797817565787,
+            "texto": "Paciente egresado / dado de alta",
+            "autor": "LuisDamar Martínez Hevia"
           }
         ],
-        "fotosCount": 0
+        "fotosCount": 0,
+        "fechaEgreso": 1797817565787
       },
       {
         "id": "1797811773997",
@@ -632,5 +640,5 @@
     ],
     "guardiaInicio": 1797525554111
   },
-  "actualizadoEn": 1797817562482
+  "actualizadoEn": 1797817566490
 }
