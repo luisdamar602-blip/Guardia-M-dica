@@ -576,19 +576,36 @@
         "diagnostico": "Escara sacra séptica",
         "sala": "3G",
         "estado": "ingreso_anterior",
-        "reporte": "de cuidado",
+        "reporte": "grave",
         "tipo": "Urgencia",
         "egresado": false,
-        "operado": false,
+        "operado": true,
         "fallecido": false,
-        "pendienteOperar": true,
-        "cirugiaRealizada": null,
-        "diagnosticoOperatorio": null,
+        "pendienteOperar": false,
+        "cirugiaRealizada": "Necrectomia",
+        "diagnosticoOperatorio": "Escara sacra séptica",
         "comentariosOperacion": null,
         "tareas": [],
         "comentarios": [],
-        "timeline": [],
-        "fotosCount": 0
+        "timeline": [
+          {
+            "id": "ec1a70ad-cd87-45a9-9f03-f6b35897bb29",
+            "tipo": "cambio",
+            "fecha": 1797859575004,
+            "texto": "Reporte cambiado: de cuidado → grave",
+            "autor": "LuisDamar Martínez Hevia"
+          },
+          {
+            "id": "1689cee2-c7cb-405a-bf69-c5725f3f6073",
+            "tipo": "operacion",
+            "fecha": 1797859575005,
+            "texto": "Operado: Necrectomia — Dx Op: Escara sacra séptica",
+            "autor": "LuisDamar Martínez Hevia"
+          }
+        ],
+        "fotosCount": 0,
+        "comentariosOperatorio": null,
+        "operadoFecha": 1797859574999
       },
       {
         "id": "1797853346053",
@@ -665,8 +682,11 @@
         "texto": "Paciente (3G, C3): Escara sacra séptica",
         "sala": "3G",
         "cama": "3",
-        "completado": false,
-        "pacienteId": "4652df4d-d521-49b2-9a94-37b3383d94da"
+        "completado": true,
+        "pacienteId": "4652df4d-d521-49b2-9a94-37b3383d94da",
+        "cirugiaRealizada": "Necrectomia",
+        "diagnosticoOperatorio": "Escara sacra séptica",
+        "comentariosOperatorio": null
       },
       {
         "id": "d5d705cf-079e-4402-9f4c-7a62f09241e2",
@@ -717,5 +737,5 @@
     ],
     "guardiaInicio": 1797525554111
   },
-  "actualizadoEn": 1797853346769
+  "actualizadoEn": 1797859575729
 }
