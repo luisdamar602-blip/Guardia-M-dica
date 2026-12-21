@@ -506,7 +506,14 @@
         "diagnosticoOperatorio": null,
         "comentariosOperacion": null,
         "tareas": [],
-        "comentarios": [],
+        "comentarios": [
+          {
+            "id": "b5435cf6-be70-4abf-8934-32d2f0f5da07",
+            "texto": "Se pasa a Medicina Interna",
+            "fecha": 1797817561776,
+            "autor": "LuisDamar Martínez Hevia"
+          }
+        ],
         "timeline": [
           {
             "id": "b7f06a76-7638-4603-907b-b7c43ce99eb4",
@@ -625,5 +632,5 @@
     ],
     "guardiaInicio": 1797525554111
   },
-  "actualizadoEn": 1797812738515
+  "actualizadoEn": 1797817562482
 }
