@@ -60,7 +60,14 @@
         "cirugiaRealizada": null,
         "diagnosticoOperatorio": null,
         "comentariosOperacion": null,
-        "tareas": [],
+        "tareas": [
+          {
+            "id": "f68a5a74-a297-4036-aa6b-313db77e1d5d",
+            "texto": "Pendiente a evolutivos",
+            "completado": false,
+            "autor": "Mandiel González"
+          }
+        ],
         "comentarios": [],
         "dosis": [],
         "timeline": [],
@@ -115,5 +122,5 @@
     "recados": [],
     "guardiaInicio": 1798114337773
   },
-  "actualizadoEn": 1798114654297
+  "actualizadoEn": 1798114666571
 }
