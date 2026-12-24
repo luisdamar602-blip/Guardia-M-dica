@@ -10,179 +10,193 @@
     "UCI-A",
     "UCI-B",
     "2O",
-    "3G",
-    "4H"
+    "3G"
   ],
   "data": {
     "_v": 10,
     "pacientes": [
       {
-        "id": "1798114356015",
-        "nombre": "Anónimo",
+        "id": "1796412613690",
+        "nombre": "Geiser",
         "historiaClinica": null,
-        "edad": null,
-        "sexo": null,
-        "cama": "5",
-        "diagnostico": "Colecistitis aguda",
-        "sala": "1B",
-        "estado": "ingreso_anterior",
+        "edad": 31,
+        "sexo": "M",
+        "cama": null,
+        "diagnostico": "Apendicitis aguda",
+        "sala": "SOP",
+        "estado": "ingresado",
         "reporte": "de cuidado",
         "tipo": "Urgencia",
         "egresado": false,
-        "operado": true,
+        "operado": false,
         "fallecido": false,
-        "pendienteOperar": false,
-        "cirugiaRealizada": "Colecistectomía",
-        "diagnosticoOperatorio": "Colecistitis aguda edematosa litiasica",
+        "pendienteOperar": true,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
         "comentariosOperacion": null,
         "tareas": [],
         "comentarios": [],
         "dosis": [],
+        "timeline": [],
+        "checklists": {},
+        "fotosCount": 0
+      },
+      {
+        "id": "1796412660296",
+        "nombre": "Anónimo",
+        "historiaClinica": null,
+        "edad": null,
+        "sexo": "F",
+        "cama": "6",
+        "diagnostico": "Apendicitis aguda",
+        "sala": "1B",
+        "estado": "ingresado",
+        "reporte": "de cuidado",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": true,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [],
+        "comentarios": [],
+        "dosis": [],
+        "timeline": [],
+        "checklists": {},
+        "fotosCount": 0
+      },
+      {
+        "id": "1796412735412",
+        "nombre": "Anónimo",
+        "historiaClinica": null,
+        "edad": null,
+        "sexo": "M",
+        "cama": null,
+        "diagnostico": "Obstrucción intestinal x brida",
+        "sala": "SOP",
+        "estado": "ingresado",
+        "reporte": "de cuidado",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": false,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [],
+        "comentarios": [
+          {
+            "id": "4fbc67f8-2144-4a01-8670-26d2c8eb0d1f",
+            "texto": "Lisis de brida",
+            "fecha": 1796412735413,
+            "autor": "Anónimo"
+          }
+        ],
+        "dosis": [],
         "timeline": [
           {
-            "id": "84da084f-11f2-47b2-b1e8-8082b9533284",
-            "tipo": "operacion",
-            "fecha": 1798129770860,
-            "texto": "Operado: Colecistectomía — Dx Op: Colecistitis aguda edematosa litiasica",
-            "autor": "Mandiel González"
+            "id": "d9bb6535-5298-4720-a639-08ff511f77c7",
+            "tipo": "cambio",
+            "fecha": 1796412750072,
+            "texto": "Movido de 1B a SOP",
+            "autor": "Anónimo"
           }
         ],
         "checklists": {},
-        "fotosCount": 0,
-        "comentariosOperatorio": null,
-        "operadoFecha": 1798129770857
+        "fotosCount": 0
       },
       {
-        "id": "1798114384235",
+        "id": "1796412778354",
         "nombre": "Anónimo",
         "historiaClinica": null,
         "edad": null,
         "sexo": null,
-        "cama": "9",
-        "diagnostico": "Hernia Ie Derecha atascada ",
+        "cama": null,
+        "diagnostico": "Apendicitis aguda",
+        "sala": "Polivalente",
+        "estado": "ingresado",
+        "reporte": "de cuidado",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": true,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [],
+        "comentarios": [],
+        "dosis": [],
+        "timeline": [],
+        "checklists": {},
+        "fotosCount": 0
+      },
+      {
+        "id": "1796412805248",
+        "nombre": "Anónimo",
+        "historiaClinica": null,
+        "edad": null,
+        "sexo": null,
+        "cama": null,
+        "diagnostico": "Dolor abdominal ",
         "sala": "Polivalente",
         "estado": "observacion",
         "reporte": "de cuidado",
         "tipo": "Urgencia",
-        "egresado": true,
+        "egresado": false,
         "operado": false,
         "fallecido": false,
         "pendienteOperar": false,
         "cirugiaRealizada": null,
         "diagnosticoOperatorio": null,
         "comentariosOperacion": null,
-        "tareas": [
-          {
-            "id": "f68a5a74-a297-4036-aa6b-313db77e1d5d",
-            "texto": "Pendiente a evolutivos",
-            "completado": false,
-            "autor": "Mandiel González"
-          }
-        ],
-        "comentarios": [
-          {
-            "id": "c5173591-e356-47a5-b8d0-b85d9c16ac3e",
-            "texto": "Pendiente a evolutivos",
-            "fecha": 1798114689955,
-            "autor": "Mandiel González"
-          }
-        ],
-        "dosis": [],
-        "timeline": [
-          {
-            "id": "b8066100-598e-41c5-936c-092a15aa85b9",
-            "tipo": "cambio",
-            "fecha": 1798118682612,
-            "texto": "Paciente egresado",
-            "autor": "Mandiel González"
-          }
-        ],
-        "checklists": {},
-        "fotosCount": 0
-      },
-      {
-        "id": "d918c797-27a1-4216-8dfc-a27a01dbe40d",
-        "nombre": "Paciente",
-        "historiaClinica": null,
-        "edad": null,
-        "sexo": null,
-        "cama": "1",
-        "diagnostico": "Escara sacra",
-        "sala": "UCI-B",
-        "estado": "ingreso_anterior",
-        "reporte": "de cuidado",
-        "tipo": "Urgencia",
-        "egresado": false,
-        "operado": false,
-        "fallecido": false,
-        "pendienteOperar": true,
-        "cirugiaRealizada": null,
-        "diagnosticoOperatorio": null,
-        "comentariosOperacion": null,
-        "tareas": [
-          {
-            "id": "3ed7451f-672c-461c-8b6a-7a242e98ec8d",
-            "texto": "Pendiente hemodialisis",
-            "completado": false,
-            "autor": "LuisDamar Martínez Hevia"
-          }
-        ],
-        "comentarios": [
-          {
-            "id": "4913498c-37c8-46e3-a48d-18ea4917bf17",
-            "texto": "Cura bajo anestesia",
-            "fecha": 1798114716109,
-            "autor": "Mandiel González"
-          }
-        ],
+        "tareas": [],
+        "comentarios": [],
         "dosis": [],
         "timeline": [],
         "checklists": {},
         "fotosCount": 0
       },
       {
-        "id": "1798122891406",
-        "nombre": "Manuel Arias Miniet",
+        "id": "1796412833448",
+        "nombre": "Anónimo",
         "historiaClinica": null,
-        "edad": 25,
-        "sexo": "M",
-        "cama": "17",
-        "diagnostico": "Absceso pilonidal",
-        "sala": "1A",
-        "estado": "ingresado",
-        "reporte": "de cuidado",
-        "tipo": "Urgencia",
-        "egresado": false,
-        "operado": false,
-        "fallecido": false,
-        "pendienteOperar": true,
-        "cirugiaRealizada": null,
-        "diagnosticoOperatorio": null,
-        "comentariosOperacion": null,
-        "tareas": [],
-        "comentarios": [],
-        "timeline": [
-          {
-            "id": "e947c4f6-73c6-4f6f-bfe0-1f51ee9e24dd",
-            "tipo": "cambio",
-            "fecha": 1798123817272,
-            "texto": "Localización: Cuerpo de Guardia → 1A C17",
-            "autor": "LuisDamar Martínez Hevia"
-          }
-        ],
-        "fotosCount": 0
-      },
-      {
-        "id": "1798122915741",
-        "nombre": "Walfrido Cepeda Torres",
-        "historiaClinica": null,
-        "edad": 81,
-        "sexo": "M",
-        "cama": "12",
-        "diagnostico": "Colangitis Aguda",
+        "edad": null,
+        "sexo": null,
+        "cama": null,
+        "diagnostico": "Hernia incisional",
         "sala": "Polivalente",
         "estado": "ingresado",
-        "reporte": "grave estable",
+        "reporte": "de cuidado",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": true,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [],
+        "comentarios": [],
+        "dosis": [],
+        "timeline": [],
+        "checklists": {},
+        "fotosCount": 0
+      },
+      {
+        "id": "1796412860365",
+        "nombre": "Anónimo",
+        "historiaClinica": null,
+        "edad": null,
+        "sexo": null,
+        "cama": null,
+        "diagnostico": "Síndrome pilórico",
+        "sala": "Polivalente",
+        "estado": "ingresado",
+        "reporte": "de cuidado",
         "tipo": "Urgencia",
         "egresado": false,
         "operado": false,
@@ -192,130 +206,49 @@
         "diagnosticoOperatorio": null,
         "comentariosOperacion": null,
         "tareas": [],
-        "comentarios": [
-          {
-            "id": "452d98f5-5a87-4868-8adb-4c5e70750cf2",
-            "texto": "CPRE con endoprotesis",
-            "fecha": 1798122936606,
-            "autor": "LuisDamar Martínez Hevia"
-          }
-        ],
-        "timeline": [
-          {
-            "id": "f0a3375e-a7f2-4ea8-a1b9-633b1c000548",
-            "tipo": "cambio",
-            "fecha": 1798123707092,
-            "texto": "Localización: Cuerpo de Guardia → Polivalente C12",
-            "autor": "LuisDamar Martínez Hevia"
-          }
-        ],
-        "fotosCount": 0
-      },
-      {
-        "id": "58932d67-9d3e-46cc-ac6c-2257670d7e85",
-        "nombre": "Paciente",
-        "historiaClinica": null,
-        "edad": null,
-        "sexo": null,
-        "cama": "21",
-        "diagnostico": "OIM x Tumor de Colon",
-        "sala": "4H",
-        "estado": "ingreso_anterior",
-        "reporte": "de cuidado",
-        "tipo": "Urgencia",
-        "egresado": false,
-        "operado": false,
-        "fallecido": false,
-        "pendienteOperar": true,
-        "cirugiaRealizada": null,
-        "diagnosticoOperatorio": null,
-        "comentariosOperacion": null,
-        "tareas": [],
         "comentarios": [],
+        "dosis": [],
         "timeline": [],
-        "fotosCount": 0
-      },
-      {
-        "id": "4342b3d3-6a72-4043-ab98-6072fe0803dd",
-        "nombre": "Paciente",
-        "historiaClinica": null,
-        "edad": null,
-        "sexo": null,
-        "cama": "33",
-        "diagnostico": "Disfagia mecánica por tumor de esofago",
-        "sala": "4H",
-        "estado": "ingreso_anterior",
-        "reporte": "de cuidado",
-        "tipo": "Urgencia",
-        "egresado": false,
-        "operado": false,
-        "fallecido": false,
-        "pendienteOperar": true,
-        "cirugiaRealizada": null,
-        "diagnosticoOperatorio": null,
-        "comentariosOperacion": null,
-        "tareas": [],
-        "comentarios": [],
-        "timeline": [],
+        "checklists": {},
         "fotosCount": 0
       }
     ],
     "pendientes": [
       {
-        "id": "64cc9f16-50e2-451c-b67f-e7636c28eaab",
-        "texto": "Anónimo - 1B (Cama 5): Colecistitis aguda",
+        "id": "42ae1108-8440-4bfd-93fa-1254c1896e53",
+        "texto": "Geiser - SOP (Sin cama): Apendicitis aguda",
+        "sala": "SOP",
+        "cama": null,
+        "completado": false,
+        "pacienteId": "1796412613690"
+      },
+      {
+        "id": "676ba9ac-0d4f-4972-b673-99bd95a1d5b7",
+        "texto": "Anónimo - 1B (Cama 6): Apendicitis aguda",
         "sala": "1B",
-        "cama": "5",
-        "completado": true,
-        "pacienteId": "1798114356015",
-        "cirugiaRealizada": "Colecistectomía",
-        "diagnosticoOperatorio": "Colecistitis aguda edematosa litiasica",
-        "comentariosOperatorio": null
+        "cama": "6",
+        "completado": false,
+        "pacienteId": "1796412660296"
       },
       {
-        "id": "0218561e-c145-4fc2-9648-2bf4ba40e966",
-        "texto": "Paciente (UCI-B, C1): Escara sacra",
-        "sala": "UCI-B",
-        "cama": "1",
+        "id": "7ab4cb43-0d0e-4311-bc7a-533233be8841",
+        "texto": "Anónimo - Polivalente (Sin cama): Apendicitis aguda",
+        "sala": "Polivalente",
+        "cama": null,
         "completado": false,
-        "pacienteId": "d918c797-27a1-4216-8dfc-a27a01dbe40d"
+        "pacienteId": "1796412778354"
       },
       {
-        "id": "674a306c-3626-46a7-8403-eb4baaf4fa13",
-        "texto": "Manuel Arias Miniet - 1A (Cama 17): Absceso pilonidal",
-        "sala": "1A",
-        "cama": "17",
+        "id": "a5bd6923-f6b6-4407-9701-c83a32a1d656",
+        "texto": "Anónimo - Polivalente (Sin cama): Hernia incisional",
+        "sala": "Polivalente",
+        "cama": null,
         "completado": false,
-        "pacienteId": "1798122891406"
-      },
-      {
-        "id": "c030e694-2ffa-4a40-9541-1b41a8d13782",
-        "texto": "Paciente (4H, C21): OIM x Tumor de Colon",
-        "sala": "4H",
-        "cama": "21",
-        "completado": false,
-        "pacienteId": "58932d67-9d3e-46cc-ac6c-2257670d7e85"
-      },
-      {
-        "id": "38af2b3a-ff08-4512-b61f-c00a08583cab",
-        "texto": "Paciente (4H, C33): Disfagia mecánica por tumor de esofago",
-        "sala": "4H",
-        "cama": "33",
-        "completado": false,
-        "pacienteId": "4342b3d3-6a72-4043-ab98-6072fe0803dd"
+        "pacienteId": "1796412833448"
       }
     ],
-    "recados": [
-      {
-        "id": "52d6305a-d15c-45fd-a576-db173b991e93",
-        "texto": "4H - 21 OIM x Tumor de Colon",
-        "conducta": "",
-        "completado": false,
-        "fecha": 1798124543221,
-        "autor": "LuisDamar Martínez Hevia"
-      }
-    ],
-    "guardiaInicio": 1798114337773
+    "recados": [],
+    "guardiaInicio": 1796260084921
   },
-  "actualizadoEn": 1798129771563
+  "actualizadoEn": 1798134082871
 }
