@@ -1,5 +1,5 @@
 {
-  "_v": 10,
+  "_v": 8,
   "salas": [
     "Cuerpo de Guardia",
     "Polivalente",
@@ -14,7 +14,7 @@
     "4H"
   ],
   "data": {
-    "_v": 10,
+    "_v": 8,
     "pacientes": [
       {
         "id": "1798132444062",
@@ -198,7 +198,7 @@
         "historiaClinica": null,
         "edad": null,
         "sexo": null,
-        "cama": null,
+        "cama": "1",
         "diagnostico": "OIM x Tumor de colon",
         "sala": "1B",
         "estado": "ingresado",
@@ -214,7 +214,9 @@
         "tareas": [],
         "comentarios": [],
         "timeline": [],
-        "fotosCount": 0
+        "fotosCount": 0,
+        "dosis": [],
+        "checklists": {}
       }
     ],
     "pendientes": [
@@ -265,5 +267,5 @@
     "recados": [],
     "guardiaInicio": 1798132405522
   },
-  "actualizadoEn": 1798135469952
+  "actualizadoEn": 1798139550713
 }
