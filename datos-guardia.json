@@ -1,5 +1,5 @@
 {
-  "_v": 8,
+  "_v": 10,
   "salas": [
     "Cuerpo de Guardia",
     "Polivalente",
@@ -13,7 +13,7 @@
     "3G"
   ],
   "data": {
-    "_v": 8,
+    "_v": 10,
     "pacientes": [
       {
         "id": "1798114356015",
@@ -121,6 +121,30 @@
         "timeline": [],
         "checklists": {},
         "fotosCount": 0
+      },
+      {
+        "id": "1798122891406",
+        "nombre": "Anónimo",
+        "historiaClinica": null,
+        "edad": null,
+        "sexo": null,
+        "cama": null,
+        "diagnostico": "Absceso pilonidal",
+        "sala": "Cuerpo de Guardia",
+        "estado": "ingresado",
+        "reporte": "de cuidado",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": true,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [],
+        "comentarios": [],
+        "timeline": [],
+        "fotosCount": 0
       }
     ],
     "pendientes": [
@@ -139,10 +163,18 @@
         "cama": "1",
         "completado": false,
         "pacienteId": "d918c797-27a1-4216-8dfc-a27a01dbe40d"
+      },
+      {
+        "id": "674a306c-3626-46a7-8403-eb4baaf4fa13",
+        "texto": "Anónimo - Cuerpo de Guardia (Sin cama): Absceso pilonidal",
+        "sala": "Cuerpo de Guardia",
+        "cama": null,
+        "completado": false,
+        "pacienteId": "1798122891406"
       }
     ],
     "recados": [],
     "guardiaInicio": 1798114337773
   },
-  "actualizadoEn": 1798118683328
+  "actualizadoEn": 1798122892113
 }
