@@ -14,10 +14,46 @@
   ],
   "data": {
     "_v": 8,
-    "pacientes": [],
-    "pendientes": [],
+    "pacientes": [
+      {
+        "id": "1798114356015",
+        "nombre": "Anónimo",
+        "historiaClinica": null,
+        "edad": null,
+        "sexo": null,
+        "cama": "5",
+        "diagnostico": "Colecistitis aguda",
+        "sala": "1B",
+        "estado": "ingreso_anterior",
+        "reporte": "de cuidado",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": true,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [],
+        "comentarios": [],
+        "dosis": [],
+        "timeline": [],
+        "checklists": {},
+        "fotosCount": 0
+      }
+    ],
+    "pendientes": [
+      {
+        "id": "64cc9f16-50e2-451c-b67f-e7636c28eaab",
+        "texto": "Anónimo - 1B (Cama 5): Colecistitis aguda",
+        "sala": "1B",
+        "cama": "5",
+        "completado": false,
+        "pacienteId": "1798114356015"
+      }
+    ],
     "recados": [],
     "guardiaInicio": 1798114337773
   },
-  "actualizadoEn": 1798114339450
+  "actualizadoEn": 1798114356719
 }
