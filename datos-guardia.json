@@ -1,5 +1,5 @@
 {
-  "_v": 8,
+  "_v": 10,
   "salas": [
     "Cuerpo de Guardia",
     "Polivalente",
@@ -14,7 +14,7 @@
     "4H"
   ],
   "data": {
-    "_v": 8,
+    "_v": 10,
     "pacientes": [
       {
         "id": "1798132444062",
@@ -129,6 +129,94 @@
         "timeline": [],
         "checklists": {},
         "fotosCount": 0
+      },
+      {
+        "id": "1798132818859",
+        "nombre": "Anónimo",
+        "historiaClinica": null,
+        "edad": null,
+        "sexo": null,
+        "cama": "12",
+        "diagnostico": "Colangitis aguda",
+        "sala": "Polivalente",
+        "estado": "ingresado",
+        "reporte": "grave estable",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": true,
+        "fallecido": false,
+        "pendienteOperar": false,
+        "cirugiaRealizada": "CPRE",
+        "diagnosticoOperatorio": ".",
+        "comentariosOperacion": null,
+        "tareas": [],
+        "comentarios": [],
+        "dosis": [],
+        "timeline": [
+          {
+            "id": "90eec60e-70d6-46b9-976a-2e1d27b46d03",
+            "tipo": "operacion",
+            "fecha": 1798132888599,
+            "texto": "Operado: CPRE — Dx Op: .",
+            "autor": "Mandiel González"
+          }
+        ],
+        "checklists": {},
+        "fotosCount": 0,
+        "comentariosOperatorio": null,
+        "operadoFecha": 1798132888599
+      },
+      {
+        "id": "1798132858862",
+        "nombre": "Anónimo",
+        "historiaClinica": null,
+        "edad": null,
+        "sexo": null,
+        "cama": "5",
+        "diagnostico": "Hernia Ie Derecha atascada ",
+        "sala": "Polivalente",
+        "estado": "ingresado",
+        "reporte": "de cuidado",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": true,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [],
+        "comentarios": [],
+        "dosis": [],
+        "timeline": [],
+        "checklists": {},
+        "fotosCount": 0
+      },
+      {
+        "id": "1798132968574",
+        "nombre": "Anónimo",
+        "historiaClinica": null,
+        "edad": null,
+        "sexo": null,
+        "cama": "17",
+        "diagnostico": "Absceso pilomidal ",
+        "sala": "1A",
+        "estado": "ingresado",
+        "reporte": "de cuidado",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": true,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [],
+        "comentarios": [],
+        "dosis": [],
+        "timeline": [],
+        "checklists": {},
+        "fotosCount": 0
       }
     ],
     "pendientes": [
@@ -166,10 +254,26 @@
         "cama": "1",
         "completado": false,
         "pacienteId": "d4b52bfd-2161-4918-942e-e1be69141f25"
+      },
+      {
+        "id": "341f05fa-5b36-403d-9e52-48ff8f8fd2e8",
+        "texto": "Anónimo - Polivalente (Cama 5): Hernia Ie Derecha atascada ",
+        "sala": "Polivalente",
+        "cama": "5",
+        "completado": false,
+        "pacienteId": "1798132858862"
+      },
+      {
+        "id": "0ccd9e2d-e496-421e-8953-928641e683df",
+        "texto": "Anónimo - 1A (Cama 17): Absceso pilomidal ",
+        "sala": "1A",
+        "cama": "17",
+        "completado": false,
+        "pacienteId": "1798132968574"
       }
     ],
     "recados": [],
     "guardiaInicio": 1798132405522
   },
-  "actualizadoEn": 1798132579532
+  "actualizadoEn": 1798134979988
 }
