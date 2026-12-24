@@ -148,10 +148,10 @@
       },
       {
         "id": "1798122915741",
-        "nombre": "Anónimo",
+        "nombre": "Walfrido Cepeda Torres",
         "historiaClinica": null,
-        "edad": null,
-        "sexo": null,
+        "edad": 81,
+        "sexo": "M",
         "cama": null,
         "diagnostico": "Colangitis Aguda",
         "sala": "Cuerpo de Guardia",
@@ -207,5 +207,5 @@
     "recados": [],
     "guardiaInicio": 1798114337773
   },
-  "actualizadoEn": 1798122937312
+  "actualizadoEn": 1798123700111
 }
