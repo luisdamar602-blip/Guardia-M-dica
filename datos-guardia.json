@@ -224,6 +224,30 @@
         "comentarios": [],
         "timeline": [],
         "fotosCount": 0
+      },
+      {
+        "id": "4342b3d3-6a72-4043-ab98-6072fe0803dd",
+        "nombre": "Paciente",
+        "historiaClinica": null,
+        "edad": null,
+        "sexo": null,
+        "cama": "33",
+        "diagnostico": "Disfagia mecánica por tumor de esofago",
+        "sala": "4H",
+        "estado": "ingreso_anterior",
+        "reporte": "de cuidado",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": true,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [],
+        "comentarios": [],
+        "timeline": [],
+        "fotosCount": 0
       }
     ],
     "pendientes": [
@@ -258,6 +282,14 @@
         "cama": "21",
         "completado": false,
         "pacienteId": "58932d67-9d3e-46cc-ac6c-2257670d7e85"
+      },
+      {
+        "id": "38af2b3a-ff08-4512-b61f-c00a08583cab",
+        "texto": "Paciente (4H, C33): Disfagia mecánica por tumor de esofago",
+        "sala": "4H",
+        "cama": "33",
+        "completado": false,
+        "pacienteId": "4342b3d3-6a72-4043-ab98-6072fe0803dd"
       }
     ],
     "recados": [
@@ -272,5 +304,5 @@
     ],
     "guardiaInicio": 1798114337773
   },
-  "actualizadoEn": 1798127955914
+  "actualizadoEn": 1798127978925
 }
