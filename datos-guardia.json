@@ -227,8 +227,17 @@
         "pacienteId": "1798122891406"
       }
     ],
-    "recados": [],
+    "recados": [
+      {
+        "id": "52d6305a-d15c-45fd-a576-db173b991e93",
+        "texto": "4H - 21 OIM x Tumor de Colon",
+        "conducta": "",
+        "completado": false,
+        "fecha": 1798124543221,
+        "autor": "LuisDamar Martínez Hevia"
+      }
+    ],
     "guardiaInicio": 1798114337773
   },
-  "actualizadoEn": 1798123861832
+  "actualizadoEn": 1798124543928
 }
