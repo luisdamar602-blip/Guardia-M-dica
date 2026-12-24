@@ -103,6 +103,32 @@
         "timeline": [],
         "checklists": {},
         "fotosCount": 0
+      },
+      {
+        "id": "d4b52bfd-2161-4918-942e-e1be69141f25",
+        "nombre": "Paciente",
+        "historiaClinica": null,
+        "edad": null,
+        "sexo": null,
+        "cama": "1",
+        "diagnostico": "Escara sacra",
+        "sala": "UCI-B",
+        "estado": "ingreso_anterior",
+        "reporte": "de cuidado",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": true,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [],
+        "comentarios": [],
+        "dosis": [],
+        "timeline": [],
+        "checklists": {},
+        "fotosCount": 0
       }
     ],
     "pendientes": [
@@ -132,10 +158,18 @@
         "cama": "33",
         "completado": false,
         "pacienteId": "84b6e4b3-19d8-4ede-b429-ce70ba98e2bb"
+      },
+      {
+        "id": "7b8d81be-06a2-4a0c-9b96-1f349e1ca5fc",
+        "texto": "Paciente (UCI-B, C1): Escara sacra",
+        "sala": "UCI-B",
+        "cama": "1",
+        "completado": false,
+        "pacienteId": "d4b52bfd-2161-4918-942e-e1be69141f25"
       }
     ],
     "recados": [],
     "guardiaInicio": 1798132405522
   },
-  "actualizadoEn": 1798132541279
+  "actualizadoEn": 1798132579532
 }
