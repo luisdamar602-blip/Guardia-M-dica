@@ -152,9 +152,9 @@
         "historiaClinica": null,
         "edad": 81,
         "sexo": "M",
-        "cama": null,
+        "cama": "12",
         "diagnostico": "Colangitis Aguda",
-        "sala": "Cuerpo de Guardia",
+        "sala": "Polivalente",
         "estado": "ingresado",
         "reporte": "grave estable",
         "tipo": "Urgencia",
@@ -174,7 +174,15 @@
             "autor": "LuisDamar Martínez Hevia"
           }
         ],
-        "timeline": [],
+        "timeline": [
+          {
+            "id": "f0a3375e-a7f2-4ea8-a1b9-633b1c000548",
+            "tipo": "cambio",
+            "fecha": 1798123707092,
+            "texto": "Localización: Cuerpo de Guardia → Polivalente C12",
+            "autor": "LuisDamar Martínez Hevia"
+          }
+        ],
         "fotosCount": 0
       }
     ],
@@ -207,5 +215,5 @@
     "recados": [],
     "guardiaInicio": 1798114337773
   },
-  "actualizadoEn": 1798123700111
+  "actualizadoEn": 1798123707796
 }
