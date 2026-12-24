@@ -10,7 +10,8 @@
     "UCI-A",
     "UCI-B",
     "2O",
-    "3G"
+    "3G",
+    "4H"
   ],
   "data": {
     "_v": 8,
@@ -68,5 +69,5 @@
     "recados": [],
     "guardiaInicio": 1798132405522
   },
-  "actualizadoEn": 1798132469166
+  "actualizadoEn": 1798132493816
 }
