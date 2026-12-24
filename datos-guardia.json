@@ -200,6 +200,30 @@
           }
         ],
         "fotosCount": 0
+      },
+      {
+        "id": "58932d67-9d3e-46cc-ac6c-2257670d7e85",
+        "nombre": "Paciente",
+        "historiaClinica": null,
+        "edad": null,
+        "sexo": null,
+        "cama": "21",
+        "diagnostico": "OIM x Tumor de Colon",
+        "sala": "4H",
+        "estado": "ingreso_anterior",
+        "reporte": "de cuidado",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": true,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [],
+        "comentarios": [],
+        "timeline": [],
+        "fotosCount": 0
       }
     ],
     "pendientes": [
@@ -226,6 +250,14 @@
         "cama": "17",
         "completado": false,
         "pacienteId": "1798122891406"
+      },
+      {
+        "id": "c030e694-2ffa-4a40-9541-1b41a8d13782",
+        "texto": "Paciente (4H, C21): OIM x Tumor de Colon",
+        "sala": "4H",
+        "cama": "21",
+        "completado": false,
+        "pacienteId": "58932d67-9d3e-46cc-ac6c-2257670d7e85"
       }
     ],
     "recados": [
@@ -240,5 +272,5 @@
     ],
     "guardiaInicio": 1798114337773
   },
-  "actualizadoEn": 1798127937562
+  "actualizadoEn": 1798127955914
 }
