@@ -51,6 +51,32 @@
         "fotosCount": 0,
         "comentariosOperatorio": null,
         "operadoFecha": 1798132468462
+      },
+      {
+        "id": "d49913f3-cc96-46cb-9c0d-f18cf2f67a1f",
+        "nombre": "Paciente",
+        "historiaClinica": null,
+        "edad": null,
+        "sexo": null,
+        "cama": "21",
+        "diagnostico": "OIM x tumor de colon",
+        "sala": "4H",
+        "estado": "ingreso_anterior",
+        "reporte": "de cuidado",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": true,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [],
+        "comentarios": [],
+        "dosis": [],
+        "timeline": [],
+        "checklists": {},
+        "fotosCount": 0
       }
     ],
     "pendientes": [
@@ -64,10 +90,18 @@
         "cirugiaRealizada": "Colecistectomía",
         "diagnosticoOperatorio": "Edematosa litiasica",
         "comentariosOperatorio": null
+      },
+      {
+        "id": "05ae4cff-e33c-4419-ab94-dce97bd829c0",
+        "texto": "Paciente (4H, C21): OIM x tumor de colon",
+        "sala": "4H",
+        "cama": "21",
+        "completado": false,
+        "pacienteId": "d49913f3-cc96-46cb-9c0d-f18cf2f67a1f"
       }
     ],
     "recados": [],
     "guardiaInicio": 1798132405522
   },
-  "actualizadoEn": 1798132493816
+  "actualizadoEn": 1798132519325
 }
