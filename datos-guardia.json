@@ -128,9 +128,9 @@
         "historiaClinica": null,
         "edad": 25,
         "sexo": "M",
-        "cama": null,
+        "cama": "17",
         "diagnostico": "Absceso pilonidal",
-        "sala": "Cuerpo de Guardia",
+        "sala": "1A",
         "estado": "ingresado",
         "reporte": "de cuidado",
         "tipo": "Urgencia",
@@ -143,7 +143,15 @@
         "comentariosOperacion": null,
         "tareas": [],
         "comentarios": [],
-        "timeline": [],
+        "timeline": [
+          {
+            "id": "e947c4f6-73c6-4f6f-bfe0-1f51ee9e24dd",
+            "tipo": "cambio",
+            "fecha": 1798123817272,
+            "texto": "Localización: Cuerpo de Guardia → 1A C17",
+            "autor": "LuisDamar Martínez Hevia"
+          }
+        ],
         "fotosCount": 0
       },
       {
@@ -205,9 +213,9 @@
       },
       {
         "id": "674a306c-3626-46a7-8403-eb4baaf4fa13",
-        "texto": "Manuel Arias Miniet - Cuerpo de Guardia (Sin cama): Absceso pilonidal",
-        "sala": "Cuerpo de Guardia",
-        "cama": null,
+        "texto": "Manuel Arias Miniet - 1A (Cama 17): Absceso pilonidal",
+        "sala": "1A",
+        "cama": "17",
         "completado": false,
         "pacienteId": "1798122891406"
       }
@@ -215,5 +223,5 @@
     "recados": [],
     "guardiaInicio": 1798114337773
   },
-  "actualizadoEn": 1798123806514
+  "actualizadoEn": 1798123817975
 }
