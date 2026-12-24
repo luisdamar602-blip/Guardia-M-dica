@@ -124,10 +124,10 @@
       },
       {
         "id": "1798122891406",
-        "nombre": "Anónimo",
+        "nombre": "Manuel Arias Miniet",
         "historiaClinica": null,
-        "edad": null,
-        "sexo": null,
+        "edad": 25,
+        "sexo": "M",
         "cama": null,
         "diagnostico": "Absceso pilonidal",
         "sala": "Cuerpo de Guardia",
@@ -205,7 +205,7 @@
       },
       {
         "id": "674a306c-3626-46a7-8403-eb4baaf4fa13",
-        "texto": "Anónimo - Cuerpo de Guardia (Sin cama): Absceso pilonidal",
+        "texto": "Manuel Arias Miniet - Cuerpo de Guardia (Sin cama): Absceso pilonidal",
         "sala": "Cuerpo de Guardia",
         "cama": null,
         "completado": false,
@@ -215,5 +215,5 @@
     "recados": [],
     "guardiaInicio": 1798114337773
   },
-  "actualizadoEn": 1798123707796
+  "actualizadoEn": 1798123806514
 }
