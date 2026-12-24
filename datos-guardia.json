@@ -101,7 +101,14 @@
         "diagnosticoOperatorio": null,
         "comentariosOperacion": null,
         "tareas": [],
-        "comentarios": [],
+        "comentarios": [
+          {
+            "id": "4913498c-37c8-46e3-a48d-18ea4917bf17",
+            "texto": "Cura bajo anestesia",
+            "fecha": 1798114716109,
+            "autor": "Mandiel González"
+          }
+        ],
         "dosis": [],
         "timeline": [],
         "checklists": {},
@@ -129,5 +136,5 @@
     "recados": [],
     "guardiaInicio": 1798114337773
   },
-  "actualizadoEn": 1798114690659
+  "actualizadoEn": 1798114716812
 }
