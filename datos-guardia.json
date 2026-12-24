@@ -68,7 +68,14 @@
             "autor": "Mandiel González"
           }
         ],
-        "comentarios": [],
+        "comentarios": [
+          {
+            "id": "c5173591-e356-47a5-b8d0-b85d9c16ac3e",
+            "texto": "Pendiente a evolutivos",
+            "fecha": 1798114689955,
+            "autor": "Mandiel González"
+          }
+        ],
         "dosis": [],
         "timeline": [],
         "checklists": {},
@@ -122,5 +129,5 @@
     "recados": [],
     "guardiaInicio": 1798114337773
   },
-  "actualizadoEn": 1798114666571
+  "actualizadoEn": 1798114690659
 }
