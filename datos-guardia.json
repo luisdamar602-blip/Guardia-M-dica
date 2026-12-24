@@ -166,7 +166,14 @@
         "diagnosticoOperatorio": null,
         "comentariosOperacion": null,
         "tareas": [],
-        "comentarios": [],
+        "comentarios": [
+          {
+            "id": "452d98f5-5a87-4868-8adb-4c5e70750cf2",
+            "texto": "CPRE con endoprotesis",
+            "fecha": 1798122936606,
+            "autor": "LuisDamar Martínez Hevia"
+          }
+        ],
         "timeline": [],
         "fotosCount": 0
       }
@@ -200,5 +207,5 @@
     "recados": [],
     "guardiaInicio": 1798114337773
   },
-  "actualizadoEn": 1798122916444
+  "actualizadoEn": 1798122937312
 }
