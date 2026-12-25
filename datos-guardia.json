@@ -120,9 +120,9 @@
         "historiaClinica": null,
         "edad": null,
         "sexo": null,
-        "cama": "12",
+        "cama": null,
         "diagnostico": "Colangitis aguda",
-        "sala": "Polivalente",
+        "sala": "1A",
         "estado": "ingresado",
         "reporte": "grave estable",
         "tipo": "Urgencia",
@@ -142,6 +142,13 @@
             "tipo": "operacion",
             "fecha": 1798132888599,
             "texto": "Operado: CPRE — Dx Op: .",
+            "autor": "Mandiel González"
+          },
+          {
+            "id": "a4e0941c-cee4-4f58-b67a-21c6826fca54",
+            "tipo": "cambio",
+            "fecha": 1798157036047,
+            "texto": "Movido de Polivalente a 1A",
             "autor": "Mandiel González"
           }
         ],
@@ -355,5 +362,5 @@
     "recados": [],
     "guardiaInicio": 1798132405522
   },
-  "actualizadoEn": 1798157028554
+  "actualizadoEn": 1798157036749
 }
