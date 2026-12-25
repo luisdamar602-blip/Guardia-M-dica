@@ -254,9 +254,9 @@
         "historiaClinica": null,
         "edad": null,
         "sexo": null,
-        "cama": "11",
+        "cama": null,
         "diagnostico": "Apendicitis aguda",
-        "sala": "Polivalente",
+        "sala": "SOP",
         "estado": "ingresado",
         "reporte": "de cuidado",
         "tipo": "Urgencia",
@@ -270,7 +270,15 @@
         "tareas": [],
         "comentarios": [],
         "dosis": [],
-        "timeline": [],
+        "timeline": [
+          {
+            "id": "19bcea90-ec2a-47b7-9f93-e52104a85efb",
+            "tipo": "cambio",
+            "fecha": 1798157012585,
+            "texto": "Movido de Polivalente a SOP",
+            "autor": "Mandiel González"
+          }
+        ],
         "checklists": {},
         "fotosCount": 0
       }
@@ -330,9 +338,9 @@
       },
       {
         "id": "0106d452-3d46-4eae-9486-4184edce7837",
-        "texto": "Anónimo - Polivalente (Cama 11): Apendicitis aguda",
-        "sala": "Polivalente",
-        "cama": "11",
+        "texto": "Anónimo - SOP (Sin cama): Apendicitis aguda",
+        "sala": "SOP",
+        "cama": null,
         "completado": false,
         "pacienteId": "1798154093502"
       }
@@ -340,5 +348,5 @@
     "recados": [],
     "guardiaInicio": 1798132405522
   },
-  "actualizadoEn": 1798154164110
+  "actualizadoEn": 1798157013297
 }
