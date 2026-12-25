@@ -65,18 +65,28 @@
         "reporte": "de cuidado",
         "tipo": "Urgencia",
         "egresado": false,
-        "operado": false,
+        "operado": true,
         "fallecido": false,
-        "pendienteOperar": true,
-        "cirugiaRealizada": null,
-        "diagnosticoOperatorio": null,
+        "pendienteOperar": false,
+        "cirugiaRealizada": "Gastrostomia para alimentar",
+        "diagnosticoOperatorio": "Disfagia funcional",
         "comentariosOperacion": null,
         "tareas": [],
         "comentarios": [],
         "dosis": [],
-        "timeline": [],
+        "timeline": [
+          {
+            "id": "d44b252f-c83d-4007-9670-c3b73ac27e4c",
+            "tipo": "operacion",
+            "fecha": 1798154121158,
+            "texto": "Operado: Gastrostomia para alimentar — Dx Op: Disfagia funcional",
+            "autor": "Mandiel González"
+          }
+        ],
         "checklists": {},
-        "fotosCount": 0
+        "fotosCount": 0,
+        "comentariosOperatorio": null,
+        "operadoFecha": 1798154121157
       },
       {
         "id": "d4b52bfd-2161-4918-942e-e1be69141f25",
@@ -153,18 +163,28 @@
         "reporte": "de cuidado",
         "tipo": "Urgencia",
         "egresado": false,
-        "operado": false,
+        "operado": true,
         "fallecido": false,
-        "pendienteOperar": true,
-        "cirugiaRealizada": null,
-        "diagnosticoOperatorio": null,
+        "pendienteOperar": false,
+        "cirugiaRealizada": "Hernioplastia",
+        "diagnosticoOperatorio": "Confirmado",
         "comentariosOperacion": null,
         "tareas": [],
         "comentarios": [],
         "dosis": [],
-        "timeline": [],
+        "timeline": [
+          {
+            "id": "f9a925d3-fab6-403a-9939-898592773755",
+            "tipo": "operacion",
+            "fecha": 1798154138258,
+            "texto": "Operado: Hernioplastia — Dx Op: Confirmado",
+            "autor": "Mandiel González"
+          }
+        ],
         "checklists": {},
-        "fotosCount": 0
+        "fotosCount": 0,
+        "comentariosOperatorio": null,
+        "operadoFecha": 1798154138258
       },
       {
         "id": "1798132968574",
@@ -179,18 +199,28 @@
         "reporte": "de cuidado",
         "tipo": "Urgencia",
         "egresado": false,
-        "operado": false,
+        "operado": true,
         "fallecido": false,
-        "pendienteOperar": true,
-        "cirugiaRealizada": null,
-        "diagnosticoOperatorio": null,
+        "pendienteOperar": false,
+        "cirugiaRealizada": "Resección en bloque",
+        "diagnosticoOperatorio": "Confirmado",
         "comentariosOperacion": null,
         "tareas": [],
         "comentarios": [],
         "dosis": [],
-        "timeline": [],
+        "timeline": [
+          {
+            "id": "7f8902a7-eff3-4be7-a949-92ee22ed5341",
+            "tipo": "operacion",
+            "fecha": 1798154163407,
+            "texto": "Operado: Resección en bloque — Dx Op: Confirmado",
+            "autor": "Mandiel González"
+          }
+        ],
         "checklists": {},
-        "fotosCount": 0
+        "fotosCount": 0,
+        "comentariosOperatorio": null,
+        "operadoFecha": 1798154163407
       },
       {
         "id": "1798135469251",
@@ -217,6 +247,32 @@
         "fotosCount": 0,
         "dosis": [],
         "checklists": {}
+      },
+      {
+        "id": "1798154093502",
+        "nombre": "Anónimo",
+        "historiaClinica": null,
+        "edad": null,
+        "sexo": null,
+        "cama": "11",
+        "diagnostico": "Apendicitis aguda",
+        "sala": "Polivalente",
+        "estado": "ingresado",
+        "reporte": "de cuidado",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": true,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [],
+        "comentarios": [],
+        "dosis": [],
+        "timeline": [],
+        "checklists": {},
+        "fotosCount": 0
       }
     ],
     "pendientes": [
@@ -236,8 +292,11 @@
         "texto": "Paciente (4H, C33): Disfagia funcional para gastrostomia",
         "sala": "4H",
         "cama": "33",
-        "completado": false,
-        "pacienteId": "84b6e4b3-19d8-4ede-b429-ce70ba98e2bb"
+        "completado": true,
+        "pacienteId": "84b6e4b3-19d8-4ede-b429-ce70ba98e2bb",
+        "cirugiaRealizada": "Gastrostomia para alimentar",
+        "diagnosticoOperatorio": "Disfagia funcional",
+        "comentariosOperatorio": null
       },
       {
         "id": "7b8d81be-06a2-4a0c-9b96-1f349e1ca5fc",
@@ -252,20 +311,34 @@
         "texto": "Anónimo - Polivalente (Cama 5): Hernia Ie Derecha atascada ",
         "sala": "Polivalente",
         "cama": "5",
-        "completado": false,
-        "pacienteId": "1798132858862"
+        "completado": true,
+        "pacienteId": "1798132858862",
+        "cirugiaRealizada": "Hernioplastia",
+        "diagnosticoOperatorio": "Confirmado",
+        "comentariosOperatorio": null
       },
       {
         "id": "0ccd9e2d-e496-421e-8953-928641e683df",
         "texto": "Anónimo - 1A (Cama 17): Absceso pilomidal ",
         "sala": "1A",
         "cama": "17",
+        "completado": true,
+        "pacienteId": "1798132968574",
+        "cirugiaRealizada": "Resección en bloque",
+        "diagnosticoOperatorio": "Confirmado",
+        "comentariosOperatorio": null
+      },
+      {
+        "id": "0106d452-3d46-4eae-9486-4184edce7837",
+        "texto": "Anónimo - Polivalente (Cama 11): Apendicitis aguda",
+        "sala": "Polivalente",
+        "cama": "11",
         "completado": false,
-        "pacienteId": "1798132968574"
+        "pacienteId": "1798154093502"
       }
     ],
     "recados": [],
     "guardiaInicio": 1798132405522
   },
-  "actualizadoEn": 1798139550713
+  "actualizadoEn": 1798154164110
 }
