@@ -158,7 +158,7 @@
         "sexo": null,
         "cama": "5",
         "diagnostico": "Hernia Ie Derecha atascada ",
-        "sala": "Polivalente",
+        "sala": "1A",
         "estado": "ingresado",
         "reporte": "de cuidado",
         "tipo": "Urgencia",
@@ -178,6 +178,13 @@
             "tipo": "operacion",
             "fecha": 1798154138258,
             "texto": "Operado: Hernioplastia — Dx Op: Confirmado",
+            "autor": "Mandiel González"
+          },
+          {
+            "id": "5234d77c-efa4-4d78-b304-b702b0a518d8",
+            "tipo": "cambio",
+            "fecha": 1798157027852,
+            "texto": "Movido de Polivalente a 1A",
             "autor": "Mandiel González"
           }
         ],
@@ -348,5 +355,5 @@
     "recados": [],
     "guardiaInicio": 1798132405522
   },
-  "actualizadoEn": 1798157013297
+  "actualizadoEn": 1798157028554
 }
