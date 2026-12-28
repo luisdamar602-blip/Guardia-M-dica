@@ -1,5 +1,5 @@
 {
-  "_v": 8,
+  "_v": 10,
   "salas": [
     "Cuerpo de Guardia",
     "Polivalente",
@@ -13,7 +13,7 @@
     "3G"
   ],
   "data": {
-    "_v": 8,
+    "_v": 10,
     "pacientes": [
       {
         "id": "1798460614202",
@@ -252,6 +252,30 @@
         "timeline": [],
         "checklists": {},
         "fotosCount": 0
+      },
+      {
+        "id": "1798481190018",
+        "nombre": "Anónimo",
+        "historiaClinica": null,
+        "edad": null,
+        "sexo": null,
+        "cama": "7",
+        "diagnostico": "OIM x Bridas",
+        "sala": "Polivalente",
+        "estado": "ingresado",
+        "reporte": "de cuidado",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": false,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [],
+        "comentarios": [],
+        "timeline": [],
+        "fotosCount": 0
       }
     ],
     "pendientes": [
@@ -286,5 +310,5 @@
     "recados": [],
     "guardiaInicio": 1798249368031
   },
-  "actualizadoEn": 1798476961532
+  "actualizadoEn": 1798481190726
 }
