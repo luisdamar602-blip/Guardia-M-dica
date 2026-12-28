@@ -114,7 +114,7 @@
         "egresado": false,
         "operado": false,
         "fallecido": false,
-        "pendienteOperar": true,
+        "pendienteOperar": false,
         "cirugiaRealizada": null,
         "diagnosticoOperatorio": null,
         "comentariosOperacion": null,
@@ -218,6 +218,32 @@
         ],
         "checklists": {},
         "fotosCount": 0
+      },
+      {
+        "id": "1798476948917",
+        "nombre": "Anónimo",
+        "historiaClinica": null,
+        "edad": null,
+        "sexo": null,
+        "cama": "1",
+        "diagnostico": "DA",
+        "sala": "UCI-E",
+        "estado": "observacion",
+        "reporte": "grave",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": false,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [],
+        "comentarios": [],
+        "dosis": [],
+        "timeline": [],
+        "checklists": {},
+        "fotosCount": 0
       }
     ],
     "pendientes": [
@@ -231,14 +257,6 @@
         "cirugiaRealizada": "Colecistectomía",
         "diagnosticoOperatorio": "Edematosa litiasica",
         "comentariosOperatorio": null
-      },
-      {
-        "id": "e74fafe9-406c-489e-b2cb-0421abbc7707",
-        "texto": "Paciente (UCI-B, C1): Escara",
-        "sala": "UCI-B",
-        "cama": "1",
-        "completado": false,
-        "pacienteId": "688dab88-24d8-4d8f-8d19-4417d210c30d"
       },
       {
         "id": "4319ef12-7a5d-418e-9df3-0c030e9d38d8",
@@ -260,5 +278,5 @@
     "recados": [],
     "guardiaInicio": 1798249368031
   },
-  "actualizadoEn": 1798476909793
+  "actualizadoEn": 1798476949620
 }
