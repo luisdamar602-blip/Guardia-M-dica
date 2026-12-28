@@ -330,11 +330,11 @@
         "reporte": "grave",
         "tipo": "Urgencia",
         "egresado": false,
-        "operado": false,
+        "operado": true,
         "fallecido": false,
-        "pendienteOperar": true,
-        "cirugiaRealizada": null,
-        "diagnosticoOperatorio": null,
+        "pendienteOperar": false,
+        "cirugiaRealizada": "..",
+        "diagnosticoOperatorio": "…",
         "comentariosOperacion": null,
         "tareas": [],
         "comentarios": [],
@@ -345,11 +345,20 @@
             "fecha": 1798491696757,
             "texto": "Movido de UCI-E a SOP",
             "autor": "Mandiel González"
+          },
+          {
+            "id": "9622c690-510a-4d61-9524-0aafa418a75c",
+            "tipo": "operacion",
+            "fecha": 1798491796562,
+            "texto": "Operado: .. — Dx Op: …",
+            "autor": "Mandiel González"
           }
         ],
         "fotosCount": 0,
         "dosis": [],
-        "checklists": {}
+        "checklists": {},
+        "comentariosOperatorio": null,
+        "operadoFecha": 1798491796562
       },
       {
         "id": "1798491736350",
@@ -416,12 +425,15 @@
         "texto": "Anónimo - SOP (Sin cama): OIM x Bridas",
         "sala": "SOP",
         "cama": null,
-        "completado": false,
-        "pacienteId": "1798481250361"
+        "completado": true,
+        "pacienteId": "1798481250361",
+        "cirugiaRealizada": "..",
+        "diagnosticoOperatorio": "…",
+        "comentariosOperatorio": null
       }
     ],
     "recados": [],
     "guardiaInicio": 1798249368031
   },
-  "actualizadoEn": 1798491737053
+  "actualizadoEn": 1798491797264
 }
