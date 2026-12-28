@@ -95,7 +95,7 @@
         "estado": "ingreso_anterior",
         "reporte": "de cuidado",
         "tipo": "Urgencia",
-        "egresado": true,
+        "egresado": false,
         "operado": false,
         "fallecido": false,
         "pendienteOperar": true,
@@ -104,15 +104,7 @@
         "comentariosOperacion": null,
         "tareas": [],
         "comentarios": [],
-        "timeline": [
-          {
-            "id": "d90b6fb1-eed2-481f-b6c4-428dca43d3a9",
-            "tipo": "cambio",
-            "fecha": 1798476845777,
-            "texto": "Paciente egresado",
-            "autor": "Mandiel González"
-          }
-        ],
+        "timeline": [],
         "fotosCount": 0,
         "dosis": [],
         "checklists": {}
@@ -149,7 +141,7 @@
         "historiaClinica": null,
         "edad": null,
         "sexo": null,
-        "cama": "9",
+        "cama": null,
         "diagnostico": "Hernia crural derecha atascada ",
         "sala": "Polivalente",
         "estado": "ingresado",
@@ -165,7 +157,15 @@
         "tareas": [],
         "comentarios": [],
         "dosis": [],
-        "timeline": [],
+        "timeline": [
+          {
+            "id": "bafdf56a-368b-4ab7-ac7c-520a30a073cd",
+            "tipo": "cambio",
+            "fecha": 1798476856797,
+            "texto": "Localización: Polivalente C9 → Polivalente",
+            "autor": "Mandiel González"
+          }
+        ],
         "checklists": {},
         "fotosCount": 0
       },
@@ -206,10 +206,18 @@
         "pacienteId": "1798460614202"
       },
       {
+        "id": "e74fafe9-406c-489e-b2cb-0421abbc7707",
+        "texto": "Paciente (UCI-B, C1): Escara",
+        "sala": "UCI-B",
+        "cama": "1",
+        "completado": false,
+        "pacienteId": "688dab88-24d8-4d8f-8d19-4417d210c30d"
+      },
+      {
         "id": "4319ef12-7a5d-418e-9df3-0c030e9d38d8",
-        "texto": "Anónimo - Polivalente (Cama 9): Hernia crural derecha atascada ",
+        "texto": "Anónimo - Polivalente (Sin cama): Hernia crural derecha atascada ",
         "sala": "Polivalente",
-        "cama": "9",
+        "cama": null,
         "completado": false,
         "pacienteId": "1798470838716"
       },
@@ -225,5 +233,5 @@
     "recados": [],
     "guardiaInicio": 1798249368031
   },
-  "actualizadoEn": 1798476846495
+  "actualizadoEn": 1798476857501
 }
