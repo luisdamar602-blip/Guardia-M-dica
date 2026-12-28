@@ -21,9 +21,9 @@
         "historiaClinica": null,
         "edad": null,
         "sexo": null,
-        "cama": null,
+        "cama": "19",
         "diagnostico": "Colecistitis aguda",
-        "sala": "SOP",
+        "sala": "1B",
         "estado": "ingreso_anterior",
         "reporte": "de cuidado",
         "tipo": "Urgencia",
@@ -42,6 +42,13 @@
             "tipo": "cambio",
             "fecha": 1798466436997,
             "texto": "Movido de Polivalente a SOP",
+            "autor": "Mandiel González"
+          },
+          {
+            "id": "a4f61606-cc4f-4ed7-8c8b-e761aa791dfd",
+            "tipo": "cambio",
+            "fecha": 1798476889730,
+            "texto": "Movido de SOP a 1B",
             "autor": "Mandiel González"
           }
         ],
@@ -207,9 +214,9 @@
     "pendientes": [
       {
         "id": "4f25de6a-2bf9-4ea8-b0cd-11ff8cac3002",
-        "texto": "Anónimo - SOP (Sin cama): Colecistitis aguda",
-        "sala": "SOP",
-        "cama": null,
+        "texto": "Anónimo - 1B (Cama 19): Colecistitis aguda",
+        "sala": "1B",
+        "cama": "19",
         "completado": false,
         "pacienteId": "1798460614202"
       },
@@ -241,5 +248,5 @@
     "recados": [],
     "guardiaInicio": 1798249368031
   },
-  "actualizadoEn": 1798476875792
+  "actualizadoEn": 1798476890432
 }
