@@ -323,9 +323,9 @@
         "historiaClinica": null,
         "edad": null,
         "sexo": null,
-        "cama": "1",
+        "cama": null,
         "diagnostico": "OIM x Bridas",
-        "sala": "UCI-E",
+        "sala": "SOP",
         "estado": "ingresado",
         "reporte": "grave",
         "tipo": "Urgencia",
@@ -338,7 +338,15 @@
         "comentariosOperacion": null,
         "tareas": [],
         "comentarios": [],
-        "timeline": [],
+        "timeline": [
+          {
+            "id": "2af20e4c-d1b9-4770-aae6-4201c026d7b8",
+            "tipo": "cambio",
+            "fecha": 1798491696757,
+            "texto": "Movido de UCI-E a SOP",
+            "autor": "Mandiel González"
+          }
+        ],
         "fotosCount": 0,
         "dosis": [],
         "checklists": {}
@@ -374,9 +382,9 @@
       },
       {
         "id": "33011aa9-84e2-49ff-b18d-65f47f0a17c0",
-        "texto": "Anónimo - UCI-E (Cama 1): OIM x Bridas",
-        "sala": "UCI-E",
-        "cama": "1",
+        "texto": "Anónimo - SOP (Sin cama): OIM x Bridas",
+        "sala": "SOP",
+        "cama": null,
         "completado": false,
         "pacienteId": "1798481250361"
       }
@@ -384,5 +392,5 @@
     "recados": [],
     "guardiaInicio": 1798249368031
   },
-  "actualizadoEn": 1798491681333
+  "actualizadoEn": 1798491697459
 }
