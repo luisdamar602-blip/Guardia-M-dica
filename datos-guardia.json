@@ -28,11 +28,11 @@
         "reporte": "de cuidado",
         "tipo": "Urgencia",
         "egresado": false,
-        "operado": false,
+        "operado": true,
         "fallecido": false,
-        "pendienteOperar": true,
-        "cirugiaRealizada": null,
-        "diagnosticoOperatorio": null,
+        "pendienteOperar": false,
+        "cirugiaRealizada": "Colecistectomía",
+        "diagnosticoOperatorio": "Edematosa litiasica",
         "comentariosOperacion": null,
         "tareas": [],
         "comentarios": [],
@@ -50,11 +50,20 @@
             "fecha": 1798476889730,
             "texto": "Movido de SOP a 1B",
             "autor": "Mandiel González"
+          },
+          {
+            "id": "a9e5b0ec-c097-485f-addc-c2eaa84fd7a8",
+            "tipo": "operacion",
+            "fecha": 1798476909091,
+            "texto": "Operado: Colecistectomía — Dx Op: Edematosa litiasica",
+            "autor": "Mandiel González"
           }
         ],
         "fotosCount": 0,
         "dosis": [],
-        "checklists": {}
+        "checklists": {},
+        "comentariosOperatorio": null,
+        "operadoFecha": 1798476909091
       },
       {
         "id": "1798460635721",
@@ -217,8 +226,11 @@
         "texto": "Anónimo - 1B (Cama 19): Colecistitis aguda",
         "sala": "1B",
         "cama": "19",
-        "completado": false,
-        "pacienteId": "1798460614202"
+        "completado": true,
+        "pacienteId": "1798460614202",
+        "cirugiaRealizada": "Colecistectomía",
+        "diagnosticoOperatorio": "Edematosa litiasica",
+        "comentariosOperatorio": null
       },
       {
         "id": "e74fafe9-406c-489e-b2cb-0421abbc7707",
@@ -248,5 +260,5 @@
     "recados": [],
     "guardiaInicio": 1798249368031
   },
-  "actualizadoEn": 1798476890432
+  "actualizadoEn": 1798476909793
 }
