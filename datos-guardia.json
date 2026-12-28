@@ -307,6 +307,30 @@
         "comentarios": [],
         "timeline": [],
         "fotosCount": 0
+      },
+      {
+        "id": "1798481250361",
+        "nombre": "Anónimo",
+        "historiaClinica": null,
+        "edad": null,
+        "sexo": null,
+        "cama": "1",
+        "diagnostico": "OIM x Bridas",
+        "sala": "UCI-E",
+        "estado": "ingresado",
+        "reporte": "grave",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": true,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [],
+        "comentarios": [],
+        "timeline": [],
+        "fotosCount": 0
       }
     ],
     "pendientes": [
@@ -336,10 +360,18 @@
         "cama": "9",
         "completado": false,
         "pacienteId": "1798470868926"
+      },
+      {
+        "id": "33011aa9-84e2-49ff-b18d-65f47f0a17c0",
+        "texto": "Anónimo - UCI-E (Cama 1): OIM x Bridas",
+        "sala": "UCI-E",
+        "cama": "1",
+        "completado": false,
+        "pacienteId": "1798481250361"
       }
     ],
     "recados": [],
     "guardiaInicio": 1798249368031
   },
-  "actualizadoEn": 1798481232386
+  "actualizadoEn": 1798481251066
 }
