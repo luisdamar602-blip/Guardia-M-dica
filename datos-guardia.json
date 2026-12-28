@@ -350,6 +350,37 @@
         "fotosCount": 0,
         "dosis": [],
         "checklists": {}
+      },
+      {
+        "id": "1798491736350",
+        "nombre": "Anónimo",
+        "historiaClinica": null,
+        "edad": null,
+        "sexo": null,
+        "cama": "2",
+        "diagnostico": "HDA",
+        "sala": "1A",
+        "estado": "ingresado",
+        "reporte": "de cuidado",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": false,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [],
+        "comentarios": [
+          {
+            "id": "4e540125-150a-4c81-8b91-41f5a7e5a8fa",
+            "texto": "Hto: 0.30",
+            "fecha": 1798491731740,
+            "autor": "Mandiel González"
+          }
+        ],
+        "timeline": [],
+        "fotosCount": 0
       }
     ],
     "pendientes": [
@@ -392,5 +423,5 @@
     "recados": [],
     "guardiaInicio": 1798249368031
   },
-  "actualizadoEn": 1798491697459
+  "actualizadoEn": 1798491737053
 }
