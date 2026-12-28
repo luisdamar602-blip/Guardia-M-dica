@@ -175,9 +175,9 @@
         "historiaClinica": null,
         "edad": null,
         "sexo": null,
-        "cama": null,
+        "cama": "9",
         "diagnostico": "Hernia incisional atascada ",
-        "sala": "Cuerpo de Guardia",
+        "sala": "Polivalente",
         "estado": "ingresado",
         "reporte": "de cuidado",
         "tipo": "Urgencia",
@@ -191,7 +191,15 @@
         "tareas": [],
         "comentarios": [],
         "dosis": [],
-        "timeline": [],
+        "timeline": [
+          {
+            "id": "6f1ee8ce-eb79-4094-9905-29cca0e9576b",
+            "tipo": "cambio",
+            "fecha": 1798476875089,
+            "texto": "Movido de Cuerpo de Guardia a Polivalente",
+            "autor": "Mandiel González"
+          }
+        ],
         "checklists": {},
         "fotosCount": 0
       }
@@ -223,9 +231,9 @@
       },
       {
         "id": "26827abe-1904-41bc-b52d-fd088db1a626",
-        "texto": "Anónimo - Cuerpo de Guardia (Sin cama): Hernia incisional atascada ",
-        "sala": "Cuerpo de Guardia",
-        "cama": null,
+        "texto": "Anónimo - Polivalente (Cama 9): Hernia incisional atascada ",
+        "sala": "Polivalente",
+        "cama": "9",
         "completado": false,
         "pacienteId": "1798470868926"
       }
@@ -233,5 +241,5 @@
     "recados": [],
     "guardiaInicio": 1798249368031
   },
-  "actualizadoEn": 1798476857501
+  "actualizadoEn": 1798476875792
 }
