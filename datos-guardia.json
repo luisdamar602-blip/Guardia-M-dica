@@ -235,32 +235,6 @@
         "fotosCount": 0
       },
       {
-        "id": "1798476948917",
-        "nombre": "Anónimo",
-        "historiaClinica": null,
-        "edad": null,
-        "sexo": null,
-        "cama": "1",
-        "diagnostico": "DA",
-        "sala": "UCI-E",
-        "estado": "observacion",
-        "reporte": "grave",
-        "tipo": "Urgencia",
-        "egresado": false,
-        "operado": false,
-        "fallecido": false,
-        "pendienteOperar": false,
-        "cirugiaRealizada": null,
-        "diagnosticoOperatorio": null,
-        "comentariosOperacion": null,
-        "tareas": [],
-        "comentarios": [],
-        "dosis": [],
-        "timeline": [],
-        "checklists": {},
-        "fotosCount": 0
-      },
-      {
         "id": "1798481190018",
         "nombre": "Anónimo",
         "historiaClinica": null,
@@ -373,5 +347,5 @@
     "recados": [],
     "guardiaInicio": 1798249368031
   },
-  "actualizadoEn": 1798481251066
+  "actualizadoEn": 1798481260375
 }
