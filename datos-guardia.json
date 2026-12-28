@@ -45,7 +45,9 @@
             "autor": "Mandiel González"
           }
         ],
-        "fotosCount": 0
+        "fotosCount": 0,
+        "dosis": [],
+        "checklists": {}
       },
       {
         "id": "1798460635721",
@@ -77,7 +79,9 @@
             "autor": "Mandiel González"
           }
         ],
-        "fotosCount": 0
+        "fotosCount": 0,
+        "dosis": [],
+        "checklists": {}
       },
       {
         "id": "688dab88-24d8-4d8f-8d19-4417d210c30d",
@@ -101,7 +105,9 @@
         "tareas": [],
         "comentarios": [],
         "timeline": [],
-        "fotosCount": 0
+        "fotosCount": 0,
+        "dosis": [],
+        "checklists": {}
       },
       {
         "id": "1798460775052",
@@ -125,6 +131,34 @@
         "tareas": [],
         "comentarios": [],
         "timeline": [],
+        "fotosCount": 0,
+        "dosis": [],
+        "checklists": {}
+      },
+      {
+        "id": "1798470838716",
+        "nombre": "Anónimo",
+        "historiaClinica": null,
+        "edad": null,
+        "sexo": null,
+        "cama": "9",
+        "diagnostico": "Hernia crural derecha atascada ",
+        "sala": "Polivalente",
+        "estado": "ingresado",
+        "reporte": "de cuidado",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": true,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [],
+        "comentarios": [],
+        "dosis": [],
+        "timeline": [],
+        "checklists": {},
         "fotosCount": 0
       }
     ],
@@ -144,10 +178,18 @@
         "cama": "1",
         "completado": false,
         "pacienteId": "688dab88-24d8-4d8f-8d19-4417d210c30d"
+      },
+      {
+        "id": "4319ef12-7a5d-418e-9df3-0c030e9d38d8",
+        "texto": "Anónimo - Polivalente (Cama 9): Hernia crural derecha atascada ",
+        "sala": "Polivalente",
+        "cama": "9",
+        "completado": false,
+        "pacienteId": "1798470838716"
       }
     ],
     "recados": [],
     "guardiaInicio": 1798249368031
   },
-  "actualizadoEn": 1798466481968
+  "actualizadoEn": 1798470839422
 }
