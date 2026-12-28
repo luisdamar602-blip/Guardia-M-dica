@@ -392,6 +392,32 @@
         "fotosCount": 0,
         "dosis": [],
         "checklists": {}
+      },
+      {
+        "id": "1798496913149",
+        "nombre": "Anónimo",
+        "historiaClinica": null,
+        "edad": null,
+        "sexo": null,
+        "cama": null,
+        "diagnostico": "Apendicitis aguda",
+        "sala": "Cuerpo de Guardia",
+        "estado": "ingresado",
+        "reporte": "de cuidado",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": true,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [],
+        "comentarios": [],
+        "dosis": [],
+        "timeline": [],
+        "checklists": {},
+        "fotosCount": 0
       }
     ],
     "pendientes": [
@@ -440,10 +466,18 @@
         "cama": "7",
         "completado": false,
         "pacienteId": "1798481190018"
+      },
+      {
+        "id": "bb81019c-90a4-4cf3-ae22-45ccd1bb7a91",
+        "texto": "Anónimo - Cuerpo de Guardia (Sin cama): Apendicitis aguda",
+        "sala": "Cuerpo de Guardia",
+        "cama": null,
+        "completado": false,
+        "pacienteId": "1798496913149"
       }
     ],
     "recados": [],
     "guardiaInicio": 1798249368031
   },
-  "actualizadoEn": 1798496895688
+  "actualizadoEn": 1798496913851
 }
