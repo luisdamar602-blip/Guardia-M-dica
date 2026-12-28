@@ -62,6 +62,30 @@
         "comentarios": [],
         "timeline": [],
         "fotosCount": 0
+      },
+      {
+        "id": "688dab88-24d8-4d8f-8d19-4417d210c30d",
+        "nombre": "Paciente",
+        "historiaClinica": null,
+        "edad": null,
+        "sexo": null,
+        "cama": "1",
+        "diagnostico": "Escara",
+        "sala": "UCI-B",
+        "estado": "ingreso_anterior",
+        "reporte": "de cuidado",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": true,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [],
+        "comentarios": [],
+        "timeline": [],
+        "fotosCount": 0
       }
     ],
     "pendientes": [
@@ -72,10 +96,18 @@
         "cama": "8",
         "completado": false,
         "pacienteId": "1798460614202"
+      },
+      {
+        "id": "e74fafe9-406c-489e-b2cb-0421abbc7707",
+        "texto": "Paciente (UCI-B, C1): Escara",
+        "sala": "UCI-B",
+        "cama": "1",
+        "completado": false,
+        "pacienteId": "688dab88-24d8-4d8f-8d19-4417d210c30d"
       }
     ],
     "recados": [],
     "guardiaInicio": 1798249368031
   },
-  "actualizadoEn": 1798460636422
+  "actualizadoEn": 1798460654733
 }
