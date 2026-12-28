@@ -16,7 +16,7 @@
     "_v": 10,
     "pacientes": [
       {
-        "id": "1798459856032",
+        "id": "1798460614202",
         "nombre": "Anónimo",
         "historiaClinica": null,
         "edad": null,
@@ -36,91 +36,22 @@
         "comentariosOperacion": null,
         "tareas": [],
         "comentarios": [],
-        "dosis": [],
         "timeline": [],
-        "checklists": {},
-        "fotosCount": 0
-      },
-      {
-        "id": "1798459902061",
-        "nombre": "Anónimo",
-        "historiaClinica": null,
-        "edad": null,
-        "sexo": null,
-        "cama": "9",
-        "diagnostico": "HDA ",
-        "sala": "Polivalente",
-        "estado": "ingreso_anterior",
-        "reporte": "de cuidado",
-        "tipo": "Urgencia",
-        "egresado": false,
-        "operado": false,
-        "fallecido": false,
-        "pendienteOperar": false,
-        "cirugiaRealizada": null,
-        "diagnosticoOperatorio": null,
-        "comentariosOperacion": null,
-        "tareas": [],
-        "comentarios": [
-          {
-            "id": "e3a7bcd8-5d11-4492-9d71-5d6faeb84ce0",
-            "texto": "Hto: 0.31",
-            "fecha": 1798459896989,
-            "autor": "Mandiel González"
-          }
-        ],
-        "dosis": [],
-        "timeline": [],
-        "checklists": {},
-        "fotosCount": 0
-      },
-      {
-        "id": "3db4b6a4-b475-44d3-beba-7547dcb3b4c1",
-        "nombre": "Paciente",
-        "historiaClinica": null,
-        "edad": null,
-        "sexo": null,
-        "cama": "1",
-        "diagnostico": "Escara sacra",
-        "sala": "UCI-B",
-        "estado": "ingreso_anterior",
-        "reporte": "de cuidado",
-        "tipo": "Urgencia",
-        "egresado": false,
-        "operado": false,
-        "fallecido": false,
-        "pendienteOperar": true,
-        "cirugiaRealizada": null,
-        "diagnosticoOperatorio": null,
-        "comentariosOperacion": null,
-        "tareas": [],
-        "comentarios": [],
-        "dosis": [],
-        "timeline": [],
-        "checklists": {},
         "fotosCount": 0
       }
     ],
     "pendientes": [
       {
-        "id": "2adf84d7-06ab-437d-a524-72a50bc10da8",
+        "id": "4f25de6a-2bf9-4ea8-b0cd-11ff8cac3002",
         "texto": "Anónimo - Polivalente (Cama 8): Colecistitis aguda",
         "sala": "Polivalente",
         "cama": "8",
         "completado": false,
-        "pacienteId": "1798459856032"
-      },
-      {
-        "id": "707d1693-709a-4ba0-b3dc-b25ab47bc65b",
-        "texto": "Paciente (UCI-B, C1): Escara sacra",
-        "sala": "UCI-B",
-        "cama": "1",
-        "completado": false,
-        "pacienteId": "3db4b6a4-b475-44d3-beba-7547dcb3b4c1"
+        "pacienteId": "1798460614202"
       }
     ],
     "recados": [],
     "guardiaInicio": 1798249368031
   },
-  "actualizadoEn": 1798460551082
+  "actualizadoEn": 1798460614907
 }
