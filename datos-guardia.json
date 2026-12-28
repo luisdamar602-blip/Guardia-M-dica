@@ -1,5 +1,5 @@
 {
-  "_v": 10,
+  "_v": 8,
   "salas": [
     "Cuerpo de Guardia",
     "Polivalente",
@@ -13,7 +13,7 @@
     "3G"
   ],
   "data": {
-    "_v": 10,
+    "_v": 8,
     "pacientes": [
       {
         "id": "1798460614202",
@@ -59,7 +59,7 @@
         "estado": "ingreso_anterior",
         "reporte": "de cuidado",
         "tipo": "Urgencia",
-        "egresado": false,
+        "egresado": true,
         "operado": false,
         "fallecido": false,
         "pendienteOperar": false,
@@ -68,7 +68,15 @@
         "comentariosOperacion": null,
         "tareas": [],
         "comentarios": [],
-        "timeline": [],
+        "timeline": [
+          {
+            "id": "7d4edc58-bb68-460a-9bbf-513bf7c38304",
+            "tipo": "cambio",
+            "fecha": 1798466481261,
+            "texto": "Paciente egresado",
+            "autor": "Mandiel González"
+          }
+        ],
         "fotosCount": 0
       },
       {
@@ -141,5 +149,5 @@
     "recados": [],
     "guardiaInicio": 1798249368031
   },
-  "actualizadoEn": 1798466437704
+  "actualizadoEn": 1798466481968
 }
