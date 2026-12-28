@@ -111,7 +111,7 @@
         "estado": "ingreso_anterior",
         "reporte": "de cuidado",
         "tipo": "Urgencia",
-        "egresado": false,
+        "egresado": true,
         "operado": false,
         "fallecido": false,
         "pendienteOperar": false,
@@ -120,7 +120,15 @@
         "comentariosOperacion": null,
         "tareas": [],
         "comentarios": [],
-        "timeline": [],
+        "timeline": [
+          {
+            "id": "0ff90b7b-1422-4280-a49a-a23001b91361",
+            "tipo": "cambio",
+            "fecha": 1798476960828,
+            "texto": "Paciente egresado",
+            "autor": "Mandiel González"
+          }
+        ],
         "fotosCount": 0,
         "dosis": [],
         "checklists": {}
@@ -278,5 +286,5 @@
     "recados": [],
     "guardiaInicio": 1798249368031
   },
-  "actualizadoEn": 1798476949620
+  "actualizadoEn": 1798476961532
 }
