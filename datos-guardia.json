@@ -1,5 +1,5 @@
 {
-  "_v": 10,
+  "_v": 8,
   "salas": [
     "Cuerpo de Guardia",
     "Polivalente",
@@ -13,7 +13,7 @@
     "3G"
   ],
   "data": {
-    "_v": 10,
+    "_v": 8,
     "pacientes": [
       {
         "id": "1798460614202",
@@ -145,7 +145,7 @@
         "estado": "observacion",
         "reporte": "de cuidado",
         "tipo": "Urgencia",
-        "egresado": false,
+        "egresado": true,
         "operado": false,
         "fallecido": false,
         "pendienteOperar": false,
@@ -154,7 +154,15 @@
         "comentariosOperacion": null,
         "tareas": [],
         "comentarios": [],
-        "timeline": [],
+        "timeline": [
+          {
+            "id": "e4542aed-6178-420f-bc88-2e3db8b660df",
+            "tipo": "cambio",
+            "fecha": 1798479368624,
+            "texto": "Paciente egresado",
+            "autor": "Mandiel González"
+          }
+        ],
         "fotosCount": 0,
         "dosis": [],
         "checklists": {}
@@ -256,7 +264,9 @@
         "tareas": [],
         "comentarios": [],
         "timeline": [],
-        "fotosCount": 0
+        "fotosCount": 0,
+        "dosis": [],
+        "checklists": {}
       },
       {
         "id": "1798481231682",
@@ -280,7 +290,9 @@
         "tareas": [],
         "comentarios": [],
         "timeline": [],
-        "fotosCount": 0
+        "fotosCount": 0,
+        "dosis": [],
+        "checklists": {}
       },
       {
         "id": "1798481250361",
@@ -304,7 +316,9 @@
         "tareas": [],
         "comentarios": [],
         "timeline": [],
-        "fotosCount": 0
+        "fotosCount": 0,
+        "dosis": [],
+        "checklists": {}
       }
     ],
     "pendientes": [
@@ -347,5 +361,5 @@
     "recados": [],
     "guardiaInicio": 1798249368031
   },
-  "actualizadoEn": 1798481260375
+  "actualizadoEn": 1798479369333
 }
