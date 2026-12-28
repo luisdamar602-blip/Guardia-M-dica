@@ -165,7 +165,7 @@
         "historiaClinica": null,
         "edad": null,
         "sexo": null,
-        "cama": null,
+        "cama": "11",
         "diagnostico": "Hernia crural derecha atascada ",
         "sala": "Polivalente",
         "estado": "ingresado",
@@ -188,6 +188,13 @@
             "fecha": 1798476856797,
             "texto": "Localización: Polivalente C9 → Polivalente",
             "autor": "Mandiel González"
+          },
+          {
+            "id": "2c168aa4-b738-4eb9-8c32-406ad7fa02af",
+            "tipo": "cambio",
+            "fecha": 1798481203873,
+            "texto": "Localización: Polivalente → Polivalente C11",
+            "autor": "LuisDamar Martínez Hevia"
           }
         ],
         "checklists": {},
@@ -292,9 +299,9 @@
       },
       {
         "id": "4319ef12-7a5d-418e-9df3-0c030e9d38d8",
-        "texto": "Anónimo - Polivalente (Sin cama): Hernia crural derecha atascada ",
+        "texto": "Anónimo - Polivalente (Cama 11): Hernia crural derecha atascada ",
         "sala": "Polivalente",
-        "cama": null,
+        "cama": "11",
         "completado": false,
         "pacienteId": "1798470838716"
       },
@@ -310,5 +317,5 @@
     "recados": [],
     "guardiaInicio": 1798249368031
   },
-  "actualizadoEn": 1798481190726
+  "actualizadoEn": 1798481204580
 }
