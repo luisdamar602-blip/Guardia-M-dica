@@ -488,11 +488,11 @@
         "reporte": "de cuidado",
         "tipo": "Urgencia",
         "egresado": false,
-        "operado": false,
+        "operado": true,
         "fallecido": false,
-        "pendienteOperar": true,
-        "cirugiaRealizada": null,
-        "diagnosticoOperatorio": null,
+        "pendienteOperar": false,
+        "cirugiaRealizada": "Apendicectomía",
+        "diagnosticoOperatorio": "Apendicitis Aguda Flegmonosa",
         "comentariosOperacion": null,
         "tareas": [],
         "comentarios": [],
@@ -511,12 +511,19 @@
             "fecha": 1798526130725,
             "texto": "Movido de Cuerpo de Guardia a 1B",
             "autor": "Mandiel González"
+          },
+          {
+            "id": "56abba9e-9355-4727-b018-dddb696b9a64",
+            "tipo": "operacion",
+            "fecha": 1798544307543,
+            "texto": "Operado: Apendicectomía — Dx Op: Apendicitis Aguda Flegmonosa",
+            "autor": "LuisDamar Martínez Hevia"
           }
         ],
         "checklists": {},
         "fotosCount": 0,
         "comentariosOperatorio": null,
-        "operadoFecha": 1798526036556
+        "operadoFecha": 1798544307542
       },
       {
         "id": "1798526066659",
@@ -641,10 +648,10 @@
         "texto": "Anónimo - Cuerpo de Guardia (Sin cama): Apendicitis aguda",
         "sala": "Cuerpo de Guardia",
         "cama": null,
-        "completado": false,
+        "completado": true,
         "pacienteId": "1798496913149",
         "cirugiaRealizada": "Apendicectomía",
-        "diagnosticoOperatorio": "Apendicitis aguda gangrenada",
+        "diagnosticoOperatorio": "Apendicitis Aguda Flegmonosa",
         "comentariosOperatorio": null
       },
       {
@@ -659,5 +666,5 @@
     "recados": [],
     "guardiaInicio": 1798249368031
   },
-  "actualizadoEn": 1798544282074
+  "actualizadoEn": 1798544308246
 }
