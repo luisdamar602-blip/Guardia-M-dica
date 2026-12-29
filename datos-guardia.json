@@ -187,7 +187,14 @@
         "diagnosticoOperatorio": null,
         "comentariosOperacion": null,
         "tareas": [],
-        "comentarios": [],
+        "comentarios": [
+          {
+            "id": "365a952a-8b9e-46bd-bdd2-a90ddad23d51",
+            "texto": "Estenosis mitral",
+            "fecha": 1798543987578,
+            "autor": "LuisDamar Martínez Hevia"
+          }
+        ],
         "dosis": [],
         "timeline": [
           {
@@ -611,5 +618,5 @@
     "recados": [],
     "guardiaInicio": 1798249368031
   },
-  "actualizadoEn": 1798543966920
+  "actualizadoEn": 1798543988282
 }
