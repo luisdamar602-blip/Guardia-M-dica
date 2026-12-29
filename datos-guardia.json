@@ -418,9 +418,9 @@
         "historiaClinica": null,
         "edad": null,
         "sexo": null,
-        "cama": null,
+        "cama": "2",
         "diagnostico": "Apendicitis aguda",
-        "sala": "Cuerpo de Guardia",
+        "sala": "1B",
         "estado": "ingresado",
         "reporte": "de cuidado",
         "tipo": "Urgencia",
@@ -440,6 +440,13 @@
             "tipo": "operacion",
             "fecha": 1798526036556,
             "texto": "Operado: Apendicectomía — Dx Op: Apendicitis aguda gangrenada",
+            "autor": "Mandiel González"
+          },
+          {
+            "id": "98ccd8bc-a581-41b4-b91e-d6e2101690db",
+            "tipo": "cambio",
+            "fecha": 1798526130725,
+            "texto": "Movido de Cuerpo de Guardia a 1B",
             "autor": "Mandiel González"
           }
         ],
@@ -549,5 +556,5 @@
     "recados": [],
     "guardiaInicio": 1798249368031
   },
-  "actualizadoEn": 1798526099422
+  "actualizadoEn": 1798526131428
 }
