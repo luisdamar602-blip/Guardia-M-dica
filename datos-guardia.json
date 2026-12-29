@@ -391,11 +391,11 @@
         "reporte": "grave",
         "tipo": "Urgencia",
         "egresado": false,
-        "operado": false,
+        "operado": true,
         "fallecido": false,
-        "pendienteOperar": true,
-        "cirugiaRealizada": null,
-        "diagnosticoOperatorio": null,
+        "pendienteOperar": false,
+        "cirugiaRealizada": "Lisis de bridas + resección intestinal + ileostomia + fístula mucosa",
+        "diagnosticoOperatorio": "OIM x Bridas con compromiso vascular",
         "comentariosOperacion": null,
         "tareas": [],
         "comentarios": [],
@@ -413,13 +413,20 @@
             "fecha": 1798491796562,
             "texto": "Operado: .. — Dx Op: …",
             "autor": "Mandiel González"
+          },
+          {
+            "id": "21677cfd-fc8f-425b-884f-d1928ba5652d",
+            "tipo": "operacion",
+            "fecha": 1798544173600,
+            "texto": "Operado: Lisis de bridas + resección intestinal + ileostomia + fístula mucosa — Dx Op: OIM x Bridas con compromiso vascular",
+            "autor": "LuisDamar Martínez Hevia"
           }
         ],
         "fotosCount": 0,
         "dosis": [],
         "checklists": {},
         "comentariosOperatorio": null,
-        "operadoFecha": 1798491796562
+        "operadoFecha": 1798544173600
       },
       {
         "id": "1798491736350",
@@ -598,10 +605,10 @@
         "texto": "Anónimo - SOP (Sin cama): OIM x Bridas",
         "sala": "SOP",
         "cama": null,
-        "completado": false,
+        "completado": true,
         "pacienteId": "1798481250361",
-        "cirugiaRealizada": "..",
-        "diagnosticoOperatorio": "…",
+        "cirugiaRealizada": "Lisis de bridas + resección intestinal + ileostomia + fístula mucosa",
+        "diagnosticoOperatorio": "OIM x Bridas con compromiso vascular",
         "comentariosOperatorio": null
       },
       {
@@ -638,5 +645,5 @@
     "recados": [],
     "guardiaInicio": 1798249368031
   },
-  "actualizadoEn": 1798544094580
+  "actualizadoEn": 1798544174305
 }
