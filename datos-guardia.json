@@ -228,11 +228,11 @@
         "reporte": "de cuidado",
         "tipo": "Urgencia",
         "egresado": false,
-        "operado": false,
+        "operado": true,
         "fallecido": false,
-        "pendienteOperar": true,
-        "cirugiaRealizada": null,
-        "diagnosticoOperatorio": null,
+        "pendienteOperar": false,
+        "cirugiaRealizada": "Quelotomia +",
+        "diagnosticoOperatorio": "…",
         "comentariosOperacion": null,
         "tareas": [],
         "comentarios": [],
@@ -251,10 +251,19 @@
             "fecha": 1798491666750,
             "texto": "Movido de Polivalente a SOP",
             "autor": "Mandiel González"
+          },
+          {
+            "id": "56164481-f101-40e8-a0bb-e23d41ce2094",
+            "tipo": "operacion",
+            "fecha": 1798526098719,
+            "texto": "Operado: Quelotomia + — Dx Op: …",
+            "autor": "Mandiel González"
           }
         ],
         "checklists": {},
-        "fotosCount": 0
+        "fotosCount": 0,
+        "comentariosOperatorio": null,
+        "operadoFecha": 1798526098719
       },
       {
         "id": "1798481190018",
@@ -489,8 +498,11 @@
         "texto": "Anónimo - SOP (Sin cama): Hernia incisional atascada",
         "sala": "SOP",
         "cama": null,
-        "completado": false,
-        "pacienteId": "1798470868926"
+        "completado": true,
+        "pacienteId": "1798470868926",
+        "cirugiaRealizada": "Quelotomia +",
+        "diagnosticoOperatorio": "…",
+        "comentariosOperatorio": null
       },
       {
         "id": "33011aa9-84e2-49ff-b18d-65f47f0a17c0",
@@ -537,5 +549,5 @@
     "recados": [],
     "guardiaInicio": 1798249368031
   },
-  "actualizadoEn": 1798526067362
+  "actualizadoEn": 1798526099422
 }
