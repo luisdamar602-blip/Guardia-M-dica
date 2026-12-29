@@ -488,11 +488,11 @@
         "reporte": "de cuidado",
         "tipo": "Urgencia",
         "egresado": false,
-        "operado": false,
+        "operado": true,
         "fallecido": false,
-        "pendienteOperar": true,
-        "cirugiaRealizada": null,
-        "diagnosticoOperatorio": null,
+        "pendienteOperar": false,
+        "cirugiaRealizada": "Apendicectomía",
+        "diagnosticoOperatorio": "Apendicitis Aguda Gangrenada",
         "comentariosOperacion": null,
         "tareas": [],
         "comentarios": [],
@@ -518,12 +518,19 @@
             "fecha": 1798544307543,
             "texto": "Operado: Apendicectomía — Dx Op: Apendicitis Aguda Flegmonosa",
             "autor": "LuisDamar Martínez Hevia"
+          },
+          {
+            "id": "b096279a-f05f-498c-9258-3947fd7c7fff",
+            "tipo": "operacion",
+            "fecha": 1798544326584,
+            "texto": "Operado: Apendicectomía — Dx Op: Apendicitis Aguda Gangrenada",
+            "autor": "LuisDamar Martínez Hevia"
           }
         ],
         "checklists": {},
         "fotosCount": 0,
         "comentariosOperatorio": null,
-        "operadoFecha": 1798544307542
+        "operadoFecha": 1798544326583
       },
       {
         "id": "1798526066659",
@@ -648,10 +655,10 @@
         "texto": "Anónimo - Cuerpo de Guardia (Sin cama): Apendicitis aguda",
         "sala": "Cuerpo de Guardia",
         "cama": null,
-        "completado": false,
+        "completado": true,
         "pacienteId": "1798496913149",
         "cirugiaRealizada": "Apendicectomía",
-        "diagnosticoOperatorio": "Apendicitis Aguda Flegmonosa",
+        "diagnosticoOperatorio": "Apendicitis Aguda Gangrenada",
         "comentariosOperatorio": null
       },
       {
@@ -666,5 +673,5 @@
     "recados": [],
     "guardiaInicio": 1798249368031
   },
-  "actualizadoEn": 1798544312632
+  "actualizadoEn": 1798544327287
 }
