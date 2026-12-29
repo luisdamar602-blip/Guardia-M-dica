@@ -485,6 +485,30 @@
         "comentarios": [],
         "timeline": [],
         "fotosCount": 0
+      },
+      {
+        "id": "1798526185160",
+        "nombre": "Anónimo",
+        "historiaClinica": null,
+        "edad": null,
+        "sexo": null,
+        "cama": "2",
+        "diagnostico": "Hemorragia digestiva referida",
+        "sala": "Polivalente",
+        "estado": "observacion",
+        "reporte": "de cuidado",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": false,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [],
+        "comentarios": [],
+        "timeline": [],
+        "fotosCount": 0
       }
     ],
     "pendientes": [
@@ -563,5 +587,5 @@
     "recados": [],
     "guardiaInicio": 1798249368031
   },
-  "actualizadoEn": 1798526145123
+  "actualizadoEn": 1798526185863
 }
