@@ -28,11 +28,11 @@
         "reporte": "de cuidado",
         "tipo": "Urgencia",
         "egresado": false,
-        "operado": false,
+        "operado": true,
         "fallecido": false,
-        "pendienteOperar": true,
-        "cirugiaRealizada": null,
-        "diagnosticoOperatorio": null,
+        "pendienteOperar": false,
+        "cirugiaRealizada": "Colecistectomía",
+        "diagnosticoOperatorio": "Colecistitis Aguda Edematosa Litiasica",
         "comentariosOperacion": null,
         "tareas": [],
         "comentarios": [],
@@ -57,13 +57,20 @@
             "fecha": 1798476909091,
             "texto": "Operado: Colecistectomía — Dx Op: Edematosa litiasica",
             "autor": "Mandiel González"
+          },
+          {
+            "id": "0abf1c8f-bf26-4e7e-90f1-490a7bd7935f",
+            "tipo": "operacion",
+            "fecha": 1798544046959,
+            "texto": "Operado: Colecistectomía — Dx Op: Colecistitis Aguda Edematosa Litiasica",
+            "autor": "LuisDamar Martínez Hevia"
           }
         ],
         "fotosCount": 0,
         "dosis": [],
         "checklists": {},
         "comentariosOperatorio": null,
-        "operadoFecha": 1798476909091
+        "operadoFecha": 1798544046959
       },
       {
         "id": "1798460635721",
@@ -562,10 +569,10 @@
         "texto": "Anónimo - 1B (Cama 19): Colecistitis aguda",
         "sala": "1B",
         "cama": "19",
-        "completado": false,
+        "completado": true,
         "pacienteId": "1798460614202",
         "cirugiaRealizada": "Colecistectomía",
-        "diagnosticoOperatorio": "Edematosa litiasica",
+        "diagnosticoOperatorio": "Colecistitis Aguda Edematosa Litiasica",
         "comentariosOperatorio": null
       },
       {
@@ -624,5 +631,5 @@
     "recados": [],
     "guardiaInicio": 1798249368031
   },
-  "actualizadoEn": 1798544021242
+  "actualizadoEn": 1798544047663
 }
