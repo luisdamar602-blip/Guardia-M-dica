@@ -432,11 +432,11 @@
         "reporte": "de cuidado",
         "tipo": "Urgencia",
         "egresado": false,
-        "operado": true,
+        "operado": false,
         "fallecido": false,
-        "pendienteOperar": false,
-        "cirugiaRealizada": "Apendicectomía",
-        "diagnosticoOperatorio": "Apendicitis aguda gangrenada",
+        "pendienteOperar": true,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
         "comentariosOperacion": null,
         "tareas": [],
         "comentarios": [],
@@ -593,7 +593,7 @@
         "texto": "Anónimo - Cuerpo de Guardia (Sin cama): Apendicitis aguda",
         "sala": "Cuerpo de Guardia",
         "cama": null,
-        "completado": true,
+        "completado": false,
         "pacienteId": "1798496913149",
         "cirugiaRealizada": "Apendicectomía",
         "diagnosticoOperatorio": "Apendicitis aguda gangrenada",
@@ -611,5 +611,5 @@
     "recados": [],
     "guardiaInicio": 1798249368031
   },
-  "actualizadoEn": 1798543937978
+  "actualizadoEn": 1798543961439
 }
