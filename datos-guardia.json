@@ -173,16 +173,16 @@
         "historiaClinica": null,
         "edad": null,
         "sexo": null,
-        "cama": null,
+        "cama": "5",
         "diagnostico": "Hernia crural derecha atascada",
-        "sala": "SOP",
+        "sala": "1B",
         "estado": "ingresado",
         "reporte": "de cuidado",
         "tipo": "Urgencia",
         "egresado": false,
         "operado": false,
         "fallecido": false,
-        "pendienteOperar": true,
+        "pendienteOperar": false,
         "cirugiaRealizada": null,
         "diagnosticoOperatorio": null,
         "comentariosOperacion": null,
@@ -217,6 +217,13 @@
             "fecha": 1798491676859,
             "texto": "Movido de Polivalente a SOP",
             "autor": "Mandiel González"
+          },
+          {
+            "id": "952692a6-8575-4c67-8fa9-2883c66c35cc",
+            "tipo": "cambio",
+            "fecha": 1798544007758,
+            "texto": "Movido de SOP a 1B",
+            "autor": "LuisDamar Martínez Hevia"
           }
         ],
         "checklists": {},
@@ -555,14 +562,6 @@
         "comentariosOperatorio": null
       },
       {
-        "id": "4319ef12-7a5d-418e-9df3-0c030e9d38d8",
-        "texto": "Anónimo - SOP (Sin cama): Hernia crural derecha atascada",
-        "sala": "SOP",
-        "cama": null,
-        "completado": false,
-        "pacienteId": "1798470838716"
-      },
-      {
         "id": "26827abe-1904-41bc-b52d-fd088db1a626",
         "texto": "Anónimo - SOP (Sin cama): Hernia incisional atascada",
         "sala": "SOP",
@@ -618,5 +617,5 @@
     "recados": [],
     "guardiaInicio": 1798249368031
   },
-  "actualizadoEn": 1798543988282
+  "actualizadoEn": 1798544008461
 }
