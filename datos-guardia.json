@@ -273,7 +273,7 @@
         "sexo": null,
         "cama": "7",
         "diagnostico": "OIM x Bridas",
-        "sala": "Polivalente",
+        "sala": "SOP",
         "estado": "ingresado",
         "reporte": "de cuidado",
         "tipo": "Urgencia",
@@ -292,6 +292,13 @@
             "tipo": "operacion",
             "fecha": 1798525980907,
             "texto": "Operado: … — Dx Op: …",
+            "autor": "Mandiel González"
+          },
+          {
+            "id": "bac2adc2-93a5-4270-95c3-649a9f6e791d",
+            "tipo": "cambio",
+            "fecha": 1798526144421,
+            "texto": "Movido de Polivalente a SOP",
             "autor": "Mandiel González"
           }
         ],
@@ -556,5 +563,5 @@
     "recados": [],
     "guardiaInicio": 1798249368031
   },
-  "actualizadoEn": 1798526131428
+  "actualizadoEn": 1798526145123
 }
