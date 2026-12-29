@@ -235,9 +235,9 @@
         "historiaClinica": null,
         "edad": null,
         "sexo": null,
-        "cama": null,
+        "cama": "7",
         "diagnostico": "Hernia incisional atascada",
-        "sala": "SOP",
+        "sala": "1B",
         "estado": "ingresado",
         "reporte": "de cuidado",
         "tipo": "Urgencia",
@@ -272,6 +272,13 @@
             "fecha": 1798526098719,
             "texto": "Operado: Quelotomia + — Dx Op: …",
             "autor": "Mandiel González"
+          },
+          {
+            "id": "c7634d1a-8fbf-4635-9376-a38c77fe1cdd",
+            "tipo": "cambio",
+            "fecha": 1798544020537,
+            "texto": "Localización: SOP → 1B C7",
+            "autor": "LuisDamar Martínez Hevia"
           }
         ],
         "checklists": {},
@@ -563,9 +570,9 @@
       },
       {
         "id": "26827abe-1904-41bc-b52d-fd088db1a626",
-        "texto": "Anónimo - SOP (Sin cama): Hernia incisional atascada",
-        "sala": "SOP",
-        "cama": null,
+        "texto": "Anónimo - 1B (Cama 7): Hernia incisional atascada",
+        "sala": "1B",
+        "cama": "7",
         "completado": false,
         "pacienteId": "1798470868926",
         "cirugiaRealizada": "Quelotomia +",
@@ -617,5 +624,5 @@
     "recados": [],
     "guardiaInicio": 1798249368031
   },
-  "actualizadoEn": 1798544008461
+  "actualizadoEn": 1798544021242
 }
