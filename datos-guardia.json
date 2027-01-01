@@ -1,5 +1,5 @@
 {
-  "_v": 8,
+  "_v": 11,
   "salas": [
     "Cuerpo de Guardia",
     "Polivalente",
@@ -12,8 +12,9 @@
     "2O",
     "3G"
   ],
+  "salasUpdatedAt": 1798815927545,
   "data": {
-    "_v": 8,
+    "_v": 11,
     "pacientes": [
       {
         "id": "1798813832358",
@@ -286,6 +287,32 @@
         "dosis": [],
         "timeline": [],
         "checklists": {},
+        "fotosCount": 0,
+        "updatedAt": 1798823565537
+      },
+      {
+        "id": "1798825707018",
+        "updatedAt": 1798825707018,
+        "nombre": "Anónimo",
+        "historiaClinica": null,
+        "edad": null,
+        "sexo": null,
+        "cama": "3",
+        "diagnostico": "Pancreatitis aguda*",
+        "sala": "UCI-E",
+        "estado": "ingresado",
+        "reporte": "de cuidado",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": false,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [],
+        "comentarios": [],
+        "timeline": [],
         "fotosCount": 0
       }
     ],
@@ -332,9 +359,9 @@
       "pendientes": {},
       "recados": {}
     },
-    "updatedAt": 1798817977036,
+    "updatedAt": 1798825707018,
     "salasUpdatedAt": 1798815927545,
-    "updatedBy": "LuisDamar Martínez Hevia"
+    "updatedBy": "Mandiel González"
   },
-  "actualizadoEn": 1798823633607
+  "actualizadoEn": 1798825707732
 }
