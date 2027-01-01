@@ -86,11 +86,35 @@
         "comentarios": [],
         "timeline": [],
         "fotosCount": 0
+      },
+      {
+        "id": "1798813901258",
+        "nombre": "Anónimo",
+        "historiaClinica": null,
+        "edad": null,
+        "sexo": null,
+        "cama": "9",
+        "diagnostico": "Hematoma Retroperitoneal",
+        "sala": "UCI-B",
+        "estado": "ingreso_anterior",
+        "reporte": "grave",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": false,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [],
+        "comentarios": [],
+        "timeline": [],
+        "fotosCount": 0
       }
     ],
     "pendientes": [],
     "recados": [],
     "guardiaInicio": 1798813606660
   },
-  "actualizadoEn": 1798813882520
+  "actualizadoEn": 1798813901961
 }
