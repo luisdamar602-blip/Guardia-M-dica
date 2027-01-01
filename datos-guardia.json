@@ -176,14 +176,14 @@
         "diagnostico": "Fractura de pelvis",
         "sala": "SOP",
         "estado": "ingreso_anterior",
-        "reporte": "grave estable",
+        "reporte": "grave",
         "tipo": "Urgencia",
         "egresado": false,
-        "operado": false,
+        "operado": true,
         "fallecido": false,
-        "pendienteOperar": true,
-        "cirugiaRealizada": null,
-        "diagnosticoOperatorio": null,
+        "pendienteOperar": false,
+        "cirugiaRealizada": "Laparotomia exploradora + ligadura de arterias hipogástricas + empaquetamiento",
+        "diagnosticoOperatorio": "Hematoma retroperitoneal en zona II derecha y zona III + Hematoma subcapsular renal + fractura de pelvis",
         "comentariosOperacion": null,
         "tareas": [],
         "comentarios": [],
@@ -194,12 +194,21 @@
             "fecha": 1798823545451,
             "texto": "Movido de Polivalente a SOP",
             "autor": "Mandiel González"
+          },
+          {
+            "id": "4ab7e2e3-2153-4af8-b54b-b5fd8a034a43",
+            "tipo": "operacion",
+            "fecha": 1798833014237,
+            "texto": "Operado: Laparotomia exploradora + ligadura de arterias hipogástricas + empaquetamiento — Dx Op: Hematoma retroperitoneal en zona II derecha y zona III + Hematoma subcapsular renal + fractura de pelvis",
+            "autor": "LuisDamar Martínez Hevia"
           }
         ],
         "fotosCount": 0,
-        "updatedAt": 1798813966322,
+        "updatedAt": 1798833014234,
         "dosis": [],
-        "checklists": {}
+        "checklists": {},
+        "comentariosOperatorio": null,
+        "operadoFecha": 1798833014234
       },
       {
         "id": "1798815877709",
@@ -330,8 +339,12 @@
         "texto": "Anónimo - SOP (Cama 7): Fractura de pelvis",
         "sala": "SOP",
         "cama": "7",
-        "completado": false,
-        "pacienteId": "1798813966322"
+        "completado": true,
+        "pacienteId": "1798813966322",
+        "cirugiaRealizada": "Laparotomia exploradora + ligadura de arterias hipogástricas + empaquetamiento",
+        "diagnosticoOperatorio": "Hematoma retroperitoneal en zona II derecha y zona III + Hematoma subcapsular renal + fractura de pelvis",
+        "comentariosOperatorio": null,
+        "updatedAt": 1798833014234
       },
       {
         "id": "8f727fe1-eb10-4ce2-89de-8f17621776f3",
@@ -359,9 +372,9 @@
       "pendientes": {},
       "recados": {}
     },
-    "updatedAt": 1798832892830,
+    "updatedAt": 1798833014237,
     "salasUpdatedAt": 1798815927545,
     "updatedBy": "LuisDamar Martínez Hevia"
   },
-  "actualizadoEn": 1798832893535
+  "actualizadoEn": 1798833014951
 }
