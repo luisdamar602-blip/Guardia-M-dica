@@ -134,11 +134,35 @@
         "comentarios": [],
         "timeline": [],
         "fotosCount": 0
+      },
+      {
+        "id": "1798813966322",
+        "nombre": "Anónimo",
+        "historiaClinica": null,
+        "edad": null,
+        "sexo": null,
+        "cama": "7",
+        "diagnostico": "Fractura de pelvis",
+        "sala": "Polivalente",
+        "estado": "ingreso_anterior",
+        "reporte": "grave estable",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": false,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [],
+        "comentarios": [],
+        "timeline": [],
+        "fotosCount": 0
       }
     ],
     "pendientes": [],
     "recados": [],
     "guardiaInicio": 1798813606660
   },
-  "actualizadoEn": 1798813917510
+  "actualizadoEn": 1798813967025
 }
