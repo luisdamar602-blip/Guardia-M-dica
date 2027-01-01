@@ -166,20 +166,28 @@
         "sexo": null,
         "cama": "7",
         "diagnostico": "Fractura de pelvis",
-        "sala": "Polivalente",
+        "sala": "SOP",
         "estado": "ingreso_anterior",
         "reporte": "grave estable",
         "tipo": "Urgencia",
         "egresado": false,
         "operado": false,
         "fallecido": false,
-        "pendienteOperar": false,
+        "pendienteOperar": true,
         "cirugiaRealizada": null,
         "diagnosticoOperatorio": null,
         "comentariosOperacion": null,
         "tareas": [],
         "comentarios": [],
-        "timeline": [],
+        "timeline": [
+          {
+            "id": "31176b85-5dd2-42a9-b9d9-b872ed7a4009",
+            "tipo": "cambio",
+            "fecha": 1798823545451,
+            "texto": "Movido de Polivalente a SOP",
+            "autor": "Mandiel González"
+          }
+        ],
         "fotosCount": 0,
         "updatedAt": 1798813966322,
         "dosis": [],
@@ -256,6 +264,14 @@
         "cama": null,
         "completado": false,
         "pacienteId": "1798815877709"
+      },
+      {
+        "id": "2cd919a5-3998-4bb2-93e9-74f4b82e8ee7",
+        "texto": "Anónimo - SOP (Cama 7): Fractura de pelvis",
+        "sala": "SOP",
+        "cama": "7",
+        "completado": false,
+        "pacienteId": "1798813966322"
       }
     ],
     "recados": [],
@@ -270,5 +286,5 @@
     "salasUpdatedAt": 1798815927545,
     "updatedBy": "LuisDamar Martínez Hevia"
   },
-  "actualizadoEn": 1798823535275
+  "actualizadoEn": 1798823546154
 }
