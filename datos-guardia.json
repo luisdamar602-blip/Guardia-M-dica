@@ -261,6 +261,32 @@
         "fotosCount": 0,
         "dosis": [],
         "checklists": {}
+      },
+      {
+        "id": "1798823565537",
+        "nombre": "Anónimo",
+        "historiaClinica": null,
+        "edad": null,
+        "sexo": null,
+        "cama": "14",
+        "diagnostico": "HIIA",
+        "sala": "Polivalente",
+        "estado": "ingresado",
+        "reporte": "de cuidado",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": true,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [],
+        "comentarios": [],
+        "dosis": [],
+        "timeline": [],
+        "checklists": {},
+        "fotosCount": 0
       }
     ],
     "pendientes": [
@@ -279,6 +305,14 @@
         "cama": "7",
         "completado": false,
         "pacienteId": "1798813966322"
+      },
+      {
+        "id": "8f727fe1-eb10-4ce2-89de-8f17621776f3",
+        "texto": "Anónimo - Polivalente (Cama 14): HIIA",
+        "sala": "Polivalente",
+        "cama": "14",
+        "completado": false,
+        "pacienteId": "1798823565537"
       }
     ],
     "recados": [],
@@ -293,5 +327,5 @@
     "salasUpdatedAt": 1798815927545,
     "updatedBy": "LuisDamar Martínez Hevia"
   },
-  "actualizadoEn": 1798823549161
+  "actualizadoEn": 1798823566240
 }
