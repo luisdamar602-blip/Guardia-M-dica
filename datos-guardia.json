@@ -158,11 +158,44 @@
         "comentarios": [],
         "timeline": [],
         "fotosCount": 0
+      },
+      {
+        "id": "1798815877709",
+        "nombre": "Anónimo",
+        "historiaClinica": null,
+        "edad": null,
+        "sexo": null,
+        "cama": null,
+        "diagnostico": "Antrax Glúteo Izquierdo",
+        "sala": "Cuerpo de Guardia",
+        "estado": "ingresado",
+        "reporte": "de cuidado",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": true,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [],
+        "comentarios": [],
+        "timeline": [],
+        "fotosCount": 0
       }
     ],
-    "pendientes": [],
+    "pendientes": [
+      {
+        "id": "bfd06430-79bb-46c5-9a5b-e9e3eb880569",
+        "texto": "Anónimo - Cuerpo de Guardia (Sin cama): Antrax Glúteo Izquierdo",
+        "sala": "Cuerpo de Guardia",
+        "cama": null,
+        "completado": false,
+        "pacienteId": "1798815877709"
+      }
+    ],
     "recados": [],
     "guardiaInicio": 1798813606660
   },
-  "actualizadoEn": 1798813967025
+  "actualizadoEn": 1798815878414
 }
