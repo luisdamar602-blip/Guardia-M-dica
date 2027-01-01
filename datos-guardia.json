@@ -353,7 +353,15 @@
       }
     ],
     "guardiaInicio": 1798813606660,
-    "locks": {},
+    "locks": {
+      "1798825707018": {
+        "clientId": "58d77c4a-ec91-4359-bb58-37e4fc9f08b3",
+        "autor": "LuisDamar Martínez Hevia",
+        "rol": "Adjunto",
+        "updatedAt": 1798832878718,
+        "expiresAt": 1798832968718
+      }
+    },
     "_deleted": {
       "pacientes": {},
       "pendientes": {},
@@ -363,5 +371,5 @@
     "salasUpdatedAt": 1798815927545,
     "updatedBy": "Mandiel González"
   },
-  "actualizadoEn": 1798825707732
+  "actualizadoEn": 1798832879428
 }
