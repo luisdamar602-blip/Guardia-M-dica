@@ -1,5 +1,5 @@
 {
-  "_v": 10,
+  "_v": 11,
   "salas": [
     "Cuerpo de Guardia",
     "Polivalente",
@@ -12,8 +12,9 @@
     "2O",
     "3G"
   ],
+  "salasUpdatedAt": 1798815919519,
   "data": {
-    "_v": 10,
+    "_v": 11,
     "pacientes": [
       {
         "id": "1798813832358",
@@ -37,7 +38,8 @@
         "tareas": [],
         "comentarios": [],
         "timeline": [],
-        "fotosCount": 0
+        "fotosCount": 0,
+        "updatedAt": 1798813832358
       },
       {
         "id": "1798813854632",
@@ -61,7 +63,8 @@
         "tareas": [],
         "comentarios": [],
         "timeline": [],
-        "fotosCount": 0
+        "fotosCount": 0,
+        "updatedAt": 1798813854632
       },
       {
         "id": "1798813881818",
@@ -85,7 +88,8 @@
         "tareas": [],
         "comentarios": [],
         "timeline": [],
-        "fotosCount": 0
+        "fotosCount": 0,
+        "updatedAt": 1798813881818
       },
       {
         "id": "1798813901258",
@@ -109,7 +113,8 @@
         "tareas": [],
         "comentarios": [],
         "timeline": [],
-        "fotosCount": 0
+        "fotosCount": 0,
+        "updatedAt": 1798813901258
       },
       {
         "id": "1798813916806",
@@ -133,7 +138,8 @@
         "tareas": [],
         "comentarios": [],
         "timeline": [],
-        "fotosCount": 0
+        "fotosCount": 0,
+        "updatedAt": 1798813916806
       },
       {
         "id": "1798813966322",
@@ -157,7 +163,8 @@
         "tareas": [],
         "comentarios": [],
         "timeline": [],
-        "fotosCount": 0
+        "fotosCount": 0,
+        "updatedAt": 1798813966322
       },
       {
         "id": "1798815877709",
@@ -181,7 +188,8 @@
         "tareas": [],
         "comentarios": [],
         "timeline": [],
-        "fotosCount": 0
+        "fotosCount": 0,
+        "updatedAt": 1798815877709
       }
     ],
     "pendientes": [
@@ -195,7 +203,23 @@
       }
     ],
     "recados": [],
-    "guardiaInicio": 1798813606660
+    "guardiaInicio": 1798813606660,
+    "locks": {
+      "1798813966322": {
+        "clientId": "58d77c4a-ec91-4359-bb58-37e4fc9f08b3",
+        "autor": "LuisDamar Martínez Hevia",
+        "rol": "Adjunto",
+        "updatedAt": 1798815918808,
+        "expiresAt": 1798816008808
+      }
+    },
+    "_deleted": {
+      "pacientes": {},
+      "pendientes": {},
+      "recados": {}
+    },
+    "updatedAt": 0,
+    "salasUpdatedAt": 0
   },
-  "actualizadoEn": 1798815878414
+  "actualizadoEn": 1798815919519
 }
