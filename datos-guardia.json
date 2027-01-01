@@ -198,6 +198,31 @@
         "timeline": [],
         "fotosCount": 0,
         "updatedAt": 1798815877709
+      },
+      {
+        "id": "1798817977035",
+        "updatedAt": 1798817977035,
+        "nombre": "Anónimo",
+        "historiaClinica": null,
+        "edad": null,
+        "sexo": null,
+        "cama": null,
+        "diagnostico": "Deshidratación",
+        "sala": "UCI-E",
+        "estado": "observacion",
+        "reporte": "grave estable",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": false,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [],
+        "comentarios": [],
+        "timeline": [],
+        "fotosCount": 0
       }
     ],
     "pendientes": [
@@ -218,9 +243,9 @@
       "pendientes": {},
       "recados": {}
     },
-    "updatedAt": 1798815926838,
-    "salasUpdatedAt": 0,
+    "updatedAt": 1798817977036,
+    "salasUpdatedAt": 1798815927545,
     "updatedBy": "LuisDamar Martínez Hevia"
   },
-  "actualizadoEn": 1798815927545
+  "actualizadoEn": 1798817977749
 }
