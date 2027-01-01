@@ -135,7 +135,7 @@
         "estado": "observacion",
         "reporte": "de cuidado",
         "tipo": "Urgencia",
-        "egresado": false,
+        "egresado": true,
         "operado": false,
         "fallecido": false,
         "pendienteOperar": false,
@@ -151,6 +151,13 @@
             "fecha": 1798815926837,
             "texto": "Localización: Polivalente C8 → Polivalente C21",
             "autor": "LuisDamar Martínez Hevia"
+          },
+          {
+            "id": "ac0daa80-4c42-4713-a9df-a853e085809d",
+            "tipo": "cambio",
+            "fecha": 1798823548457,
+            "texto": "Paciente egresado",
+            "autor": "Mandiel González"
           }
         ],
         "fotosCount": 0,
@@ -286,5 +293,5 @@
     "salasUpdatedAt": 1798815927545,
     "updatedBy": "LuisDamar Martínez Hevia"
   },
-  "actualizadoEn": 1798823546154
+  "actualizadoEn": 1798823549161
 }
