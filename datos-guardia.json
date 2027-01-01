@@ -342,6 +342,31 @@
         "comentarios": [],
         "timeline": [],
         "fotosCount": 0
+      },
+      {
+        "id": "1798846899864",
+        "updatedAt": 1798846899864,
+        "nombre": "Anónimo",
+        "historiaClinica": null,
+        "edad": null,
+        "sexo": null,
+        "cama": null,
+        "diagnostico": "Colecistitis Aguda",
+        "sala": "Polivalente",
+        "estado": "ingresado",
+        "reporte": "de cuidado",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": true,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [],
+        "comentarios": [],
+        "timeline": [],
+        "fotosCount": 0
       }
     ],
     "pendientes": [
@@ -380,6 +405,15 @@
         "diagnosticoOperatorio": "Hernia Inguinoescrotal Izquierda Atascada",
         "comentariosOperatorio": null,
         "updatedAt": 1798846862591
+      },
+      {
+        "id": "5f84fde0-a3e4-4a48-9cd0-ba2e816f70bf",
+        "texto": "Anónimo - Polivalente (Sin cama): Colecistitis Aguda",
+        "sala": "Polivalente",
+        "cama": null,
+        "completado": false,
+        "pacienteId": "1798846899864",
+        "updatedAt": 1798846899864
       }
     ],
     "recados": [
@@ -399,9 +433,9 @@
       "pendientes": {},
       "recados": {}
     },
-    "updatedAt": 1798846886932,
+    "updatedAt": 1798846899864,
     "salasUpdatedAt": 1798815927545,
     "updatedBy": "LuisDamar Martínez Hevia"
   },
-  "actualizadoEn": 1798846887643
+  "actualizadoEn": 1798846900574
 }
