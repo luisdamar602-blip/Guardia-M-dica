@@ -218,16 +218,16 @@
         "sexo": null,
         "cama": null,
         "diagnostico": "Antrax Glúteo Izquierdo",
-        "sala": "Polivalente",
+        "sala": "SOP",
         "estado": "ingresado",
         "reporte": "de cuidado",
         "tipo": "Urgencia",
         "egresado": false,
-        "operado": false,
+        "operado": true,
         "fallecido": false,
-        "pendienteOperar": true,
-        "cirugiaRealizada": null,
-        "diagnosticoOperatorio": null,
+        "pendienteOperar": false,
+        "cirugiaRealizada": "Resección en bloque",
+        "diagnosticoOperatorio": "Ántrax Glúteo Izquierdo",
         "comentariosOperacion": null,
         "tareas": [],
         "comentarios": [],
@@ -238,12 +238,21 @@
             "fecha": 1798823534568,
             "texto": "Movido de Cuerpo de Guardia a Polivalente",
             "autor": "Mandiel González"
+          },
+          {
+            "id": "2a919d8c-a659-4775-820b-a88d4260fa40",
+            "tipo": "operacion",
+            "fecha": 1798846886932,
+            "texto": "Operado: Resección en bloque — Dx Op: Ántrax Glúteo Izquierdo",
+            "autor": "LuisDamar Martínez Hevia"
           }
         ],
         "fotosCount": 0,
-        "updatedAt": 1798815877709,
+        "updatedAt": 1798846886932,
         "dosis": [],
-        "checklists": {}
+        "checklists": {},
+        "comentariosOperatorio": null,
+        "operadoFecha": 1798846886932
       },
       {
         "id": "1798817977035",
@@ -341,8 +350,12 @@
         "texto": "Anónimo - Polivalente (Sin cama): Antrax Glúteo Izquierdo",
         "sala": "Polivalente",
         "cama": null,
-        "completado": false,
-        "pacienteId": "1798815877709"
+        "completado": true,
+        "pacienteId": "1798815877709",
+        "cirugiaRealizada": "Resección en bloque",
+        "diagnosticoOperatorio": "Ántrax Glúteo Izquierdo",
+        "comentariosOperatorio": null,
+        "updatedAt": 1798846886932
       },
       {
         "id": "2cd919a5-3998-4bb2-93e9-74f4b82e8ee7",
@@ -386,9 +399,9 @@
       "pendientes": {},
       "recados": {}
     },
-    "updatedAt": 1798846862594,
+    "updatedAt": 1798846886932,
     "salasUpdatedAt": 1798815927545,
     "updatedBy": "LuisDamar Martínez Hevia"
   },
-  "actualizadoEn": 1798846863317
+  "actualizadoEn": 1798846887643
 }
