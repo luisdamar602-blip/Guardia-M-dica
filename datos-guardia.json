@@ -12,7 +12,7 @@
     "2O",
     "3G"
   ],
-  "salasUpdatedAt": 1798815921682,
+  "salasUpdatedAt": 1798815927545,
   "data": {
     "_v": 11,
     "pacientes": [
@@ -122,7 +122,7 @@
         "historiaClinica": null,
         "edad": null,
         "sexo": null,
-        "cama": "8",
+        "cama": "21",
         "diagnostico": "Policontuso",
         "sala": "Polivalente",
         "estado": "observacion",
@@ -137,9 +137,17 @@
         "comentariosOperacion": null,
         "tareas": [],
         "comentarios": [],
-        "timeline": [],
+        "timeline": [
+          {
+            "id": "af4fb1cf-c465-43cc-84cf-44442bef820d",
+            "tipo": "cambio",
+            "fecha": 1798815926837,
+            "texto": "Localización: Polivalente C8 → Polivalente C21",
+            "autor": "LuisDamar Martínez Hevia"
+          }
+        ],
         "fotosCount": 0,
-        "updatedAt": 1798813916806
+        "updatedAt": 1798815926836
       },
       {
         "id": "1798813966322",
@@ -210,8 +218,9 @@
       "pendientes": {},
       "recados": {}
     },
-    "updatedAt": 0,
-    "salasUpdatedAt": 0
+    "updatedAt": 1798815926838,
+    "salasUpdatedAt": 0,
+    "updatedBy": "LuisDamar Martínez Hevia"
   },
-  "actualizadoEn": 1798815921682
+  "actualizadoEn": 1798815927545
 }
