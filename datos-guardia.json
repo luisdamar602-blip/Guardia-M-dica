@@ -1,5 +1,5 @@
 {
-  "_v": 11,
+  "_v": 8,
   "salas": [
     "Cuerpo de Guardia",
     "Polivalente",
@@ -12,9 +12,8 @@
     "2O",
     "3G"
   ],
-  "salasUpdatedAt": 1798815927545,
   "data": {
-    "_v": 11,
+    "_v": 8,
     "pacientes": [
       {
         "id": "1798813832358",
@@ -39,7 +38,9 @@
         "comentarios": [],
         "timeline": [],
         "fotosCount": 0,
-        "updatedAt": 1798813832358
+        "updatedAt": 1798813832358,
+        "dosis": [],
+        "checklists": {}
       },
       {
         "id": "1798813854632",
@@ -64,7 +65,9 @@
         "comentarios": [],
         "timeline": [],
         "fotosCount": 0,
-        "updatedAt": 1798813854632
+        "updatedAt": 1798813854632,
+        "dosis": [],
+        "checklists": {}
       },
       {
         "id": "1798813881818",
@@ -89,7 +92,9 @@
         "comentarios": [],
         "timeline": [],
         "fotosCount": 0,
-        "updatedAt": 1798813881818
+        "updatedAt": 1798813881818,
+        "dosis": [],
+        "checklists": {}
       },
       {
         "id": "1798813901258",
@@ -114,7 +119,9 @@
         "comentarios": [],
         "timeline": [],
         "fotosCount": 0,
-        "updatedAt": 1798813901258
+        "updatedAt": 1798813901258,
+        "dosis": [],
+        "checklists": {}
       },
       {
         "id": "1798813916806",
@@ -147,7 +154,9 @@
           }
         ],
         "fotosCount": 0,
-        "updatedAt": 1798815926836
+        "updatedAt": 1798815926836,
+        "dosis": [],
+        "checklists": {}
       },
       {
         "id": "1798813966322",
@@ -172,7 +181,9 @@
         "comentarios": [],
         "timeline": [],
         "fotosCount": 0,
-        "updatedAt": 1798813966322
+        "updatedAt": 1798813966322,
+        "dosis": [],
+        "checklists": {}
       },
       {
         "id": "1798815877709",
@@ -182,7 +193,7 @@
         "sexo": null,
         "cama": null,
         "diagnostico": "Antrax Glúteo Izquierdo",
-        "sala": "Cuerpo de Guardia",
+        "sala": "Polivalente",
         "estado": "ingresado",
         "reporte": "de cuidado",
         "tipo": "Urgencia",
@@ -195,9 +206,19 @@
         "comentariosOperacion": null,
         "tareas": [],
         "comentarios": [],
-        "timeline": [],
+        "timeline": [
+          {
+            "id": "e2221526-5213-469a-96a6-8197797ea074",
+            "tipo": "cambio",
+            "fecha": 1798823534568,
+            "texto": "Movido de Cuerpo de Guardia a Polivalente",
+            "autor": "Mandiel González"
+          }
+        ],
         "fotosCount": 0,
-        "updatedAt": 1798815877709
+        "updatedAt": 1798815877709,
+        "dosis": [],
+        "checklists": {}
       },
       {
         "id": "1798817977035",
@@ -222,14 +243,16 @@
         "tareas": [],
         "comentarios": [],
         "timeline": [],
-        "fotosCount": 0
+        "fotosCount": 0,
+        "dosis": [],
+        "checklists": {}
       }
     ],
     "pendientes": [
       {
         "id": "bfd06430-79bb-46c5-9a5b-e9e3eb880569",
-        "texto": "Anónimo - Cuerpo de Guardia (Sin cama): Antrax Glúteo Izquierdo",
-        "sala": "Cuerpo de Guardia",
+        "texto": "Anónimo - Polivalente (Sin cama): Antrax Glúteo Izquierdo",
+        "sala": "Polivalente",
         "cama": null,
         "completado": false,
         "pacienteId": "1798815877709"
@@ -247,5 +270,5 @@
     "salasUpdatedAt": 1798815927545,
     "updatedBy": "LuisDamar Martínez Hevia"
   },
-  "actualizadoEn": 1798817977749
+  "actualizadoEn": 1798823535275
 }
