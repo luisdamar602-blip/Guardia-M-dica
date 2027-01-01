@@ -14,10 +14,35 @@
   ],
   "data": {
     "_v": 10,
-    "pacientes": [],
+    "pacientes": [
+      {
+        "id": "1798813832358",
+        "nombre": "Anónimo",
+        "historiaClinica": null,
+        "edad": null,
+        "sexo": null,
+        "cama": "3",
+        "diagnostico": "Peritonitis fibrinopurulenta difusa por úlcera gastroduodenal",
+        "sala": "UCI-A",
+        "estado": "ingreso_anterior",
+        "reporte": "grave",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": false,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [],
+        "comentarios": [],
+        "timeline": [],
+        "fotosCount": 0
+      }
+    ],
     "pendientes": [],
     "recados": [],
     "guardiaInicio": 1798813606660
   },
-  "actualizadoEn": 1798813607802
+  "actualizadoEn": 1798813833072
 }
