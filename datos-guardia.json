@@ -315,7 +315,16 @@
         "pacienteId": "1798823565537"
       }
     ],
-    "recados": [],
+    "recados": [
+      {
+        "id": "b6c39c39-1c46-42e4-ad11-b4cecd0ebc04",
+        "texto": "3E-1 Hemorragia Digestiva Alta",
+        "conducta": "Pasar visita mañana",
+        "completado": false,
+        "fecha": 1798823632905,
+        "autor": "Mandiel González"
+      }
+    ],
     "guardiaInicio": 1798813606660,
     "locks": {},
     "_deleted": {
@@ -327,5 +336,5 @@
     "salasUpdatedAt": 1798815927545,
     "updatedBy": "LuisDamar Martínez Hevia"
   },
-  "actualizadoEn": 1798823593597
+  "actualizadoEn": 1798823633607
 }
