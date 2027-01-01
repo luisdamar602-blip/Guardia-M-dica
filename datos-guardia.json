@@ -367,6 +367,31 @@
         "comentarios": [],
         "timeline": [],
         "fotosCount": 0
+      },
+      {
+        "id": "1798846931998",
+        "updatedAt": 1798846931998,
+        "nombre": "Anónimo",
+        "historiaClinica": null,
+        "edad": null,
+        "sexo": null,
+        "cama": null,
+        "diagnostico": "OIM x Tumor de Colon",
+        "sala": "Polivalente",
+        "estado": "ingresado",
+        "reporte": "de cuidado",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": true,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [],
+        "comentarios": [],
+        "timeline": [],
+        "fotosCount": 0
       }
     ],
     "pendientes": [
@@ -414,6 +439,15 @@
         "completado": false,
         "pacienteId": "1798846899864",
         "updatedAt": 1798846899864
+      },
+      {
+        "id": "eb9742a8-7932-4c41-adca-06d240304561",
+        "texto": "Anónimo - Polivalente (Sin cama): OIM x Tumor de Colon",
+        "sala": "Polivalente",
+        "cama": null,
+        "completado": false,
+        "pacienteId": "1798846931998",
+        "updatedAt": 1798846931998
       }
     ],
     "recados": [
@@ -433,9 +467,9 @@
       "pendientes": {},
       "recados": {}
     },
-    "updatedAt": 1798846899864,
+    "updatedAt": 1798846931998,
     "salasUpdatedAt": 1798815927545,
     "updatedBy": "LuisDamar Martínez Hevia"
   },
-  "actualizadoEn": 1798846900574
+  "actualizadoEn": 1798846932709
 }
