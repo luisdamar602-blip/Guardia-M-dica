@@ -242,11 +242,11 @@
         "historiaClinica": null,
         "edad": null,
         "sexo": null,
-        "cama": null,
-        "diagnostico": "Deshidratación",
+        "cama": "2",
+        "diagnostico": "Pancreatitis aguda ",
         "sala": "UCI-E",
-        "estado": "observacion",
-        "reporte": "grave estable",
+        "estado": "ingresado",
+        "reporte": "grave",
         "tipo": "Urgencia",
         "egresado": false,
         "operado": false,
@@ -327,5 +327,5 @@
     "salasUpdatedAt": 1798815927545,
     "updatedBy": "LuisDamar Martínez Hevia"
   },
-  "actualizadoEn": 1798823566240
+  "actualizadoEn": 1798823593597
 }
