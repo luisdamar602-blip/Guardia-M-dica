@@ -386,12 +386,12 @@
       },
       {
         "id": "1798846931998",
-        "updatedAt": 1798846931998,
+        "updatedAt": 1798874176518,
         "nombre": "Anónimo",
         "historiaClinica": null,
         "edad": null,
         "sexo": null,
-        "cama": null,
+        "cama": "7",
         "diagnostico": "OIM x Tumor de Colon",
         "sala": "Polivalente",
         "estado": "ingresado",
@@ -406,7 +406,15 @@
         "comentariosOperacion": null,
         "tareas": [],
         "comentarios": [],
-        "timeline": [],
+        "timeline": [
+          {
+            "id": "7f406f48-4487-41ae-920f-b66b7c5b6971",
+            "tipo": "cambio",
+            "fecha": 1798874176518,
+            "texto": "Localización: Polivalente → Polivalente C7",
+            "autor": "LuisDamar Martínez Hevia"
+          }
+        ],
         "fotosCount": 0
       }
     ],
@@ -458,12 +466,12 @@
       },
       {
         "id": "eb9742a8-7932-4c41-adca-06d240304561",
-        "texto": "Anónimo - Polivalente (Sin cama): OIM x Tumor de Colon",
+        "texto": "Anónimo - Polivalente (Cama 7): OIM x Tumor de Colon",
         "sala": "Polivalente",
-        "cama": null,
+        "cama": "7",
         "completado": false,
         "pacienteId": "1798846931998",
-        "updatedAt": 1798846931998
+        "updatedAt": 1798874176518
       }
     ],
     "recados": [
@@ -483,9 +491,9 @@
       "pendientes": {},
       "recados": {}
     },
-    "updatedAt": 1798874169699,
+    "updatedAt": 1798874176518,
     "salasUpdatedAt": 1798815927545,
     "updatedBy": "LuisDamar Martínez Hevia"
   },
-  "actualizadoEn": 1798874170412
+  "actualizadoEn": 1798874177227
 }
