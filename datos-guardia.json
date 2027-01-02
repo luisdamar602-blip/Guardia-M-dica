@@ -264,14 +264,14 @@
       },
       {
         "id": "1798817977035",
-        "updatedAt": 1798874249969,
+        "updatedAt": 1798889619136,
         "nombre": "Anónimo",
         "historiaClinica": null,
         "edad": null,
         "sexo": null,
-        "cama": null,
+        "cama": "11",
         "diagnostico": "Pancreatitis aguda ",
-        "sala": "AMI",
+        "sala": "Polivalente",
         "estado": "ingresado",
         "reporte": "grave",
         "tipo": "Urgencia",
@@ -290,6 +290,13 @@
             "tipo": "cambio",
             "fecha": 1798874249970,
             "texto": "Localización: UCI-E C2 → AMI",
+            "autor": "LuisDamar Martínez Hevia"
+          },
+          {
+            "id": "1ea20dff-baf8-4ccc-b5b6-193e19a95f85",
+            "tipo": "cambio",
+            "fecha": 1798889619136,
+            "texto": "Localización: AMI → Polivalente C11",
             "autor": "LuisDamar Martínez Hevia"
           }
         ],
@@ -680,9 +687,9 @@
       },
       "recados": {}
     },
-    "updatedAt": 1798889587198,
+    "updatedAt": 1798889619136,
     "salasUpdatedAt": 1798874241934,
     "updatedBy": "LuisDamar Martínez Hevia"
   },
-  "actualizadoEn": 1798889587913
+  "actualizadoEn": 1798889619846
 }
