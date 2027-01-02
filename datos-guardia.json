@@ -547,14 +547,14 @@
       },
       {
         "id": "1798874222324",
-        "updatedAt": 1798874416373,
+        "updatedAt": 1798897215194,
         "nombre": "Anónimo",
         "historiaClinica": null,
         "edad": null,
         "sexo": null,
         "cama": "6",
         "diagnostico": "Pancreatitis aguda",
-        "sala": "Polivalente",
+        "sala": "1B",
         "estado": "ingresado",
         "reporte": "grave estable",
         "tipo": "Urgencia",
@@ -567,7 +567,15 @@
         "comentariosOperacion": null,
         "tareas": [],
         "comentarios": [],
-        "timeline": [],
+        "timeline": [
+          {
+            "id": "f3c38c29-5c11-4f22-981b-81a790d4e567",
+            "tipo": "cambio",
+            "fecha": 1798897215196,
+            "texto": "Localización: Polivalente C6 → 1B C6",
+            "autor": "LuisDamar Martínez Hevia"
+          }
+        ],
         "fotosCount": 0
       },
       {
@@ -755,9 +763,9 @@
       },
       "recados": {}
     },
-    "updatedAt": 1798890019839,
+    "updatedAt": 1798897215197,
     "salasUpdatedAt": 1798874241934,
     "updatedBy": "LuisDamar Martínez Hevia"
   },
-  "actualizadoEn": 1798890020547
+  "actualizadoEn": 1798897215910
 }
