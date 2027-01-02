@@ -173,9 +173,9 @@
         "historiaClinica": null,
         "edad": null,
         "sexo": null,
-        "cama": "7",
+        "cama": null,
         "diagnostico": "Fractura de pelvis",
-        "sala": "SOP",
+        "sala": "UCI-A",
         "estado": "ingreso_anterior",
         "reporte": "grave",
         "tipo": "Urgencia",
@@ -202,10 +202,17 @@
             "fecha": 1798833014237,
             "texto": "Operado: Laparotomia exploradora + ligadura de arterias hipogástricas + empaquetamiento — Dx Op: Hematoma retroperitoneal en zona II derecha y zona III + Hematoma subcapsular renal + fractura de pelvis",
             "autor": "LuisDamar Martínez Hevia"
+          },
+          {
+            "id": "90500157-49d7-408a-af45-4f440e4a8da3",
+            "tipo": "cambio",
+            "fecha": 1798874438901,
+            "texto": "Localización: SOP C7 → UCI-A",
+            "autor": "LuisDamar Martínez Hevia"
           }
         ],
         "fotosCount": 0,
-        "updatedAt": 1798833014234,
+        "updatedAt": 1798874438901,
         "dosis": [],
         "checklists": {},
         "comentariosOperatorio": null,
@@ -665,9 +672,9 @@
       },
       "recados": {}
     },
-    "updatedAt": 1798874416376,
+    "updatedAt": 1798874438901,
     "salasUpdatedAt": 1798874241934,
     "updatedBy": "LuisDamar Martínez Hevia"
   },
-  "actualizadoEn": 1798874417083
+  "actualizadoEn": 1798874439613
 }
