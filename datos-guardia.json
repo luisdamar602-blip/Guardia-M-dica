@@ -500,6 +500,31 @@
         "comentarios": [],
         "timeline": [],
         "fotosCount": 0
+      },
+      {
+        "id": "1798874276659",
+        "updatedAt": 1798874276659,
+        "nombre": "Anónimo",
+        "historiaClinica": null,
+        "edad": null,
+        "sexo": null,
+        "cama": null,
+        "diagnostico": "Hernia umbilical atascada",
+        "sala": "SOP",
+        "estado": "ingresado",
+        "reporte": "de cuidado",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": true,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [],
+        "comentarios": [],
+        "timeline": [],
+        "fotosCount": 0
       }
     ],
     "pendientes": [
@@ -583,6 +608,15 @@
         "completado": false,
         "pacienteId": "1798874222324",
         "updatedAt": 1798874222324
+      },
+      {
+        "id": "84b079df-3bb0-4e4c-8122-f7f5b7c1b662",
+        "texto": "Anónimo - SOP (Sin cama): Hernia umbilical atascada",
+        "sala": "SOP",
+        "cama": null,
+        "completado": false,
+        "pacienteId": "1798874276659",
+        "updatedAt": 1798874276659
       }
     ],
     "recados": [
@@ -602,9 +636,9 @@
       "pendientes": {},
       "recados": {}
     },
-    "updatedAt": 1798874249970,
+    "updatedAt": 1798874276659,
     "salasUpdatedAt": 1798874241934,
     "updatedBy": "LuisDamar Martínez Hevia"
   },
-  "actualizadoEn": 1798874250678
+  "actualizadoEn": 1798874277370
 }
