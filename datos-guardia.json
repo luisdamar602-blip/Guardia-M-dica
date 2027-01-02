@@ -376,14 +376,14 @@
       },
       {
         "id": "1798846899864",
-        "updatedAt": 1798874288309,
+        "updatedAt": 1798889957858,
         "nombre": "Anónimo",
         "historiaClinica": null,
         "edad": null,
         "sexo": null,
         "cama": null,
         "diagnostico": "Colecistitis Aguda",
-        "sala": "SOP",
+        "sala": "1B",
         "estado": "ingresado",
         "reporte": "de cuidado",
         "tipo": "Urgencia",
@@ -409,6 +409,13 @@
             "tipo": "operacion",
             "fecha": 1798874288310,
             "texto": "Operado: Colecistectomía — Dx Op: Colecistitis Aguda Edematosa Litiasica",
+            "autor": "LuisDamar Martínez Hevia"
+          },
+          {
+            "id": "61609785-4ffa-4362-b087-7d1160a6bf9a",
+            "tipo": "cambio",
+            "fecha": 1798889957858,
+            "texto": "Localización: SOP → 1B",
             "autor": "LuisDamar Martínez Hevia"
           }
         ],
@@ -701,9 +708,9 @@
       },
       "recados": {}
     },
-    "updatedAt": 1798889946208,
+    "updatedAt": 1798889957858,
     "salasUpdatedAt": 1798874241934,
     "updatedBy": "LuisDamar Martínez Hevia"
   },
-  "actualizadoEn": 1798889946920
+  "actualizadoEn": 1798889958568
 }
