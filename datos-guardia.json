@@ -451,14 +451,14 @@
       },
       {
         "id": "1798874193656",
-        "updatedAt": 1798874364416,
+        "updatedAt": 1798889937106,
         "nombre": "Anónimo",
         "historiaClinica": null,
         "edad": null,
         "sexo": null,
-        "cama": null,
+        "cama": "8",
         "diagnostico": "Diverticulitis de colon",
-        "sala": "SOP",
+        "sala": "1A",
         "estado": "ingresado",
         "reporte": "de cuidado",
         "tipo": "Urgencia",
@@ -477,6 +477,13 @@
             "tipo": "operacion",
             "fecha": 1798874364416,
             "texto": "Operado: Laparotomia diagnóstica + Lisis de bridas — Dx Op: Adenitis Mesentérica + divertículo de Meckel",
+            "autor": "LuisDamar Martínez Hevia"
+          },
+          {
+            "id": "05e7df9b-87fc-46b7-9daf-aa3b0cc7b129",
+            "tipo": "cambio",
+            "fecha": 1798889937107,
+            "texto": "Localización: SOP → 1A C8",
             "autor": "LuisDamar Martínez Hevia"
           }
         ],
@@ -687,9 +694,9 @@
       },
       "recados": {}
     },
-    "updatedAt": 1798889619136,
+    "updatedAt": 1798889937107,
     "salasUpdatedAt": 1798874241934,
     "updatedBy": "LuisDamar Martínez Hevia"
   },
-  "actualizadoEn": 1798889619846
+  "actualizadoEn": 1798889937823
 }
