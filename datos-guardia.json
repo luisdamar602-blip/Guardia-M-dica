@@ -10,9 +10,10 @@
     "UCI-A",
     "UCI-B",
     "2O",
-    "3G"
+    "3G",
+    "AMI"
   ],
-  "salasUpdatedAt": 1798815927545,
+  "salasUpdatedAt": 1798874241934,
   "data": {
     "_v": 11,
     "pacientes": [
@@ -593,9 +594,9 @@
       "pendientes": {},
       "recados": {}
     },
-    "updatedAt": 1798874222324,
-    "salasUpdatedAt": 1798815927545,
+    "updatedAt": 1798874241934,
+    "salasUpdatedAt": 1798874241934,
     "updatedBy": "LuisDamar Martínez Hevia"
   },
-  "actualizadoEn": 1798874223035
+  "actualizadoEn": 1798874242640
 }
