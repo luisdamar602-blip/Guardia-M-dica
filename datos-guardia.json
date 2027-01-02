@@ -479,12 +479,12 @@
       },
       {
         "id": "1798874208002",
-        "updatedAt": 1798874208002,
+        "updatedAt": 1798889587197,
         "nombre": "Anónimo",
         "historiaClinica": null,
         "edad": null,
         "sexo": null,
-        "cama": null,
+        "cama": "12",
         "diagnostico": "Colecistitis Aguda",
         "sala": "Polivalente",
         "estado": "ingresado",
@@ -499,7 +499,15 @@
         "comentariosOperacion": null,
         "tareas": [],
         "comentarios": [],
-        "timeline": [],
+        "timeline": [
+          {
+            "id": "7ea46a84-1bca-4559-b20e-ae10873640e2",
+            "tipo": "cambio",
+            "fecha": 1798889587198,
+            "texto": "Localización: Polivalente → Polivalente C12",
+            "autor": "LuisDamar Martínez Hevia"
+          }
+        ],
         "fotosCount": 0
       },
       {
@@ -626,12 +634,12 @@
       },
       {
         "id": "dfea43e8-5d49-46f5-b7ee-7cc9019a100b",
-        "texto": "Anónimo - Polivalente (Sin cama): Colecistitis Aguda",
+        "texto": "Anónimo - Polivalente (Cama 12): Colecistitis Aguda",
         "sala": "Polivalente",
-        "cama": null,
+        "cama": "12",
         "completado": false,
         "pacienteId": "1798874208002",
-        "updatedAt": 1798874208002
+        "updatedAt": 1798889587198
       },
       {
         "id": "84b079df-3bb0-4e4c-8122-f7f5b7c1b662",
@@ -672,9 +680,9 @@
       },
       "recados": {}
     },
-    "updatedAt": 1798874438901,
+    "updatedAt": 1798889587198,
     "salasUpdatedAt": 1798874241934,
     "updatedBy": "LuisDamar Martínez Hevia"
   },
-  "actualizadoEn": 1798874439613
+  "actualizadoEn": 1798889587913
 }
