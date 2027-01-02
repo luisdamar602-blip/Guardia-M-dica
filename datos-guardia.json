@@ -362,7 +362,7 @@
       },
       {
         "id": "1798846899864",
-        "updatedAt": 1798874169698,
+        "updatedAt": 1798874288309,
         "nombre": "Anónimo",
         "historiaClinica": null,
         "edad": null,
@@ -374,11 +374,11 @@
         "reporte": "de cuidado",
         "tipo": "Urgencia",
         "egresado": false,
-        "operado": false,
+        "operado": true,
         "fallecido": false,
-        "pendienteOperar": true,
-        "cirugiaRealizada": null,
-        "diagnosticoOperatorio": null,
+        "pendienteOperar": false,
+        "cirugiaRealizada": "Colecistectomía",
+        "diagnosticoOperatorio": "Colecistitis Aguda Edematosa Litiasica",
         "comentariosOperacion": null,
         "tareas": [],
         "comentarios": [],
@@ -389,9 +389,18 @@
             "fecha": 1798874169699,
             "texto": "Localización: Polivalente → SOP",
             "autor": "LuisDamar Martínez Hevia"
+          },
+          {
+            "id": "b79d2dd5-9d1e-4b8c-be98-20d09c853900",
+            "tipo": "operacion",
+            "fecha": 1798874288310,
+            "texto": "Operado: Colecistectomía — Dx Op: Colecistitis Aguda Edematosa Litiasica",
+            "autor": "LuisDamar Martínez Hevia"
           }
         ],
-        "fotosCount": 0
+        "fotosCount": 0,
+        "comentariosOperatorio": null,
+        "operadoFecha": 1798874288309
       },
       {
         "id": "1798846931998",
@@ -569,9 +578,12 @@
         "texto": "Anónimo - SOP (Sin cama): Colecistitis Aguda",
         "sala": "SOP",
         "cama": null,
-        "completado": false,
+        "completado": true,
         "pacienteId": "1798846899864",
-        "updatedAt": 1798874169699
+        "updatedAt": 1798874288309,
+        "cirugiaRealizada": "Colecistectomía",
+        "diagnosticoOperatorio": "Colecistitis Aguda Edematosa Litiasica",
+        "comentariosOperatorio": null
       },
       {
         "id": "eb9742a8-7932-4c41-adca-06d240304561",
@@ -636,9 +648,9 @@
       "pendientes": {},
       "recados": {}
     },
-    "updatedAt": 1798874276659,
+    "updatedAt": 1798874288310,
     "salasUpdatedAt": 1798874241934,
     "updatedBy": "LuisDamar Martínez Hevia"
   },
-  "actualizadoEn": 1798874277370
+  "actualizadoEn": 1798874289021
 }
