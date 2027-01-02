@@ -466,6 +466,31 @@
         "comentarios": [],
         "timeline": [],
         "fotosCount": 0
+      },
+      {
+        "id": "1798874222324",
+        "updatedAt": 1798874222324,
+        "nombre": "Anónimo",
+        "historiaClinica": null,
+        "edad": null,
+        "sexo": null,
+        "cama": "6",
+        "diagnostico": "Pancreatitis aguda",
+        "sala": "Polivalente",
+        "estado": "ingresado",
+        "reporte": "grave estable",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": true,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [],
+        "comentarios": [],
+        "timeline": [],
+        "fotosCount": 0
       }
     ],
     "pendientes": [
@@ -540,6 +565,15 @@
         "completado": false,
         "pacienteId": "1798874208002",
         "updatedAt": 1798874208002
+      },
+      {
+        "id": "44ad1b10-28dc-49b8-bb85-8e8cbad6cf02",
+        "texto": "Anónimo - Polivalente (Cama 6): Pancreatitis aguda",
+        "sala": "Polivalente",
+        "cama": "6",
+        "completado": false,
+        "pacienteId": "1798874222324",
+        "updatedAt": 1798874222324
       }
     ],
     "recados": [
@@ -559,9 +593,9 @@
       "pendientes": {},
       "recados": {}
     },
-    "updatedAt": 1798874208002,
+    "updatedAt": 1798874222324,
     "salasUpdatedAt": 1798815927545,
     "updatedBy": "LuisDamar Martínez Hevia"
   },
-  "actualizadoEn": 1798874208714
+  "actualizadoEn": 1798874223035
 }
