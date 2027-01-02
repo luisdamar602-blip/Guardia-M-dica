@@ -416,6 +416,31 @@
           }
         ],
         "fotosCount": 0
+      },
+      {
+        "id": "1798874193656",
+        "updatedAt": 1798874193656,
+        "nombre": "Anónimo",
+        "historiaClinica": null,
+        "edad": null,
+        "sexo": null,
+        "cama": null,
+        "diagnostico": "Diverticulitis de colon",
+        "sala": "SOP",
+        "estado": "ingresado",
+        "reporte": "de cuidado",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": true,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [],
+        "comentarios": [],
+        "timeline": [],
+        "fotosCount": 0
       }
     ],
     "pendientes": [
@@ -472,6 +497,15 @@
         "completado": false,
         "pacienteId": "1798846931998",
         "updatedAt": 1798874176518
+      },
+      {
+        "id": "e1b9fca8-9e06-4197-8703-e7e766b8e8df",
+        "texto": "Anónimo - SOP (Sin cama): Diverticulitis de colon",
+        "sala": "SOP",
+        "cama": null,
+        "completado": false,
+        "pacienteId": "1798874193656",
+        "updatedAt": 1798874193656
       }
     ],
     "recados": [
@@ -491,9 +525,9 @@
       "pendientes": {},
       "recados": {}
     },
-    "updatedAt": 1798874176518,
+    "updatedAt": 1798874193657,
     "salasUpdatedAt": 1798815927545,
     "updatedBy": "LuisDamar Martínez Hevia"
   },
-  "actualizadoEn": 1798874177227
+  "actualizadoEn": 1798874194367
 }
