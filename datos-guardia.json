@@ -353,14 +353,14 @@
       },
       {
         "id": "1798846899864",
-        "updatedAt": 1798846899864,
+        "updatedAt": 1798874169698,
         "nombre": "Anónimo",
         "historiaClinica": null,
         "edad": null,
         "sexo": null,
         "cama": null,
         "diagnostico": "Colecistitis Aguda",
-        "sala": "Polivalente",
+        "sala": "SOP",
         "estado": "ingresado",
         "reporte": "de cuidado",
         "tipo": "Urgencia",
@@ -373,7 +373,15 @@
         "comentariosOperacion": null,
         "tareas": [],
         "comentarios": [],
-        "timeline": [],
+        "timeline": [
+          {
+            "id": "c21bf347-3534-4b94-b8e5-350284881cac",
+            "tipo": "cambio",
+            "fecha": 1798874169699,
+            "texto": "Localización: Polivalente → SOP",
+            "autor": "LuisDamar Martínez Hevia"
+          }
+        ],
         "fotosCount": 0
       },
       {
@@ -441,12 +449,12 @@
       },
       {
         "id": "5f84fde0-a3e4-4a48-9cd0-ba2e816f70bf",
-        "texto": "Anónimo - Polivalente (Sin cama): Colecistitis Aguda",
-        "sala": "Polivalente",
+        "texto": "Anónimo - SOP (Sin cama): Colecistitis Aguda",
+        "sala": "SOP",
         "cama": null,
         "completado": false,
         "pacienteId": "1798846899864",
-        "updatedAt": 1798846899864
+        "updatedAt": 1798874169699
       },
       {
         "id": "eb9742a8-7932-4c41-adca-06d240304561",
@@ -475,9 +483,9 @@
       "pendientes": {},
       "recados": {}
     },
-    "updatedAt": 1798847079080,
+    "updatedAt": 1798874169699,
     "salasUpdatedAt": 1798815927545,
     "updatedBy": "LuisDamar Martínez Hevia"
   },
-  "actualizadoEn": 1798847079789
+  "actualizadoEn": 1798874170412
 }
