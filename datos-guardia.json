@@ -497,7 +497,7 @@
       },
       {
         "id": "1798874222324",
-        "updatedAt": 1798874222324,
+        "updatedAt": 1798874416373,
         "nombre": "Anónimo",
         "historiaClinica": null,
         "edad": null,
@@ -511,7 +511,7 @@
         "egresado": false,
         "operado": false,
         "fallecido": false,
-        "pendienteOperar": true,
+        "pendienteOperar": false,
         "cirugiaRealizada": null,
         "diagnosticoOperatorio": null,
         "comentariosOperacion": null,
@@ -627,15 +627,6 @@
         "updatedAt": 1798874208002
       },
       {
-        "id": "44ad1b10-28dc-49b8-bb85-8e8cbad6cf02",
-        "texto": "Anónimo - Polivalente (Cama 6): Pancreatitis aguda",
-        "sala": "Polivalente",
-        "cama": "6",
-        "completado": false,
-        "pacienteId": "1798874222324",
-        "updatedAt": 1798874222324
-      },
-      {
         "id": "84b079df-3bb0-4e4c-8122-f7f5b7c1b662",
         "texto": "Anónimo - SOP (Sin cama): Hernia umbilical atascada",
         "sala": "SOP",
@@ -659,28 +650,24 @@
       }
     ],
     "guardiaInicio": 1798813606660,
-    "locks": {
-      "1798874222324": {
-        "clientId": "58d77c4a-ec91-4359-bb58-37e4fc9f08b3",
-        "autor": "LuisDamar Martínez Hevia",
-        "rol": "Adjunto",
-        "updatedAt": 1798874414639,
-        "expiresAt": 1798874504639
-      }
-    },
+    "locks": {},
     "_deleted": {
       "pacientes": {},
       "pendientes": {
         "eb9742a8-7932-4c41-adca-06d240304561": {
           "deletedAt": 1798874300229,
           "deletedBy": "LuisDamar Martínez Hevia"
+        },
+        "44ad1b10-28dc-49b8-bb85-8e8cbad6cf02": {
+          "deletedAt": 1798874416373,
+          "deletedBy": "LuisDamar Martínez Hevia"
         }
       },
       "recados": {}
     },
-    "updatedAt": 1798874409818,
+    "updatedAt": 1798874416376,
     "salasUpdatedAt": 1798874241934,
     "updatedBy": "LuisDamar Martínez Hevia"
   },
-  "actualizadoEn": 1798874415348
+  "actualizadoEn": 1798874417083
 }
