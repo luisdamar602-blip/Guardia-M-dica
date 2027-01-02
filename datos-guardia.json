@@ -319,7 +319,7 @@
         "sexo": null,
         "cama": null,
         "diagnostico": "HIIA",
-        "sala": "SOP",
+        "sala": "1A",
         "estado": "ingresado",
         "reporte": "de cuidado",
         "tipo": "Urgencia",
@@ -340,11 +340,18 @@
             "fecha": 1798846862593,
             "texto": "Operado: Quelotomia + Hernioplastia Inguinal — Dx Op: Hernia Inguinoescrotal Izquierda Atascada",
             "autor": "LuisDamar Martínez Hevia"
+          },
+          {
+            "id": "501c5fd0-2aec-42fb-b8ab-4dd13b42e850",
+            "tipo": "cambio",
+            "fecha": 1798889978600,
+            "texto": "Localización: SOP → 1A",
+            "autor": "LuisDamar Martínez Hevia"
           }
         ],
         "checklists": {},
         "fotosCount": 0,
-        "updatedAt": 1798846862591,
+        "updatedAt": 1798889978600,
         "comentariosOperatorio": null,
         "operadoFecha": 1798846862591
       },
@@ -715,9 +722,9 @@
       },
       "recados": {}
     },
-    "updatedAt": 1798889968444,
+    "updatedAt": 1798889978600,
     "salasUpdatedAt": 1798874241934,
     "updatedBy": "LuisDamar Martínez Hevia"
   },
-  "actualizadoEn": 1798889969157
+  "actualizadoEn": 1798889979310
 }
