@@ -614,7 +614,7 @@
       },
       {
         "id": "1798890011383",
-        "updatedAt": 1798890011383,
+        "updatedAt": 1798890019838,
         "nombre": "Anónimo",
         "historiaClinica": null,
         "edad": null,
@@ -627,14 +627,22 @@
         "tipo": "Urgencia",
         "egresado": false,
         "operado": false,
-        "fallecido": false,
+        "fallecido": true,
         "pendienteOperar": false,
         "cirugiaRealizada": null,
         "diagnosticoOperatorio": null,
         "comentariosOperacion": null,
         "tareas": [],
         "comentarios": [],
-        "timeline": [],
+        "timeline": [
+          {
+            "id": "11d16c8c-6290-482c-b1ea-ded26db333c8",
+            "tipo": "cambio",
+            "fecha": 1798890019839,
+            "texto": "Fallecido",
+            "autor": "LuisDamar Martínez Hevia"
+          }
+        ],
         "fotosCount": 0
       }
     ],
@@ -747,9 +755,9 @@
       },
       "recados": {}
     },
-    "updatedAt": 1798890011383,
+    "updatedAt": 1798890019839,
     "salasUpdatedAt": 1798874241934,
     "updatedBy": "LuisDamar Martínez Hevia"
   },
-  "actualizadoEn": 1798890012094
+  "actualizadoEn": 1798890020547
 }
