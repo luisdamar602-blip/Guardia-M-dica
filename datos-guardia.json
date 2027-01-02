@@ -404,7 +404,7 @@
       },
       {
         "id": "1798846931998",
-        "updatedAt": 1798874176518,
+        "updatedAt": 1798874300229,
         "nombre": "Anónimo",
         "historiaClinica": null,
         "edad": null,
@@ -418,7 +418,7 @@
         "egresado": false,
         "operado": false,
         "fallecido": false,
-        "pendienteOperar": true,
+        "pendienteOperar": false,
         "cirugiaRealizada": null,
         "diagnosticoOperatorio": null,
         "comentariosOperacion": null,
@@ -586,15 +586,6 @@
         "comentariosOperatorio": null
       },
       {
-        "id": "eb9742a8-7932-4c41-adca-06d240304561",
-        "texto": "Anónimo - Polivalente (Cama 7): OIM x Tumor de Colon",
-        "sala": "Polivalente",
-        "cama": "7",
-        "completado": false,
-        "pacienteId": "1798846931998",
-        "updatedAt": 1798874176518
-      },
-      {
         "id": "e1b9fca8-9e06-4197-8703-e7e766b8e8df",
         "texto": "Anónimo - SOP (Sin cama): Diverticulitis de colon",
         "sala": "SOP",
@@ -642,23 +633,20 @@
       }
     ],
     "guardiaInicio": 1798813606660,
-    "locks": {
-      "1798846931998": {
-        "clientId": "58d77c4a-ec91-4359-bb58-37e4fc9f08b3",
-        "autor": "LuisDamar Martínez Hevia",
-        "rol": "Adjunto",
-        "updatedAt": 1798874298147,
-        "expiresAt": 1798874388147
-      }
-    },
+    "locks": {},
     "_deleted": {
       "pacientes": {},
-      "pendientes": {},
+      "pendientes": {
+        "eb9742a8-7932-4c41-adca-06d240304561": {
+          "deletedAt": 1798874300229,
+          "deletedBy": "LuisDamar Martínez Hevia"
+        }
+      },
       "recados": {}
     },
-    "updatedAt": 1798874288310,
+    "updatedAt": 1798874300234,
     "salasUpdatedAt": 1798874241934,
     "updatedBy": "LuisDamar Martínez Hevia"
   },
-  "actualizadoEn": 1798874298855
+  "actualizadoEn": 1798874300945
 }
