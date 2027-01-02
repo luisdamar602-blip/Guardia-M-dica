@@ -611,6 +611,31 @@
         "fotosCount": 0,
         "comentariosOperatorio": null,
         "operadoFecha": 1798874409818
+      },
+      {
+        "id": "1798890011383",
+        "updatedAt": 1798890011383,
+        "nombre": "Anónimo",
+        "historiaClinica": null,
+        "edad": null,
+        "sexo": null,
+        "cama": null,
+        "diagnostico": "Absceso gluteo izquierdo",
+        "sala": "Polivalente",
+        "estado": "ingresado",
+        "reporte": "grave estable",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": false,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [],
+        "comentarios": [],
+        "timeline": [],
+        "fotosCount": 0
       }
     ],
     "pendientes": [
@@ -722,9 +747,9 @@
       },
       "recados": {}
     },
-    "updatedAt": 1798889978600,
+    "updatedAt": 1798890011383,
     "salasUpdatedAt": 1798874241934,
     "updatedBy": "LuisDamar Martínez Hevia"
   },
-  "actualizadoEn": 1798889979310
+  "actualizadoEn": 1798890012094
 }
