@@ -666,6 +666,31 @@
           }
         ],
         "fotosCount": 0
+      },
+      {
+        "id": "1798897266068",
+        "updatedAt": 1798897266068,
+        "nombre": "Anónimo",
+        "historiaClinica": null,
+        "edad": null,
+        "sexo": null,
+        "cama": "1",
+        "diagnostico": "Oclusión Vascular Mesentérica",
+        "sala": "UCI-E",
+        "estado": "ingresado",
+        "reporte": "grave",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": true,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [],
+        "comentarios": [],
+        "timeline": [],
+        "fotosCount": 0
       }
     ],
     "pendientes": [
@@ -749,6 +774,15 @@
         "cirugiaRealizada": "Quelotomia + Herniorrafia Umbilical",
         "diagnosticoOperatorio": "Hernia umbilical Atascada",
         "comentariosOperatorio": null
+      },
+      {
+        "id": "0a334b46-b668-43c8-9a76-1fca362d26de",
+        "texto": "Anónimo - UCI-E (Cama 1): Oclusión Vascular Mesentérica",
+        "sala": "UCI-E",
+        "cama": "1",
+        "completado": false,
+        "pacienteId": "1798897266068",
+        "updatedAt": 1798897266068
       }
     ],
     "recados": [
@@ -777,9 +811,9 @@
       },
       "recados": {}
     },
-    "updatedAt": 1798897235913,
+    "updatedAt": 1798897266068,
     "salasUpdatedAt": 1798874241934,
     "updatedBy": "LuisDamar Martínez Hevia"
   },
-  "actualizadoEn": 1798897236621
+  "actualizadoEn": 1798897266781
 }
