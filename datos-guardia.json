@@ -226,7 +226,7 @@
         "sexo": null,
         "cama": null,
         "diagnostico": "Antrax Glúteo Izquierdo",
-        "sala": "SOP",
+        "sala": "1B",
         "estado": "ingresado",
         "reporte": "de cuidado",
         "tipo": "Urgencia",
@@ -253,10 +253,17 @@
             "fecha": 1798846886932,
             "texto": "Operado: Resección en bloque — Dx Op: Ántrax Glúteo Izquierdo",
             "autor": "LuisDamar Martínez Hevia"
+          },
+          {
+            "id": "2c189d33-446b-48a3-8552-bedb8574cee5",
+            "tipo": "cambio",
+            "fecha": 1798889968444,
+            "texto": "Localización: SOP → 1B",
+            "autor": "LuisDamar Martínez Hevia"
           }
         ],
         "fotosCount": 0,
-        "updatedAt": 1798846886932,
+        "updatedAt": 1798889968444,
         "dosis": [],
         "checklists": {},
         "comentariosOperatorio": null,
@@ -708,9 +715,9 @@
       },
       "recados": {}
     },
-    "updatedAt": 1798889957858,
+    "updatedAt": 1798889968444,
     "salasUpdatedAt": 1798874241934,
     "updatedBy": "LuisDamar Martínez Hevia"
   },
-  "actualizadoEn": 1798889958568
+  "actualizadoEn": 1798889969157
 }
