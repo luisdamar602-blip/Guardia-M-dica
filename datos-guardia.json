@@ -441,6 +441,31 @@
         "comentarios": [],
         "timeline": [],
         "fotosCount": 0
+      },
+      {
+        "id": "1798874208002",
+        "updatedAt": 1798874208002,
+        "nombre": "Anónimo",
+        "historiaClinica": null,
+        "edad": null,
+        "sexo": null,
+        "cama": null,
+        "diagnostico": "Colecistitis Aguda",
+        "sala": "Polivalente",
+        "estado": "ingresado",
+        "reporte": "de cuidado",
+        "tipo": "Urgencia",
+        "egresado": false,
+        "operado": false,
+        "fallecido": false,
+        "pendienteOperar": true,
+        "cirugiaRealizada": null,
+        "diagnosticoOperatorio": null,
+        "comentariosOperacion": null,
+        "tareas": [],
+        "comentarios": [],
+        "timeline": [],
+        "fotosCount": 0
       }
     ],
     "pendientes": [
@@ -506,6 +531,15 @@
         "completado": false,
         "pacienteId": "1798874193656",
         "updatedAt": 1798874193656
+      },
+      {
+        "id": "dfea43e8-5d49-46f5-b7ee-7cc9019a100b",
+        "texto": "Anónimo - Polivalente (Sin cama): Colecistitis Aguda",
+        "sala": "Polivalente",
+        "cama": null,
+        "completado": false,
+        "pacienteId": "1798874208002",
+        "updatedAt": 1798874208002
       }
     ],
     "recados": [
@@ -525,9 +559,9 @@
       "pendientes": {},
       "recados": {}
     },
-    "updatedAt": 1798874193657,
+    "updatedAt": 1798874208002,
     "salasUpdatedAt": 1798815927545,
     "updatedBy": "LuisDamar Martínez Hevia"
   },
-  "actualizadoEn": 1798874194367
+  "actualizadoEn": 1798874208714
 }
