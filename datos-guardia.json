@@ -551,14 +551,14 @@
       },
       {
         "id": "1798874276659",
-        "updatedAt": 1798874409818,
+        "updatedAt": 1798889946208,
         "nombre": "Anónimo",
         "historiaClinica": null,
         "edad": null,
         "sexo": null,
         "cama": null,
         "diagnostico": "Hernia umbilical atascada",
-        "sala": "SOP",
+        "sala": "1B",
         "estado": "ingresado",
         "reporte": "de cuidado",
         "tipo": "Urgencia",
@@ -577,6 +577,13 @@
             "tipo": "operacion",
             "fecha": 1798874409818,
             "texto": "Operado: Quelotomia + Herniorrafia Umbilical — Dx Op: Hernia umbilical Atascada",
+            "autor": "LuisDamar Martínez Hevia"
+          },
+          {
+            "id": "90368fa8-7be2-4a48-b5b4-b4d0d6736514",
+            "tipo": "cambio",
+            "fecha": 1798889946208,
+            "texto": "Localización: SOP → 1B",
             "autor": "LuisDamar Martínez Hevia"
           }
         ],
@@ -694,9 +701,9 @@
       },
       "recados": {}
     },
-    "updatedAt": 1798889937107,
+    "updatedAt": 1798889946208,
     "salasUpdatedAt": 1798874241934,
     "updatedBy": "LuisDamar Martínez Hevia"
   },
-  "actualizadoEn": 1798889937823
+  "actualizadoEn": 1798889946920
 }
