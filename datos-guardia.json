@@ -437,7 +437,7 @@
       },
       {
         "id": "1798874193656",
-        "updatedAt": 1798874193656,
+        "updatedAt": 1798874364416,
         "nombre": "Anónimo",
         "historiaClinica": null,
         "edad": null,
@@ -449,16 +449,26 @@
         "reporte": "de cuidado",
         "tipo": "Urgencia",
         "egresado": false,
-        "operado": false,
+        "operado": true,
         "fallecido": false,
-        "pendienteOperar": true,
-        "cirugiaRealizada": null,
-        "diagnosticoOperatorio": null,
+        "pendienteOperar": false,
+        "cirugiaRealizada": "Laparotomia diagnóstica + Lisis de bridas",
+        "diagnosticoOperatorio": "Adenitis Mesentérica + divertículo de Meckel",
         "comentariosOperacion": null,
         "tareas": [],
         "comentarios": [],
-        "timeline": [],
-        "fotosCount": 0
+        "timeline": [
+          {
+            "id": "76ba400d-e31c-431d-9508-a1056e87b841",
+            "tipo": "operacion",
+            "fecha": 1798874364416,
+            "texto": "Operado: Laparotomia diagnóstica + Lisis de bridas — Dx Op: Adenitis Mesentérica + divertículo de Meckel",
+            "autor": "LuisDamar Martínez Hevia"
+          }
+        ],
+        "fotosCount": 0,
+        "comentariosOperatorio": null,
+        "operadoFecha": 1798874364416
       },
       {
         "id": "1798874208002",
@@ -590,9 +600,12 @@
         "texto": "Anónimo - SOP (Sin cama): Diverticulitis de colon",
         "sala": "SOP",
         "cama": null,
-        "completado": false,
+        "completado": true,
         "pacienteId": "1798874193656",
-        "updatedAt": 1798874193656
+        "updatedAt": 1798874364416,
+        "cirugiaRealizada": "Laparotomia diagnóstica + Lisis de bridas",
+        "diagnosticoOperatorio": "Adenitis Mesentérica + divertículo de Meckel",
+        "comentariosOperatorio": null
       },
       {
         "id": "dfea43e8-5d49-46f5-b7ee-7cc9019a100b",
@@ -644,9 +657,9 @@
       },
       "recados": {}
     },
-    "updatedAt": 1798874300234,
+    "updatedAt": 1798874364416,
     "salasUpdatedAt": 1798874241934,
     "updatedBy": "LuisDamar Martínez Hevia"
   },
-  "actualizadoEn": 1798874300945
+  "actualizadoEn": 1798874365128
 }
